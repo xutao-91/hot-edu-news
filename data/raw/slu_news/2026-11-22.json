@@ -1,0 +1,17 @@
+{
+  "source": "Saint Louis University News",
+  "source_url": "https://www.slu.edu/news/archive.php",
+  "crawled_at": "2026-11-22T19:00:12.990180",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "TurkeyPalooza Helps Provide Thanksgiving Dinner to Community Neighbors in Need",
+      "url": "https://www.slu.edu/news/2026/november/turkeypalooza-campus-kitchen.php",
+      "date": "2026-11-21",
+      "type": "News",
+      "summary_en": "Student volunteers gathered at the Saint Louis University Campus Kitchen to prepare 200 Thanksgiving dinners for the St. Louis community.",
+      "source": "SLU News",
+      "category": "general"
+    }
+  ]
+}

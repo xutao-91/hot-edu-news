@@ -1,0 +1,38 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-11-22T19:00:09.343528",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Can you change your personality? New “Lectures on Tap” series kicks off to say ‘yes’",
+      "url": "https://www.studlife.com/news/2026/11/20/can-you-change-your-personality-new-lectures-on-tap-series-kicks-off-to-say-yes",
+      "date": "2026-11-20",
+      "type": "News",
+      "summary_en": "",
+      "author": "Flannery Poon",
+      "source": "Student Life",
+      "category": "general"
+    },
+    {
+      "title": "Bursky School of Public Health announces new scholarships for incoming students",
+      "url": "https://www.studlife.com/news/2026/11/20/bursky-school-of-public-health-announces-new-scholarships-for-incoming-students",
+      "date": "2026-11-20",
+      "type": "News",
+      "summary_en": "",
+      "author": "Shrey Kanji",
+      "source": "Student Life",
+      "category": "campus"
+    },
+    {
+      "title": "Fall 2026 Student Union and ArtSci Council election guide",
+      "url": "https://www.studlife.com/news/2026/11/19/133725",
+      "date": "2026-11-19",
+      "type": "News",
+      "summary_en": "",
+      "author": "Macy Ott",
+      "source": "Student Life",
+      "category": "campus"
+    }
+  ]
+}

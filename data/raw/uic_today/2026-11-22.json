@@ -1,0 +1,17 @@
+{
+  "source": "UIC Today",
+  "source_url": "https://today.uic.edu/uicnews/section/uic-news/",
+  "crawled_at": "2026-11-22T19:00:09.493578",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "UIC Flames Food Pantry helps students thrive",
+      "url": "https://today.uic.edu/uic-flames-food-pantry-helps-students-thrive/",
+      "date": "2026-11-20",
+      "type": "News",
+      "summary_en": "The pantry, which is closed on Thanksgiving Day, is open Wednesdays and Thursdays from 10 a.m. to 5 p.m.",
+      "source": "UIC Today",
+      "category": "students"
+    }
+  ]
+}

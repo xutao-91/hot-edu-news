@@ -1,0 +1,62 @@
+{
+  "source": "Pew Research Center",
+  "source_url": "https://www.pewresearch.org/publications/",
+  "crawled_at": "2026-11-22T19:00:08.177509",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Democrats Won Senate Races in 10 States Trump Carried in 2024. How Uncommon Is That?",
+      "url": "https://www.pewresearch.org/short-reads/2026/11/20/2024-elections-show-more-partisan-splits-between-states-presidential-and-senate-votes-than-in-recent-past/",
+      "date": "Nov 20, 2026",
+      "type": "short reads",
+      "categories": [
+        "Congress",
+        "Election 2024",
+        "Political Parties"
+      ],
+      "summary_en": "Voters in 10 states that voted for Republican Donald Trump in 2024 elected Democratic senators this year.",
+      "source": "Pew Research Center",
+      "category": "demographics"
+    },
+    {
+      "title": "How the 2026 Midterms Played Out on Kalshi and Polymarket",
+      "url": "https://www.pewresearch.org/short-reads/2026/11/20/how-the-2026-midterms-played-out-on-kalshi-and-polymarket/",
+      "date": "Nov 20, 2026",
+      "type": "short reads",
+      "categories": [
+        "Gambling",
+        "Personal Finances"
+      ],
+      "summary_en": "Trading volume on this year’s elections reached $2.7 billion. That was far below the $8.5 billion on 2024 elections, and less than the roughly $3 billion already spent on 2028.",
+      "source": "Pew Research Center",
+      "category": "general"
+    },
+    {
+      "title": "Democrats’ Optimism About the Party’s Future Rebounds as GOP Optimism Drops to Decade Low",
+      "url": "https://www.pewresearch.org/short-reads/2026/11/19/democrats-optimism-about-the-partys-future-rebounds-as-gop-optimism-drops-to-decade-low/",
+      "date": "Nov 19, 2026",
+      "type": "short reads",
+      "categories": [
+        "Demographics Politics"
+      ],
+      "summary_en": "Democrats’ optimism about the party’s future rebounds as Republicans’ optimism drops to decade low.",
+      "source": "Pew Research Center",
+      "category": "general"
+    },
+    {
+      "title": "In Wake of Democrats’ Midterm Victory, Majority of Americans Approve of the Party’s Policies and Plans",
+      "url": "https://www.pewresearch.org/politics/2026/11/19/in-wake-of-democrats-midterm-victory-majority-of-americans-approve-of-the-partys-policies-and-plans/",
+      "date": "Nov 19, 2026",
+      "type": "report",
+      "categories": [
+        "Election 2026",
+        "Politics Policy",
+        "Us Elections Voters",
+        "Uncategorized"
+      ],
+      "summary_en": "More Americans say Democratic congressional leaders will have the better approach to several issues than say Trump will – by double-digit margins.",
+      "source": "Pew Research Center",
+      "category": "general"
+    }
+  ]
+}

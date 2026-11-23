@@ -1,0 +1,35 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-11-22T19:00:09.421774",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "As war drags on, former Ukrainian president asks what’s next",
+      "url": "https://news.uchicago.edu/story/war-drags-former-ukrainian-president-asks-whats-next",
+      "date": "2026-11-20",
+      "type": "News",
+      "summary_en": "Viktor Yushchenko discusses the conflict, Russia and possible paths ahead at International House event",
+      "source": "UChicago News",
+      "category": "ai"
+    },
+    {
+      "title": "Tiny ‘Pac-Man’ capsules use the power of turbulence to vacuum up particles",
+      "url": "https://news.uchicago.edu/story/tiny-pac-man-capsules-use-power-turbulence-vacuum-particles",
+      "date": "2026-11-19",
+      "type": "News",
+      "summary_en": "UChicago, NYU team create capsules that could someday allow precision filtering, drug delivery",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "Helping preterm babies survive and thrive, with Erika Claud",
+      "url": "https://news.uchicago.edu/big-brains-podcast-helping-preterm-babies-survive-and-thrive-erika-claud",
+      "date": "2026-11-19",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "source": "Illinois Institute of Technology News",
+  "source_url": "https://www.iit.edu/news",
+  "crawled_at": "2026-11-22T19:00:05.994032",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Illinois Tech and Griffin MSI Combine for Special Family Friendly Event",
+      "url": "https://www.iit.edu/news/illinois-tech-and-griffin-msi-combine-special-family-friendly-event",
+      "date": "2026-11-20",
+      "type": "News",
+      "summary_en": "Illinois Tech is bringing the Griffin Museum of Science and Industry to campus on Saturday, November 21, 2026, as part of the Office of Community Affairs and Outreach Programs’ Family Fun Day series...",
+      "source": "IIT News",
+      "category": "general"
+    },
+    {
+      "title": "Collaborative Design: Architecture Professors Earn AIA Chicago Citation of Merit",
+      "url": "https://www.iit.edu/index%2ephp/news/collaborative-design-architecture-professors-earn-aia-chicago-citation-merit",
+      "date": "2026-11-19",
+      "type": "News",
+      "summary_en": "Crate Town, a community-centered architectural installation designed by Illinois Institute of Technology School of Architecture Visiting Assistant Professor Claudia Ansorena and Adjunct Professor...",
+      "source": "IIT News",
+      "category": "academic"
+    },
+    {
+      "title": "When Is a Loss Not a Loss?",
+      "url": "https://www.iit.edu/news/when-loss-not-loss",
+      "date": "2026-11-19",
+      "type": "News",
+      "summary_en": "Anthropic is in the midst of a landmark stock market debut in November 2026. Founded in 2021 by seven co-founders, most of them former OpenAI researchers, the company develops the Claude family of...",
+      "source": "IIT News",
+      "category": "general"
+    },
+    {
+      "title": "Illinois Tech Expands AI Education to Prepare Grads for the Next Generation of Careers",
+      "url": "https://www.iit.edu/news/illinois-tech-expands-ai-education-prepare-grads-next-generation-careers",
+      "date": "2026-11-19",
+      "type": "News",
+      "summary_en": "Illinois Tech is expanding artificial intelligence education through its new AI+ degree pathways, undergraduate certificates, and hands-on development opportunities that prepare students to combine...",
+      "source": "IIT News",
+      "category": "general"
+    }
+  ]
+}
