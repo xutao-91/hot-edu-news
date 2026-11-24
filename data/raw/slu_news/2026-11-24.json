@@ -1,0 +1,26 @@
+{
+  "source": "Saint Louis University News",
+  "source_url": "https://www.slu.edu/news/archive.php",
+  "crawled_at": "2026-11-24T17:57:29.897007",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Missouri Voters Keep Their Artificial Trees Up until January",
+      "url": "https://www.slu.edu/news/2026/november/slu-poll-holidays.php",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "A majority of likely Missouri voters decorate an artificial Christmas tree and keep it up until January, according to the SLU/YouGov Poll. The August 2026 SLU/YouGov Poll surveyed 900 likely Missouri voters about their holiday habits, including when they start shopping, what kind of Christmas tree they purchase and how long decorations stay up.",
+      "source": "SLU News",
+      "category": "general"
+    },
+    {
+      "title": "TurkeyPalooza Helps Provide Thanksgiving Dinner to Community Neighbors in Need",
+      "url": "https://www.slu.edu/news/2026/november/turkeypalooza-campus-kitchen.php",
+      "date": "2026-11-21",
+      "type": "News",
+      "summary_en": "Student volunteers gathered at the Saint Louis University Campus Kitchen to prepare 200 Thanksgiving dinners for the St. Louis community.",
+      "source": "SLU News",
+      "category": "general"
+    }
+  ]
+}

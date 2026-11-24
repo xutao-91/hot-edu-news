@@ -36238,5 +36238,533 @@
     "fetch_time": "2026-11-22T19:00:13.028740",
     "title": "TurkeyPalooza Helps Provide Thanksgiving Dinner to Community Neighbors in Need",
     "category": "education"
+  },
+  "https://www.augie.edu/news/2026/students-leave-their-mark-augustana-through-campus-mural": {
+    "source": "augie_news",
+    "fetch_time": "2026-11-24T17:57:24.382534",
+    "title": "Students Leave Their Mark on Augustana Through Campus Mural",
+    "category": "education"
+  },
+  "https://bridgemi.com/michigan-education-watch/mott-community-college-president-fired/": {
+    "source": "bridgemi",
+    "fetch_time": "2026-11-24T17:57:24.475804",
+    "title": "Mott Community College president fired",
+    "category": "education"
+  },
+  "https://bridgemi.com/michigan-education-watch/3-michigan-training-programs-pass-first-step-for-new-federal-grant/": {
+    "source": "bridgemi",
+    "fetch_time": "2026-11-24T17:57:24.475804",
+    "title": "3 Michigan training programs pass first step for new federal grant",
+    "category": "education"
+  },
+  "https://bridgemi.com/michigan-education-watch/michigan-schools-face-librarian-shortage-widening-gaps-in-student-resources/": {
+    "source": "bridgemi",
+    "fetch_time": "2026-11-24T17:57:24.475804",
+    "title": "Michigan schools face librarian shortage, widening gaps in student resources",
+    "category": "education"
+  },
+  "https://www.ecampusnews.com/campus-leadership/2026/11/23/what-the-blue-wave-could-mean-for-higher-education/": {
+    "source": "ecampus_news",
+    "fetch_time": "2026-11-24T17:57:24.480453",
+    "title": "What the blue wave could mean for higher education",
+    "category": "education"
+  },
+  "https://www.csis.org/events/un-due-reboot": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "The UN is Due for a Reboot",
+    "category": "general"
+  },
+  "https://www.csis.org/events/energy-shots-energy-cornucopia-2026s-biggest-stories": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Energy Shots | Energy Cornucopia: 2026's Biggest Stories",
+    "category": "general"
+  },
+  "https://www.csis.org/events/future-technology-and-human-rights": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "The Future of Technology and Human Rights",
+    "category": "general"
+  },
+  "https://www.csis.org/events/director-erica-schwartzs-vision-cdc": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Director Erica Schwartz’s Vision for the CDC",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/can-bukeles-show-force-bring-peace-haiti": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Can Bukele’s Show of Force Bring Peace to Haiti?",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/data-vulnerabilities-us-china-competition": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Data Vulnerabilities in U.S.-China Competition",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/loopholes-are-exporters-not-just-taxpayers": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Loopholes Are for Exporters, Not Just Taxpayers",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/evolution-energy-markets-2026-supply-bottlenecks-and-search-problem-free-barrels": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Evolution of Energy Markets in 2026: Supply Bottlenecks and the Search for Problem-Free Barrels",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/what-chinas-recent-military-surge-was-and-wasnt": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "What China’s Recent Military Surge Was—and Wasn’t",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/spectrum-policy-and-ai-leadership-us-military-advantage": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Spectrum Policy and AI Leadership as U.S. Military Advantage",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/winning-space-race-will-require-diplomatic-victory-wrc-27": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Winning the Space Race Will Require a Diplomatic Victory at WRC-27",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/rising-us-yields-and-their-implications-emerging-markets": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "Rising U.S. Yields and Their Implications for Emerging Markets",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/national-security-and-competition-policy-innovation-procurement-national-champions": {
+    "source": "csis",
+    "fetch_time": "2026-11-24T17:57:24.691212",
+    "title": "National Security and Competition Policy: Innovation, Procurement, and National Champions",
+    "category": "semiconductor"
+  },
+  "https://www.acenet.edu/News-Room/Pages/ACE-Higher-Education-Groups-Urge-Congress-to-Complete-FY-2027-Spending-Bills.aspx": {
+    "source": "ace",
+    "fetch_time": "2026-11-24T17:57:25.574378",
+    "title": "ACE, Higher Education Groups Urge Congress to Complete FY 2027 Spending Bills, Protect Student Aid and Research",
+    "category": "education"
+  },
+  "https://www.acenet.edu/News-Room/Pages/Federal-Courts-Block-Trump-Admin-Restrictions-on-Intl-Students.aspx": {
+    "source": "ace",
+    "fetch_time": "2026-11-24T17:57:25.574378",
+    "title": "Federal Courts Block Two Trump Administration Restrictions on International Students",
+    "category": "education"
+  },
+  "https://www.brookings.edu/articles/measuring-scaling-mindset-education/": {
+    "source": "brookings",
+    "fetch_time": "2026-11-24T17:57:25.635517",
+    "title": "We tried measuring a ‘scaling mindset’ for education improvement. Here’s why it didn’t work",
+    "category": "education"
+  },
+  "https://www.iit.edu/news/chicago-kent-professor-celebrates-mc-lytes-rock-roll-hall-fame-induction": {
+    "source": "iit_news",
+    "fetch_time": "2026-11-24T17:57:25.650868",
+    "title": "Chicago-Kent Professor Celebrates MC Lyte’s Rock & Roll Hall of Fame Induction",
+    "category": "education"
+  },
+  "https://news.iu.edu/live/news/54670-iu-bloomington-ranks-fourth-nationally-for-study": {
+    "source": "iu_news",
+    "fetch_time": "2026-11-24T17:57:25.788164",
+    "title": "IU Bloomington ranks fourth nationally for study abroad in latest Open Doors Report",
+    "category": "general"
+  },
+  "https://news.iu.edu/live/news/54665-indiana-university-receives-25m-from-lilly-endowment-t": {
+    "source": "iu_news",
+    "fetch_time": "2026-11-24T17:57:25.788164",
+    "title": "Indiana University receives $25M from Lilly Endowment to drive AI innovation",
+    "category": "education"
+  },
+  "https://education.indiana.edu/news/2026/jul-dec/2026-11-23-seven-research-backed-tips-for-putting-gratitude-into-action.html": {
+    "source": "iu_education",
+    "fetch_time": "2026-11-24T17:57:25.823794",
+    "title": "7 research-backed tips for putting gratitude into action",
+    "category": "education"
+  },
+  "https://heartland.org/opinion/mobile-madness/": {
+    "source": "heartland_education",
+    "fetch_time": "2026-11-24T17:57:26.138637",
+    "title": "Mobile Madness",
+    "category": "ai"
+  },
+  "https://news.nd.edu/news/two-notre-dame-theologians-named-consultors-to-the-dicastery-for-the-eastern-churches-by-pope-leo-xiv/": {
+    "source": "nd_news",
+    "fetch_time": "2026-11-24T17:57:27.205098",
+    "title": "Two Notre Dame theologians named consultors to the Dicastery for the Eastern Churches by Pope Leo XIV",
+    "category": "semiconductor"
+  },
+  "https://science.nd.edu/news-and-media/news/notre-dame-scholars-collaborate-to-advance-tuberculosis-research/": {
+    "source": "nd_science",
+    "fetch_time": "2026-11-24T17:57:27.218556",
+    "title": "Notre Dame scholars collaborate to advance tuberculosis research",
+    "category": "general"
+  },
+  "https://science.nd.edu/news-and-media/news/dipanjan-chaudhuri-contributes-to-understanding-of-quantum-materials/": {
+    "source": "nd_science",
+    "fetch_time": "2026-11-24T17:57:27.218556",
+    "title": "Dipanjan Chaudhuri contributes to understanding of quantum materials",
+    "category": "quantum"
+  },
+  "https://science.nd.edu/news-and-media/news/notre-dame-researchers-tackle-cytomegalovirus-the-leading-infectious-cause-of-birth-defects-worldwide/": {
+    "source": "nd_science",
+    "fetch_time": "2026-11-24T17:57:27.218556",
+    "title": "Notre Dame researchers tackle Cytomegalovirus, the leading infectious cause of birth defects worldwide",
+    "category": "general"
+  },
+  "https://news.northwestern.edu/stories/2026/11/campus-reading-program-explores-enlightened-disagreement-in-vigil": {
+    "source": "northwestern_news",
+    "fetch_time": "2026-11-24T17:57:27.750898",
+    "title": "Campus Reading Program explores enlightened disagreement in ‘Vigil’",
+    "category": "general"
+  },
+  "https://news.northwestern.edu/stories/2026/11/northwestern-celebrates-streeterville-campus-centennial": {
+    "source": "northwestern_news",
+    "fetch_time": "2026-11-24T17:57:27.750898",
+    "title": "‘Chicago looks good in purple’",
+    "category": "semiconductor"
+  },
+  "https://www.news.iastate.edu/news/iowa-state-professor-elevates-student-learning-new-teaching-case-study": {
+    "source": "iastate_news",
+    "fetch_time": "2026-11-24T17:57:28.107874",
+    "title": "Iowa State professor elevates student learning with new teaching case study",
+    "category": "education"
+  },
+  "https://www.news.iastate.edu/news/helping-rural-communities-prepare-resilient-energy-future": {
+    "source": "iastate_news",
+    "fetch_time": "2026-11-24T17:57:28.107874",
+    "title": "Helping rural communities prepare for resilient energy future",
+    "category": "education"
+  },
+  "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-11-24T17:57:28.438879",
+    "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
+    "category": "ai"
+  },
+  "https://www.pewresearch.org/global/2026/11/23/americans-increasingly-see-strains-in-us-germany-ties/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-11-24T17:57:28.438879",
+    "title": "Americans Increasingly See Strains in U.S.-Germany Ties as Germans Remain Pessimistic",
+    "category": "ai"
+  },
+  "https://www.pewresearch.org/journalism/2026/11/23/how-americans-followed-the-2026-midterm-results/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-11-24T17:57:28.438879",
+    "title": "How Americans Followed the 2026 Midterm Results",
+    "category": "semiconductor"
+  },
+  "https://www.pewresearch.org/short-reads/2026/11/23/74-of-us-latinos-say-theyve-seen-or-heard-about-ice-activity-in-their-local-area/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-11-24T17:57:28.438879",
+    "title": "74% of U.S. Latinos Say They’ve Seen or Heard About ICE Activity in Their Local Area",
+    "category": "ai"
+  },
+  "https://www.pewresearch.org/short-reads/2026/11/23/democratic-wave-sweeps-in-more-split-senate-delegations/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-11-24T17:57:28.438879",
+    "title": "Democratic Wave Sweeps In More Split Senate Delegations",
+    "category": "semiconductor"
+  },
+  "https://www.nea.org/about-nea/media-center/press-releases/nea-president-moss-pritzker-put-illinois-students-first": {
+    "source": "nea_news",
+    "fetch_time": "2026-11-24T17:57:28.710452",
+    "title": "NEA President Moss: Pritzker put Illinois students first",
+    "category": "education"
+  },
+  "https://polytechnic.purdue.edu/newsroom/purdue-themed-entertainment-students-expand-industry-connections-iaapa-expo-2026": {
+    "source": "purdue_polytechnic",
+    "fetch_time": "2026-11-24T17:57:28.942330",
+    "title": "Purdue themed entertainment students expand industry connections at IAAPA Expo 2026",
+    "category": "education"
+  },
+  "https://polytechnic.purdue.edu/newsroom/purdue-polytechnic-honors-graduate-research-winners-2026-poster-day": {
+    "source": "purdue_polytechnic",
+    "fetch_time": "2026-11-24T17:57:28.942330",
+    "title": "Purdue Polytechnic honors graduate research winners at 2026 Poster Day",
+    "category": "semiconductor"
+  },
+  "https://polytechnic.purdue.edu/newsroom/11-purdue-polytechnic-faculty-recognized-major-research-funding-achievements": {
+    "source": "purdue_polytechnic",
+    "fetch_time": "2026-11-24T17:57:28.942330",
+    "title": "11 Purdue Polytechnic faculty recognized for major research funding achievements",
+    "category": "semiconductor"
+  },
+  "https://polytechnic.purdue.edu/newsroom/purdue-polytechnic-designer-payton-drake-named-purdue-brand-champion": {
+    "source": "purdue_polytechnic",
+    "fetch_time": "2026-11-24T17:57:28.942330",
+    "title": "Purdue Polytechnic designer Payton Drake named Purdue Brand Champion",
+    "category": "semiconductor"
+  },
+  "https://news.ku.edu/news/article/ku-study-gathers-data-center-policies-from-all-50-states-finds-chaotic-nature-in-approaches": {
+    "source": "ku_news",
+    "fetch_time": "2026-11-24T17:57:29.240498",
+    "title": "KU study gathers data center policies from all 50 states, finds ‘chaotic’ nature in approaches",
+    "category": "education"
+  },
+  "https://www.rand.org/pubs/external_publications/EP71517.html": {
+    "source": "rand",
+    "fetch_time": "2026-11-24T17:57:29.464715",
+    "title": "Problematic Generative AI Use: The Next Frontier of Problematic Usage of the Internet",
+    "category": "ai"
+  },
+  "https://today.uic.edu/the-dual-beat-of-dr-gino-romo/": {
+    "source": "uic_today",
+    "fetch_time": "2026-11-24T17:57:29.593805",
+    "title": "The dual beat of Dr. Gino Romo",
+    "category": "semiconductor"
+  },
+  "https://today.uic.edu/uic-scientist-receives-1-2m-to-probe-molecular-origins-of-life/": {
+    "source": "uic_today",
+    "fetch_time": "2026-11-24T17:57:29.593805",
+    "title": "UIC scientist receives $1.2M to probe molecular origins of life",
+    "category": "semiconductor"
+  },
+  "https://news.uchicago.edu/story/uchicago-endowment-ended-fy26-119-billion": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-11-24T17:57:29.660853",
+    "title": "UChicago endowment ended FY26 at $11.9 billion",
+    "category": "semiconductor"
+  },
+  "https://news.uchicago.edu/story/odyssey-declaration-arts-humanities-day-2026-revisits-texts-shape-us": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-11-24T17:57:29.660853",
+    "title": "From ‘The Odyssey’ to the Declaration, Arts & Humanities Day 2026 revisits the texts that shape us",
+    "category": "semiconductor"
+  },
+  "https://news.uchicago.edu/story/uchicago-scholars-debate-declaration-250-years-later": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-11-24T17:57:29.660853",
+    "title": "UChicago scholars debate the Declaration, 250 years later",
+    "category": "semiconductor"
+  },
+  "https://news.uchicago.edu/high-prices-black-friday-bargains-and-urge-splurge": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-11-24T17:57:29.660853",
+    "title": "High Prices, Black Friday Bargains, and the Urge to Splurge",
+    "category": "ai"
+  },
+  "https://news.uchicago.edu/story/2026-economic-outlook-examine-ai-boom-post-election-landscape": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-11-24T17:57:29.660853",
+    "title": "2026 Economic Outlook to examine AI boom, post-election landscape",
+    "category": "ai"
+  },
+  "https://www.huffpost.com/entry/this-seemingly-harmless-nighttime-behavior-could-be-harming-your-heart-health-g_l_6aff1596e4b0976dc49fda98": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-11-24T17:57:29.660853",
+    "title": "This Seemingly Harmless Nighttime Behavior Could Be Harming Your Heart Health",
+    "category": "general"
+  },
+  "https://www.wsj.com/us-news/how-new-yorks-billionaire-top-cop-and-socialist-mayor-are-making-it-work-1ad4f7fc": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-11-24T17:57:29.660853",
+    "title": "How New York’s Billionaire Top Cop and Socialist Mayor Are Making It Work",
+    "category": "ai"
+  },
+  "https://insideuni.uni.edu/campus-community/uni-vs-kansas-where-watch-and-look-back-2010-upset": {
+    "source": "uni_news",
+    "fetch_time": "2026-11-24T17:57:29.974666",
+    "title": "UNI vs. Kansas: Where to watch and a look back at the 2010 upset",
+    "category": "general"
+  },
+  "https://insideuni.uni.edu/campus-community/turning-passion-purpose-how-paraeducator-katie-crow-earning-her-teaching-degree": {
+    "source": "uni_news",
+    "fetch_time": "2026-11-24T17:57:29.974666",
+    "title": "Turning passion into purpose: How paraeducator Katie Crow is earning her teaching degree online",
+    "category": "education"
+  },
+  "https://insideuni.uni.edu/education/these-future-teachers-will-lead-classrooms-just-three-years": {
+    "source": "uni_news",
+    "fetch_time": "2026-11-24T17:57:29.974666",
+    "title": "These future teachers will lead classrooms in just three years",
+    "category": "education"
+  },
+  "https://insideuni.uni.edu/education/unis-colleen-mulholland-joins-national-council-shaping-how-teachers-are-prepared-age-ai": {
+    "source": "uni_news",
+    "fetch_time": "2026-11-24T17:57:29.974666",
+    "title": "UNI’s Colleen Mulholland joins national council shaping how teachers are prepared for the age of AI",
+    "category": "education"
+  },
+  "https://insideuni.uni.edu/young-owner-reels-business-opportunity-support-uni-sbdc": {
+    "source": "uni_news",
+    "fetch_time": "2026-11-24T17:57:29.974666",
+    "title": "Young owner reels in business opportunity with support from UNI SBDC",
+    "category": "general"
+  },
+  "https://www.slu.edu/news/2026/november/slu-poll-holidays.php": {
+    "source": "slu_news",
+    "fetch_time": "2026-11-24T17:57:29.982368",
+    "title": "Missouri Voters Keep Their Artificial Trees Up until January",
+    "category": "semiconductor"
+  },
+  "https://news.unl.edu/article/pershing-jump-started-nebraska-us-enduring-tradition-of-military-support": {
+    "source": "unl_news",
+    "fetch_time": "2026-11-24T17:57:30.324068",
+    "title": "Pershing jump-started Nebraska U's enduring tradition of military support",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/10-nebraska-graduates-who-served-their-country-and-shaped-americas-story": {
+    "source": "unl_news",
+    "fetch_time": "2026-11-24T17:57:30.324068",
+    "title": "10 Nebraska graduates who served their country and shaped America's story",
+    "category": "semiconductor"
+  },
+  "https://news.unl.edu/article/nutech-ventures-announces-first-ever-innovation-advancement-fund-award-winners": {
+    "source": "unl_news",
+    "fetch_time": "2026-11-24T17:57:30.324068",
+    "title": "NUtech Ventures announces first-ever Innovation Advancement Fund award winners",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/research-and-root-beer-floats-introduces-students-to-undergraduate-research": {
+    "source": "unl_news",
+    "fetch_time": "2026-11-24T17:57:30.324068",
+    "title": "'Research and Root Beer Floats' introduces students to undergraduate research",
+    "category": "education"
+  },
+  "https://news.unl.edu/article/barta-brings-the-kitchen-to-the-classroom-with-nebraskas-first-charlie-cart": {
+    "source": "unl_news",
+    "fetch_time": "2026-11-24T17:57:30.324068",
+    "title": "Barta brings the kitchen to the classroom with Nebraska’s first Charlie Cart",
+    "category": "general"
+  },
+  "https://news.wisc.edu/uw-madison-ranked-7th-among-all-american-research-universities/": {
+    "source": "uw_news",
+    "fetch_time": "2026-11-24T17:57:30.491464",
+    "title": "UW–Madison ranked 7th among all American research universities",
+    "category": "education"
+  },
+  "https://news.wisc.edu/badger-mens-soccer-advances-in-ncaa-tournament-in-front-of-record-home-crowd/": {
+    "source": "uw_news",
+    "fetch_time": "2026-11-24T17:57:30.491464",
+    "title": "Badger men’s soccer advances in NCAA tournament in front of record home crowd",
+    "category": "general"
+  },
+  "https://news.wisc.edu/preserving-traditions-in-a-time-of-change/": {
+    "source": "uw_news",
+    "fetch_time": "2026-11-24T17:57:30.491464",
+    "title": "Preserving traditions in a time of change",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/releases/2026/11/gas-prices-plunge-ahead-of-thanksgiving-just-as-president-trump-predicted/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-11-24T17:57:30.668594",
+    "title": "Gas Prices Plunge Ahead of Thanksgiving — Just as President Trump Predicted",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-11-24T17:57:30.668594",
+    "title": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/presidential-actions/2026/11/expeditious-enforcement-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-11-24T17:57:30.668594",
+    "title": "Expeditious Enforcement of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/fact-sheets/2026/11/fact-sheet-president-donald-j-trump-ensures-expeditious-enforcements-of-capital-sentences-and-the-pursuit-of-justice-for-victims-of-heinous-crimes/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-11-24T17:57:30.668594",
+    "title": "Fact Sheet: President Donald J. Trump Ensures Expeditious Enforcements of Capital Sentences and the Pursuit of Justice for Victims of Heinous Crimes",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/releases/2026/11/president-trump-stands-with-victims-families-as-newsom-grants-mass-clemency-to-depraved-killers/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-11-24T17:57:30.668594",
+    "title": "President Trump Stands with Victims’ Families as Newsom Grants Mass Clemency to Depraved Killers",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-11-24T17:57:30.668594",
+    "title": "First Lady Melania Trump Hails America’s Armed Forces",
+    "category": "ai"
+  },
+  "https://www.whitehouse.gov/releases/2026/11/icymi-white-house-convenes-elite-team-to-prevent-air-traffic-outages-ahead-of-thanksgiving/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-11-24T17:57:30.668594",
+    "title": "ICYMI: “White House Convenes Elite Team To Prevent Air Traffic Outages Ahead Of Thanksgiving”",
+    "category": "ai"
+  },
+  "https://www.whitehouse.gov/releases/2026/11/voting-begins-for-the-2026-national-thanksgiving-turkey-pardon-ceremony/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-11-24T17:57:30.668594",
+    "title": "Voting Begins for the 2026 National Thanksgiving Turkey Pardon Ceremony",
+    "category": "general"
+  },
+  "https://engineering.washu.edu/news/2026/McKelvey-Engineering-faculty-student-among-2026-Provosts-Research-Excellence-Award-recipients.html": {
+    "source": "washu_engineering",
+    "fetch_time": "2026-11-24T17:57:30.808797",
+    "title": "McKelvey Engineering faculty, student among 2026 Provost’s Research Excellence Award recipients",
+    "category": "education"
+  },
+  "https://showme.missouri.edu/2026/mizzou-celebrates-memorial-student-union-tower-centennial/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-11-24T17:57:30.850776",
+    "title": "Mizzou celebrates Memorial Student Union Tower centennial",
+    "category": "education"
+  },
+  "https://source.washu.edu/2026/11/when-good-science-isnt-enough/": {
+    "source": "washu_source",
+    "fetch_time": "2026-11-24T17:57:31.121913",
+    "title": "When good science isn’t enough",
+    "category": "ai"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1007-purdue-global-nuclear-energy-economic-summit-indiana-nuclear-economy": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-11-24T17:57:31.213821",
+    "title": "Purdue hosts Global Nuclear Energy Economic Summit to advance Indiana's role in nuclear innovation",
+    "category": "semiconductor"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-purdue-drone-research-autonomous-aviation-midwest-uas-test-site": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-11-24T17:57:31.213821",
+    "title": "Purdue drone research advances frontiers of autonomous aviation",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-purdue-hevo-wireless-charging-partnership-electric-vehicles": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-11-24T17:57:31.213821",
+    "title": "HEVO and Purdue researchers announce partnership to advance dynamic wireless power transfer",
+    "category": "semiconductor"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-purdue-engineering-faculty-newly-issued-patents-november": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-11-24T17:57:31.213821",
+    "title": "November Edition: Newly Issued Patents",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-purdue-engineering-gift-guide-stem-toys-inspire": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-11-24T17:57:31.213821",
+    "title": "Purdue's 2026 Engineering Gift Guide spotlights more than 40 STEM toys, gifts",
+    "category": "education"
+  },
+  "https://today.wayne.edu/news/2026/11/24/wayne-state-named-a-best-college-for-future-leaders-by-time-magazine-70637": {
+    "source": "wayne_news",
+    "fetch_time": "2026-11-24T17:57:42.228896",
+    "title": "Wayne State named a Best College for Future Leaders by TIME magazine",
+    "category": "education"
+  },
+  "https://applebaum.wayne.edu/news/wsu-applebaum-celebrates-research-and-discovery-at-23rd-annual-college-research-day-70623": {
+    "source": "wayne_news",
+    "fetch_time": "2026-11-24T17:57:42.228896",
+    "title": "WSU Applebaum celebrates research and discovery at 23rd annual College Research Day",
+    "category": "education"
+  },
+  "https://ceid.wayne.edu/news/dr-matthew-seeger-receives-national-communication-associations-distinguished-scholar-award-70627": {
+    "source": "wayne_news",
+    "fetch_time": "2026-11-24T17:57:42.228896",
+    "title": "Dr. Matthew Seeger receives National Communication Association's Distinguished Scholar Award",
+    "category": "semiconductor"
   }
 }

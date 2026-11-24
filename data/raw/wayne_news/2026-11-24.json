@@ -1,0 +1,35 @@
+{
+  "source": "Wayne State University News",
+  "source_url": "https://today.wayne.edu/news",
+  "crawled_at": "2026-11-24T17:57:42.195486",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Wayne State named a Best College for Future Leaders by TIME magazine",
+      "url": "https://today.wayne.edu/news/2026/11/24/wayne-state-named-a-best-college-for-future-leaders-by-time-magazine-70637",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    },
+    {
+      "title": "WSU Applebaum celebrates research and discovery at 23rd annual College Research Day",
+      "url": "https://applebaum.wayne.edu/news/wsu-applebaum-celebrates-research-and-discovery-at-23rd-annual-college-research-day-70623",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "research"
+    },
+    {
+      "title": "Dr. Matthew Seeger receives National Communication Association's Distinguished Scholar Award",
+      "url": "https://ceid.wayne.edu/news/dr-matthew-seeger-receives-national-communication-associations-distinguished-scholar-award-70627",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    }
+  ]
+}

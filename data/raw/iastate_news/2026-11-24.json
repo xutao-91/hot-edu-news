@@ -1,0 +1,26 @@
+{
+  "source": "Iowa State University News",
+  "source_url": "https://www.news.iastate.edu/news-releases",
+  "crawled_at": "2026-11-24T17:57:28.036890",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Iowa State professor elevates student learning with new teaching case study",
+      "url": "https://www.news.iastate.edu/news/iowa-state-professor-elevates-student-learning-new-teaching-case-study",
+      "date": "2026-11-24",
+      "type": "Innovation and Research",
+      "summary_en": "A new teaching case study co-authored by Natallia Gray, dean's teaching fellow in healthcare management at Iowa State, is helping students learn a critical healthcare lesson: successful treatment does not always mean a positive patient experience. Through the case, students explore how communication, staffing, policies and organizational culture shape care, while building the skills needed to impr",
+      "source": "Iowa State News",
+      "category": "students"
+    },
+    {
+      "title": "Helping rural communities prepare for resilient energy future",
+      "url": "https://www.news.iastate.edu/news/helping-rural-communities-prepare-resilient-energy-future",
+      "date": "2026-11-23",
+      "type": "Innovation and Research",
+      "summary_en": "Students and faculty from Iowa State partnered with the rural town of Algona to assess energy usage and prepare for future electricity needs.",
+      "source": "Iowa State News",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-11-24T17:57:30.456455",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "UW–Madison ranked 7th among all American research universities",
+      "url": "https://news.wisc.edu/uw-madison-ranked-7th-among-all-american-research-universities/",
+      "date": "November 24, 2026",
+      "type": "News",
+      "summary_en": "The university spent a record $1.95 billion in research expenditures to place among the top 10 in national research rankings.",
+      "source": "UW-Madison News",
+      "category": "research"
+    },
+    {
+      "title": "Badger men’s soccer advances in NCAA tournament in front of record home crowd",
+      "url": "https://news.wisc.edu/badger-mens-soccer-advances-in-ncaa-tournament-in-front-of-record-home-crowd/",
+      "date": "November 23, 2026",
+      "type": "News",
+      "summary_en": "In its first NCAA tournament appearance since 2017, UW defeated Charlotte to advance to the round of 16.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Preserving traditions in a time of change",
+      "url": "https://news.wisc.edu/preserving-traditions-in-a-time-of-change/",
+      "date": "November 23, 2026",
+      "type": "News",
+      "summary_en": "During a campus visit, Go Big Read author and travel journalist Eliot Stein talks about exploring the world — and the life-changing value of study abroad.",
+      "source": "UW-Madison News",
+      "category": "general"
+    }
+  ]
+}

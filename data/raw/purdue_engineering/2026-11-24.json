@@ -1,0 +1,53 @@
+{
+  "source": "Purdue University College of Engineering",
+  "source_url": "https://engineering.purdue.edu/Engr/AboutUs/News/all-news",
+  "crawled_at": "2026-11-24T17:57:31.182939",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "Purdue hosts Global Nuclear Energy Economic Summit to advance Indiana's role in nuclear innovation",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1007-purdue-global-nuclear-energy-economic-summit-indiana-nuclear-economy",
+      "date": "November 24, 2026",
+      "type": "News",
+      "summary_en": "Nuclear energy leaders from government, industry, academia and finance gathered in Indianapolis for the Global Nuclear Energy Economic Summit, a two-day event focused on the future of nuclear power and Indiana’s potential role in the emerging nuclear economy.",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    },
+    {
+      "title": "Purdue drone research advances frontiers of autonomous aviation",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-purdue-drone-research-autonomous-aviation-midwest-uas-test-site",
+      "date": "November 24, 2026",
+      "type": "News",
+      "summary_en": "Purdue University researchers are using a narrow strip of western Indiana skies as a real-life laboratory to advance the nationwide application of aerial drones in transportation, safety and agriculture.",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    },
+    {
+      "title": "HEVO and Purdue researchers announce partnership to advance dynamic wireless power transfer",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-purdue-hevo-wireless-charging-partnership-electric-vehicles",
+      "date": "November 24, 2026",
+      "type": "News",
+      "summary_en": "Collaboration focuses on developing and commercializing interoperable stationary, dynamic and bidirectional wireless power transfer technologies within a common vehicle architecture",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    },
+    {
+      "title": "November Edition: Newly Issued Patents",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-purdue-engineering-faculty-newly-issued-patents-november",
+      "date": "November 24, 2026",
+      "type": "News",
+      "summary_en": "Congratulations to Purdue University researchers who recently received 18 patents on their intellectual property from the U.S. Patent and Trademark Office.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "Purdue's 2026 Engineering Gift Guide spotlights more than 40 STEM toys, gifts",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-purdue-engineering-gift-guide-stem-toys-inspire",
+      "date": "November 24, 2026",
+      "type": "News",
+      "summary_en": "Purdue University has released its 13th annual Engineering Gift Guide, featuring 49 carefully selected toys and tools designed to spark curiosity and learning in engineering among children and teens.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    }
+  ]
+}

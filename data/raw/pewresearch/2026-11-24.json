@@ -1,0 +1,79 @@
+{
+  "source": "Pew Research Center",
+  "source_url": "https://www.pewresearch.org/publications/",
+  "crawled_at": "2026-11-24T17:57:28.364059",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
+      "url": "https://www.pewresearch.org/decoded/2026/11/24/can-ai-research-tools-help-code-data-about-restrictions-on-religion/",
+      "date": "Nov 24, 2026",
+      "type": "decoded",
+      "categories": [
+        "Coding How To",
+        "Communicating Findings",
+        "Data Science"
+      ],
+      "summary_en": "We ran two experiments to see whether AI could make the process of manually coding data easier for humans to complete.",
+      "source": "Pew Research Center",
+      "category": "technology"
+    },
+    {
+      "title": "Americans Increasingly See Strains in U.S.-Germany Ties as Germans Remain Pessimistic",
+      "url": "https://www.pewresearch.org/global/2026/11/23/americans-increasingly-see-strains-in-us-germany-ties/",
+      "date": "Nov 23, 2026",
+      "type": "report",
+      "categories": [
+        "International Affairs"
+      ],
+      "summary_en": "A growing share of Americans, especially Democrats, say U.S.-German relations are bad. Most Germans continue to hold this view.",
+      "source": "Pew Research Center",
+      "category": "technology"
+    },
+    {
+      "title": "How Americans Followed the 2026 Midterm Results",
+      "url": "https://www.pewresearch.org/journalism/2026/11/23/how-americans-followed-the-2026-midterm-results/",
+      "date": "Nov 23, 2026",
+      "type": "report",
+      "categories": [
+        "Election 2026",
+        "Election News 2",
+        "Politics Media 1",
+        "Us Elections Voters",
+        "Uncategorized"
+      ],
+      "summary_en": "90% of Americans say they’ve heard about the results of the 2026 midterm elections, and most went looking for information about the results rather than happening to come across them.",
+      "source": "Pew Research Center",
+      "category": "general"
+    },
+    {
+      "title": "74% of U.S. Latinos Say They’ve Seen or Heard About ICE Activity in Their Local Area",
+      "url": "https://www.pewresearch.org/short-reads/2026/11/23/74-of-us-latinos-say-theyve-seen-or-heard-about-ice-activity-in-their-local-area/",
+      "date": "Nov 23, 2026",
+      "type": "short reads",
+      "categories": [
+        "Border Security Enforcement",
+        "Federal Government",
+        "Hispanics Latinos"
+      ],
+      "summary_en": "Nearly three-quarters of U.S. Latinos say they’ve seen or heard ICE conducting arrests or raids in their local area in the past six months.",
+      "source": "Pew Research Center",
+      "category": "general"
+    },
+    {
+      "title": "Democratic Wave Sweeps In More Split Senate Delegations",
+      "url": "https://www.pewresearch.org/short-reads/2026/11/23/democratic-wave-sweeps-in-more-split-senate-delegations/",
+      "date": "Nov 23, 2026",
+      "type": "short reads",
+      "categories": [
+        "Congress",
+        "Election 2026",
+        "Partisanship Issues",
+        "Politics Policy"
+      ],
+      "summary_en": "When the 120th Congress convenes, 10 states will each be represented by one Democrat and one Republican in the Senate. That’s more than at any time since the 115th Congress.",
+      "source": "Pew Research Center",
+      "category": "general"
+    }
+  ]
+}

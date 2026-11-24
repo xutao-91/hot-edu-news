@@ -1,0 +1,17 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-11-24T17:57:29.407408",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Problematic Generative AI Use: The Next Frontier of Problematic Usage of the Internet",
+      "url": "https://www.rand.org/pubs/external_publications/EP71517.html",
+      "date": "Nov 23, 2026",
+      "type": "Research",
+      "summary_en": "The authors discuss problematic use of generative artificial intelligence as an emerging extension of problematic usage of the internet.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    }
+  ]
+}

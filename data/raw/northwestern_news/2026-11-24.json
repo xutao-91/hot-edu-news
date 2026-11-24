@@ -1,0 +1,26 @@
+{
+  "source": "Northwestern University News",
+  "source_url": "https://news.northwestern.edu/university-news",
+  "crawled_at": "2026-11-24T17:57:27.720581",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Campus Reading Program explores enlightened disagreement in ‘Vigil’",
+      "url": "https://news.northwestern.edu/stories/2026/11/campus-reading-program-explores-enlightened-disagreement-in-vigil",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "",
+      "source": "Northwestern News",
+      "category": "general"
+    },
+    {
+      "title": "‘Chicago looks good in purple’",
+      "url": "https://news.northwestern.edu/stories/2026/11/northwestern-celebrates-streeterville-campus-centennial",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "",
+      "source": "Northwestern News",
+      "category": "general"
+    }
+  ]
+}

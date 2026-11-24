@@ -1,0 +1,68 @@
+{
+  "source": "The PIE News",
+  "source_url": "https://thepienews.com/category/news/",
+  "crawled_at": "2026-11-24T17:57:28.545168",
+  "total_news": 6,
+  "news": [
+    {
+      "title": "Brazil’s bilingual school boom fuels study abroad ambitions",
+      "url": "https://thepienews.com/category/news/k12/",
+      "date": "2026-11-24",
+      "type": "K-12",
+      "summary_en": "The growth of bilingual education in Brazil is creating a new generation of prospective international students, with families increasingly looking beyond the US and scrutinising the return on investment of studying overseas.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Kim Martin"
+    },
+    {
+      "title": "US CPT ruling welcomed, but concerns over student confidence remain",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-11-24",
+      "type": "Policy",
+      "summary_en": "International education stakeholders have welcomed a US court ruling temporarily blocking restrictions on curricular practical training (CPT), but warn that uncertainty remains for international students.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "11 charts that explain the latest US international student data",
+      "url": "https://thepienews.com/category/news/data/",
+      "date": "2026-11-24",
+      "type": "Data",
+      "summary_en": "New international enrolments in the US fell 17.7% in 2025/26, yet eight countries sent record numbers of students. The PIE breaks down the Open Doors 2026 figures, including where Americans studied abroad.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "When universities close for Christmas, who keeps the fire burning for prospective students?",
+      "url": "https://thepienews.com/category/news/student-experience/",
+      "date": "2026-11-24",
+      "type": "Student experience",
+      "summary_en": "From tearful January intake applicants to university offers issued on Christmas Day, Karen Claffey from Uarc explains why festive admissions support isn't about call volumes – it's about being there when it matters most.",
+      "source": "The PIE News",
+      "category": "students",
+      "author": "The PIE News team"
+    },
+    {
+      "title": "Passage acquires Kira Talent from ETS in AI admissions push",
+      "url": "https://thepienews.com/category/news/acquisitions-news/",
+      "date": "2026-11-23",
+      "type": "Investor",
+      "summary_en": "Canadian AI company Passage has acquired holistic admissions assessment platform Kira Talent from ETS, expanding its presence in university admissions just three months after announcing a strategic partnership with the testing organisation.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Kim Martin"
+    },
+    {
+      "title": "Universities urged to rethink expansion at Going Global 2026",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "University leaders at Going Global 2026 called for institutions to rethink and innovate their models, warning that increased growth alone doesn’t automatically improve education quality.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Jenna O'Flynn"
+    }
+  ]
+}
