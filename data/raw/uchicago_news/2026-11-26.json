@@ -1,0 +1,62 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-11-26T23:09:20.679628",
+  "total_news": 6,
+  "news": [
+    {
+      "title": "How changes to the Endangered Species Act affect wildlife and people alike",
+      "url": "https://news.uchicago.edu/story/how-changes-endangered-species-act-affect-wildlife-and-people-alike",
+      "date": "2026-11-25",
+      "type": "News",
+      "summary_en": "UChicago environmental economist Eyal Frank explains the narrowing federal landscape on habitat protection",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "UChicago endowment ended FY26 at $11.9 billion",
+      "url": "https://news.uchicago.edu/story/uchicago-endowment-ended-fy26-119-billion",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "From ‘The Odyssey’ to the Declaration, Arts & Humanities Day 2026 revisits the texts that shape us",
+      "url": "https://news.uchicago.edu/story/odyssey-declaration-arts-humanities-day-2026-revisits-texts-shape-us",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "Faculty, artists and audiences gathered for the UChicago celebration of ideas and creative work",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "UChicago scholars debate the Declaration, 250 years later",
+      "url": "https://news.uchicago.edu/story/uchicago-scholars-debate-declaration-250-years-later",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "Event examines the meaning and enduring legacy of the historic (but once forgotten) document",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "High Prices, Black Friday Bargains, and the Urge to Splurge",
+      "url": "https://news.uchicago.edu/high-prices-black-friday-bargains-and-urge-splurge",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "ai"
+    },
+    {
+      "title": "2026 Economic Outlook to examine AI boom, post-election landscape",
+      "url": "https://news.uchicago.edu/story/2026-economic-outlook-examine-ai-boom-post-election-landscape",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "Deficits and interest rates also on the table at Dec. 9-10 events in Chicago, New York",
+      "source": "UChicago News",
+      "category": "ai"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "University of Kansas News",
+  "source_url": "https://news.ku.edu/news",
+  "crawled_at": "2026-11-26T23:09:17.556353",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "KU study gathers data center policies from all 50 states, finds ‘chaotic’ nature in approaches",
+      "url": "https://news.ku.edu/news/article/ku-study-gathers-data-center-policies-from-all-50-states-finds-chaotic-nature-in-approaches",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "Researchers at the University of Kansas have published a study in which they gathered artificial intelligence data center policies across the nation, showing a wide range of incentives, moratoria, zoning regulations and community benefit requirements. The study provides a snapshot of where such regulations are and can help communities better understand their options.",
+      "source": "KU News",
+      "category": "research"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "Augustana University News",
+  "source_url": "https://www.augie.edu/about/news",
+  "crawled_at": "2026-11-26T23:09:11.361754",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "The Girls Upstairs Give Followers a Glimpse Into Student Life at Augustana",
+      "url": "https://www.augie.edu/news/2026/girls-upstairs-give-followers-glimpse-student-life-augustana",
+      "date": "2026-11-25",
+      "type": "News",
+      "summary_en": "Augustana University students Karalynn Leach ‘29, Lenja Osborne ‘28, Marin Knott ‘29 and Claire Mahlberg ‘28 have found another way to make the most of their time in college — creating social media content together. Known as The Girls Upstairs on TikTok and Instagram, the four friends and roommates who live in Foundation Heights apartment on campus share relatable glimpses into college life — from",
+      "source": "Augustana News",
+      "category": "students"
+    },
+    {
+      "title": "Students Leave Their Mark on Augustana Through Campus Mural",
+      "url": "https://www.augie.edu/news/2026/students-leave-their-mark-augustana-through-campus-mural",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "A new mural, located in the Edith Mortenson Center, is giving Augustana University students an opportunity to leave their mark on campus. The project, featuring imagery inspired by Sioux Falls, Augustana traditions and student interests, was initiated by the Augustana Student Association (ASA) after they identified areas of campus that might benefit from more student representation.",
+      "source": "Augustana News",
+      "category": "students"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "source": "Bridge Michigan - Talent & Education",
+  "source_url": "https://bridgemi.com/category/talent-education/",
+  "crawled_at": "2026-11-26T23:09:11.429984",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Mott Community College president fired",
+      "url": "https://bridgemi.com/michigan-education-watch/mott-community-college-president-fired/",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "The board terminated the employment agreement for President Shaunda Richardson-Snell, who served as Mott’s president for two years and faced controversies.",
+      "author": "Kim Kozlowski",
+      "source": "Bridge Michigan",
+      "category": "general"
+    },
+    {
+      "title": "3 Michigan training programs pass first step for new federal grant",
+      "url": "https://bridgemi.com/michigan-education-watch/3-michigan-training-programs-pass-first-step-for-new-federal-grant/",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "Michigan has approved three short-term training programs to seek final approval from the federal government for participation in the new Workforce Pell, a historic expansion of the Pell Grant for more students.",
+      "author": "Kim Kozlowski",
+      "source": "Bridge Michigan",
+      "category": "politics"
+    },
+    {
+      "title": "Michigan schools face librarian shortage, widening gaps in student resources",
+      "url": "https://bridgemi.com/michigan-education-watch/michigan-schools-face-librarian-shortage-widening-gaps-in-student-resources/",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "Fewer than 10% of Michigan public schools have a trained librarian, limiting students’ access to books and information literacy. A statewide survey aims to document the shortage and guide solutions.",
+      "author": "Shannon Oltmann, Wayne State University",
+      "source": "Bridge Michigan",
+      "category": "policy"
+    }
+  ]
+}

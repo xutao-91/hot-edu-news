@@ -1,0 +1,26 @@
+{
+  "source": "UIC Today",
+  "source_url": "https://today.uic.edu/uicnews/section/uic-news/",
+  "crawled_at": "2026-11-26T23:09:21.205951",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "The dual beat of Dr. Gino Romo",
+      "url": "https://today.uic.edu/the-dual-beat-of-dr-gino-romo/",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "UIC grad combines two early passions: healthcare and DJing.",
+      "source": "UIC Today",
+      "category": "general"
+    },
+    {
+      "title": "UIC scientist receives $1.2M to probe molecular origins of life",
+      "url": "https://today.uic.edu/uic-scientist-receives-1-2m-to-probe-molecular-origins-of-life/",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "Sloan Foundation funding supports research on the emergence of life on Earth.",
+      "source": "UIC Today",
+      "category": "general"
+    }
+  ]
+}

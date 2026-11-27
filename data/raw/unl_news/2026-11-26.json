@@ -1,0 +1,62 @@
+{
+  "source": "University of Nebraska-Lincoln News",
+  "source_url": "https://news.unl.edu/headlines",
+  "crawled_at": "2026-11-26T23:09:21.780270",
+  "total_news": 6,
+  "news": [
+    {
+      "title": "Guenther offers food safety advice for successful Thanksgiving",
+      "url": "https://news.unl.edu/article/guenther-offers-food-safety-advice-for-successful-thanksgiving",
+      "date": "2026-11-25",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Pershing jump-started Nebraska U's enduring tradition of military support",
+      "url": "https://news.unl.edu/article/pershing-jump-started-nebraska-us-enduring-tradition-of-military-support",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "10 Nebraska graduates who served their country and shaped America's story",
+      "url": "https://news.unl.edu/article/10-nebraska-graduates-who-served-their-country-and-shaped-americas-story",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "NUtech Ventures announces first-ever Innovation Advancement Fund award winners",
+      "url": "https://news.unl.edu/article/nutech-ventures-announces-first-ever-innovation-advancement-fund-award-winners",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "'Research and Root Beer Floats' introduces students to undergraduate research",
+      "url": "https://news.unl.edu/article/research-and-root-beer-floats-introduces-students-to-undergraduate-research",
+      "date": "2026-11-24",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Barta brings the kitchen to the classroom with Nebraska’s first Charlie Cart",
+      "url": "https://news.unl.edu/article/barta-brings-the-kitchen-to-the-classroom-with-nebraskas-first-charlie-cart",
+      "date": "2026-11-23",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    }
+  ]
+}

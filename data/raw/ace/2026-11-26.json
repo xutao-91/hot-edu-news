@@ -1,0 +1,26 @@
+{
+  "source": "ACE - American Council on Education",
+  "source_url": "https://www.acenet.edu/News-Room/Pages/default.aspx?k=((ACETileType:%22News%22%20OR%20ACETileType:%22Statement%22%20OR%20ACETileType:%22Press%20Release%22))",
+  "crawled_at": "2026-11-26T23:09:13.084356",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "ACE, Higher Education Groups Urge Congress to Complete FY 2027 Spending Bills, Protect Student Aid and Research",
+      "url": "https://www.acenet.edu/News-Room/Pages/ACE-Higher-Education-Groups-Urge-Congress-to-Complete-FY-2027-Spending-Bills.aspx",
+      "date": "November 23, 2026",
+      "type": "News",
+      "summary_en": "ACE and 43 other higher education organizations are urging Congress to address a projected Pell Grant shortfall as part of their call to complete all 12 appropriations bills for fiscal year 2027.",
+      "source": "ACE",
+      "category": "federal_policy"
+    },
+    {
+      "title": "Federal Courts Block Two Trump Administration Restrictions on International Students",
+      "url": "https://www.acenet.edu/News-Room/Pages/Federal-Courts-Block-Trump-Admin-Restrictions-on-Intl-Students.aspx",
+      "date": "November 23, 2026",
+      "type": "News",
+      "summary_en": "Two federal judges in Massachusetts have blocked Trump administration policies affecting international students.",
+      "source": "ACE",
+      "category": "federal_policy"
+    }
+  ]
+}

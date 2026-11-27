@@ -1,0 +1,26 @@
+{
+  "source": "Indiana University News",
+  "source_url": "https://news.iu.edu/news/",
+  "crawled_at": "2026-11-26T23:09:13.828211",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "IU Bloomington ranks fourth nationally for study abroad in latest Open Doors Report",
+      "url": "https://news.iu.edu/live/news/54670-iu-bloomington-ranks-fourth-nationally-for-study",
+      "date": "Nov 24, 2026",
+      "type": "Global",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    },
+    {
+      "title": "Indiana University receives $25M from Lilly Endowment to drive AI innovation",
+      "url": "https://news.iu.edu/live/news/54665-indiana-university-receives-25m-from-lilly-endowment-t",
+      "date": "Nov 23, 2026",
+      "type": "Science and Technology",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    }
+  ]
+}
