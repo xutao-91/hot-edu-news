@@ -36892,5 +36892,41 @@
     "fetch_time": "2026-11-26T23:09:23.109686",
     "title": "Wayne State prepares physical therapists to meet Michigan’s growing health care needs",
     "category": "semiconductor"
+  },
+  "https://www.augie.edu/index%2Ephp/news/2026/girls-upstairs-give-followers-glimpse-student-life-augustana": {
+    "source": "augie_news",
+    "fetch_time": "2026-11-28T19:00:06.356217",
+    "title": "The Girls Upstairs Give Followers a Glimpse Into Student Life at Augustana",
+    "category": "education"
+  },
+  "https://www.ecampusnews.com/campus-leadership/2026/11/27/is-your-survey-invitation-landing-in-spam-ten-ways-researchers-can-reach-their-participants/": {
+    "source": "ecampus_news",
+    "fetch_time": "2026-11-28T19:00:06.530568",
+    "title": "Is your survey invitation landing in SPAM? Ten ways researchers can reach their participants",
+    "category": "education"
+  },
+  "https://science.nd.edu/news-and-media/news/fda-approves-drug-to-treat-infant-onset-niemann-pick-type-c/": {
+    "source": "nd_science",
+    "fetch_time": "2026-11-28T19:00:09.612071",
+    "title": "FDA approves drug to treat infant-onset Niemann-Pick Type C",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine": {
+    "source": "csis",
+    "fetch_time": "2026-11-28T19:00:13.760119",
+    "title": "Unmanned Systems, U.S. Drone Investment, and Lessons from Ukraine",
+    "category": "ai"
+  },
+  "https://www.csis.org/index%2ephp/analysis/us-governments-deal-buy-lukoils-assets-explained": {
+    "source": "csis",
+    "fetch_time": "2026-11-28T19:00:13.760119",
+    "title": "The U.S. Government’s Deal to Buy Lukoil’s Assets, Explained",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/states-weekly-november-25-2026": {
+    "source": "csis",
+    "fetch_time": "2026-11-28T19:00:13.760119",
+    "title": "States Weekly: November 25, 2026",
+    "category": "general"
   }
 }

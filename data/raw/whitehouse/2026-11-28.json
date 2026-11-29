@@ -1,0 +1,36 @@
+{
+  "source": "The White House",
+  "source_url": "https://www.whitehouse.gov/news/",
+  "crawled_at": "2026-11-28T19:00:13.799909",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "President Trump Unleashes Whole-of-Government Effort to Protect America’s Critical Infrastructure",
+      "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure/",
+      "date": "November 25, 2026",
+      "category": "Releases",
+      "source": "The White House"
+    },
+    {
+      "title": "Trump Administration Leads Whole-of-Government Effort to Safely Neutralize Obama-Era Explosives Threat in Iowa",
+      "url": "https://www.whitehouse.gov/releases/2026/11/trump-administrations-whole-of-government-effort-safely-neutralizes-obama-era-explosives-threat-in-iowa/",
+      "date": "November 25, 2026",
+      "category": "Releases",
+      "source": "The White House"
+    },
+    {
+      "title": "Thanksgiving Day, 2026",
+      "url": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/",
+      "date": "November 25, 2026",
+      "category": "Presidential Actions",
+      "source": "The White House"
+    },
+    {
+      "title": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families",
+      "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
+      "date": "November 25, 2026",
+      "category": "Briefings & Statements",
+      "source": "The White House"
+    }
+  ]
+}

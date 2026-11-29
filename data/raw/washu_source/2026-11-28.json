@@ -1,0 +1,44 @@
+{
+  "source": "Washington University Source",
+  "source_url": "https://source.washu.edu/channels/newsroom/",
+  "crawled_at": "2026-11-28T19:00:13.428384",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Genetic study of heart disease reveals new routes to therapies",
+      "url": "https://source.washu.edu/2026/11/genetic-study-of-heart-disease-reveals-new-routes-to-therapies/",
+      "date": "2026-11-25",
+      "type": "Medicine",
+      "summary_en": "A research team led by WashU Medicine has amassed a detailed catalog identifying how specific genetic changes play causal roles in coronary artery disease. The findings could lead to new treatments for heart disease.",
+      "source": "WashU Source",
+      "category": "academic"
+    },
+    {
+      "title": "Xie named newest BJC Investigator, inaugural David H. Perlmutter and Barbara A. Cohlan Distinguished Professor",
+      "url": "https://source.washu.edu/2026/11/xie-named-newest-bjc-investigator-inaugural-david-h-perlmutter-and-barbara-a-cohlan-distinguished-professor/",
+      "date": "2026-11-25",
+      "type": "Cancer Research",
+      "summary_en": "Yang Xie, MD, PhD, is an international leader in advancing precision medicine via the innovative integration of biostatistics, clinical informatics and AI. She is the ninth BJC Investigator named at WashU Medicine.",
+      "source": "WashU Source",
+      "category": "academic"
+    },
+    {
+      "title": "Edible protein made from waste C02, artificial photosynthesis",
+      "url": "https://source.washu.edu/2026/11/edible-protein-made-from-waste-c02-artificial-photosynthesis/",
+      "date": "2026-11-25",
+      "type": "Engineering",
+      "summary_en": "McKelvey Engineering’s Joshua Yuan has developed an edible protein made from carbon dioxide.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "When pregnancy and heart disease meet",
+      "url": "https://source.washu.edu/2026/11/washu-expert-when-pregnancy-and-heart-disease-meet/",
+      "date": "2026-11-25",
+      "type": "Medicine",
+      "summary_en": "WashU Medicine cardiologist Amanda Verma cares for pregnant women with heart conditions and studies how complications such as preeclampsia can raise the risk of heart problems later in life.",
+      "source": "WashU Source",
+      "category": "general"
+    }
+  ]
+}
