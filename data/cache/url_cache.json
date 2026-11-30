@@ -36928,5 +36928,23 @@
     "fetch_time": "2026-11-28T19:00:13.760119",
     "title": "States Weekly: November 25, 2026",
     "category": "general"
+  },
+  "https://www.studlife.com/news/2026/11/29/farmers-fridges-briefly-shut-down": {
+    "source": "studlife",
+    "fetch_time": "2026-11-29T22:31:29.235861",
+    "title": "Farmer’s fridges briefly shut down",
+    "category": "general"
+  },
+  "https://www.studlife.com/news/2026/11/28/washu-student-arrested-for-alleged-domestic-assault": {
+    "source": "studlife",
+    "fetch_time": "2026-11-29T22:31:29.235861",
+    "title": "WashU student arrested for alleged domestic assault",
+    "category": "education"
+  },
+  "https://news.unl.edu/article/faculty-duo-serves-up-a-thanksgiving-tradition-built-on-student-connections": {
+    "source": "unl_news",
+    "fetch_time": "2026-11-29T22:31:30.107194",
+    "title": "Faculty duo serves up a Thanksgiving tradition built on student connections",
+    "category": "education"
   }
 }

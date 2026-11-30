@@ -1,0 +1,40 @@
+{
+  "source": "CSIS Analysis",
+  "source_url": "https://www.csis.org/analysis",
+  "crawled_at": "2026-11-29T22:31:24.797647",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Unmanned Systems, U.S. Drone Investment, and Lessons from Ukraine",
+      "url": "https://www.csis.org/events/unmanned-systems-us-drone-investment-and-lessons-ukraine",
+      "date": "2026-11-30",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "The Future of Technology and Human Rights",
+      "url": "https://www.csis.org/events/future-technology-and-human-rights",
+      "date": "2026-12-01",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Director Erica Schwartz’s Vision for the CDC",
+      "url": "https://www.csis.org/events/director-erica-schwartzs-vision-cdc",
+      "date": "2026-12-02",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "CSIS-DAPA 2026: Transforming the U.S.-ROK Defense Industrial Partnership for the Future",
+      "url": "https://www.csis.org/events/csis-dapa-2026-transforming-us-rok-defense-industrial-partnership-future",
+      "date": "2026-12-03",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    }
+  ]
+}

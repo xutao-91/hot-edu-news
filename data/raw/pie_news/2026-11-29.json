@@ -1,0 +1,78 @@
+{
+  "source": "The PIE News",
+  "source_url": "https://thepienews.com/category/news/",
+  "crawled_at": "2026-11-29T22:31:27.964894",
+  "total_news": 7,
+  "news": [
+    {
+      "title": "LSI/IH Portsmouth closes in latest blow to ELT sector",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-11-29",
+      "type": "News",
+      "summary_en": "Language Specialists International/ IH Portsmouth has announced it will permanently close its doors in the latest of a swathe of closures affecting the global ELT sector.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Canada plans 2027 pilot to speed up study-permit processing",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-11-27",
+      "type": "Policy",
+      "summary_en": "Canada is developing a pilot program with a select group of designated learning institutess (DLIs) to improve study permit processing and reduce avoidable refusals.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Universities urged to abandon ‘static’ models amid global uncertainty",
+      "url": "https://thepienews.com/category/news/events/",
+      "date": "2026-11-27",
+      "type": "Events",
+      "summary_en": "As universities continue to face new global challenges, delegates at Going Global 2026 called on institutions to move away from their traditional, “static” models and towards more “flexible” and “nimble” ones.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "Nepal’s new rules could push responsible education agencies out of business",
+      "url": "https://thepienews.com/category/voices/",
+      "date": "2026-11-26",
+      "type": "Voices",
+      "summary_en": "Nepal’s mandatory NPR 2.5 million deposit could force smaller education agencies to close, leaving more students reliant on unregistered advisers, while new ownership rules affect universities with a stake in local agencies, argues Bikalp Raj Pokhrel.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Bikalp Raj Pokhrel"
+    },
+    {
+      "title": "Australia faces challenging 2027 as early international student figures emerge",
+      "url": "https://thepienews.com/category/news/agencies/",
+      "date": "2026-11-26",
+      "type": "Recruitment & agents",
+      "summary_en": "Australia’s international education sector is facing another challenging year in 2027, with early recruitment figures emerging amid ongoing concerns over student visa approvals.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Kim Martin"
+    },
+    {
+      "title": "Iran looks to online courses to recruit students in Kenya",
+      "url": "https://thepienews.com/category/news/agencies/",
+      "date": "2026-11-26",
+      "type": "Recruitment & agents",
+      "summary_en": "Iran aims to attract 320,000 international students, including online learners, as Kenyan universities pursue ties with Iranian counterparts in agriculture and cancer care.",
+      "source": "The PIE News",
+      "category": "students",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "UK study visa refusals hit highest rate in over a decade as withdrawals soar",
+      "url": "https://thepienews.com/category/news/immigration/",
+      "date": "2026-11-26",
+      "type": "Immigration",
+      "summary_en": "The rolling refusal rate for UK study visas has reached 6.4%, while withdrawn applications in the peak recruitment quarter rose by more than 370% on last year.",
+      "source": "The PIE News",
+      "category": "immigration",
+      "author": "Spencer Withrington and Dave Amor"
+    }
+  ]
+}
