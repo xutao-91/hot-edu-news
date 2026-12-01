@@ -1,0 +1,35 @@
+{
+  "source": "University of Nebraska-Lincoln News",
+  "source_url": "https://news.unl.edu/headlines",
+  "crawled_at": "2026-12-01T00:27:59.076862",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Peace Corps Prep program to celebrate renewal Dec. 4",
+      "url": "https://news.unl.edu/article/peace-corps-prep-program-to-celebrate-renewal-dec-4",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Akin joins call for more science communication education",
+      "url": "https://news.unl.edu/article/akin-joins-call-for-more-science-communication-education",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "science"
+    },
+    {
+      "title": "Faculty duo serves up a Thanksgiving tradition built on student connections",
+      "url": "https://news.unl.edu/article/faculty-duo-serves-up-a-thanksgiving-tradition-built-on-student-connections",
+      "date": "2026-11-29",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    }
+  ]
+}

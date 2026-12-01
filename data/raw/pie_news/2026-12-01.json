@@ -1,0 +1,48 @@
+{
+  "source": "The PIE News",
+  "source_url": "https://thepienews.com/category/news/",
+  "crawled_at": "2026-12-01T00:27:56.501791",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "UK’s financial threshold rises again for international students",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "The amount of money international students will be required to have available to meet UK study visa maintenance requirements has risen today, amid myriad policy barriers already affecting recruitment.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "Australia adds AUD $1,500 onshore charge for student visa applicants",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-11-30",
+      "type": "Policy",
+      "summary_en": "The Group of Eight and Universities Australia have condemned a surprise per-person charge that takes the cost of a standard onshore student visa application to $4,000.",
+      "source": "The PIE News",
+      "category": "immigration",
+      "author": "Kim Martin"
+    },
+    {
+      "title": "Reform UK pledges to scrap Graduate Route “scam” if elected",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "Reform UK has pledged to scrap the Graduate Route if it gets into power, saying it would give international students 30 days after finishing their studies to secure a qualifying job.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "LSI/IH Portsmouth closes in latest blow to ELT sector",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-11-29",
+      "type": "News",
+      "summary_en": "Language Specialists International/ IH Portsmouth has announced it will permanently close its doors in the latest of a swathe of closures affecting the global ELT sector.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    }
+  ]
+}

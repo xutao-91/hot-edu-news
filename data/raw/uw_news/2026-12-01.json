@@ -1,0 +1,17 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-01T00:27:59.040114",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Dan Hereth named associate director of state relations for health sciences",
+      "url": "https://news.wisc.edu/dan-hereth-named-associate-director-of-state-relations-for-health-sciences/",
+      "date": "November 30, 2026",
+      "type": "News",
+      "summary_en": "The new role recognizes the importance of health policy in education, research and service to the people of Wisconsin.",
+      "source": "UW-Madison News",
+      "category": "research"
+    }
+  ]
+}

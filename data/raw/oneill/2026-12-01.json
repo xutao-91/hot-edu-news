@@ -1,0 +1,26 @@
+{
+  "source": "O'Neill School of Public and Environmental Affairs at IU",
+  "source_url": "https://oneill.indiana.edu/news/index.html",
+  "crawled_at": "2026-12-01T00:27:56.528889",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Study shows mixed nonprofit resilience in the Evansville economic growth region despite COVID-19 employment losses",
+      "url": "https://oneill.indiana.edu/news/2026-1130-nonprofit-study-evansville.html",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "A new report finds Evansville-area nonprofits showed resilience during COVID-19, though employment recovery was slow and uneven across key service sectors.",
+      "source": "O'Neill School at IU",
+      "category": "general"
+    },
+    {
+      "title": "O'Neill students gain critical experience at COP31",
+      "url": "https://oneill.indiana.edu/news/2026-1130-un-climate-change-conference.html",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "Five O’Neill School students attended COP31 in Turkey, gaining hands-on experience in global climate policy, diplomacy, and international sustainability efforts.",
+      "source": "O'Neill School at IU",
+      "category": "student"
+    }
+  ]
+}

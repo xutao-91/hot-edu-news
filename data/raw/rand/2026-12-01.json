@@ -1,0 +1,17 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-01T00:27:57.734876",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "The Future of China’s Internal Security Apparatus: Intelligentization and the Rise of AI-Enabled Policing",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4633-1.html",
+      "date": "Nov 30, 2026",
+      "type": "Research",
+      "summary_en": "The authors examine the ramifications of the Chinese government increasingly relying on intelligentization—the integration of artificial intelligence into internal security work—to manage threats to regime security.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    }
+  ]
+}

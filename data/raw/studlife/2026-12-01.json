@@ -1,0 +1,28 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-01T00:27:57.717415",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Farmer’s fridges briefly shut down",
+      "url": "https://www.studlife.com/news/2026/11/29/farmers-fridges-briefly-shut-down",
+      "date": "2026-11-29",
+      "type": "News",
+      "summary_en": "",
+      "author": "Zoe Rhodes",
+      "source": "Student Life",
+      "category": "general"
+    },
+    {
+      "title": "WashU student arrested for alleged domestic assault",
+      "url": "https://www.studlife.com/news/2026/11/28/washu-student-arrested-for-alleged-domestic-assault",
+      "date": "2026-11-28",
+      "type": "News",
+      "summary_en": "",
+      "author": "Tanvi Gorre",
+      "source": "Student Life",
+      "category": "campus"
+    }
+  ]
+}
