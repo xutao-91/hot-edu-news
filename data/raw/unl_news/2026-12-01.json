@@ -1,9 +1,72 @@
 {
   "source": "University of Nebraska-Lincoln News",
   "source_url": "https://news.unl.edu/headlines",
-  "crawled_at": "2026-12-01T00:27:59.076862",
-  "total_news": 3,
+  "crawled_at": "2026-12-01T19:00:13.389721",
+  "total_news": 10,
   "news": [
+    {
+      "title": "Carson Center receives $1.32M grant for U.S. Creative Tech Exchange",
+      "url": "https://news.unl.edu/article/carson-center-receives-132m-grant-for-us-creative-tech-exchange",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Figure 8 racing team receives $10K sponsorship from Allmendingers",
+      "url": "https://news.unl.edu/article/figure-8-racing-team-receives-10k-sponsorship-from-allmendingers",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Extension builds early childhood care across state",
+      "url": "https://news.unl.edu/article/extension-builds-early-childhood-care-across-state",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Nebraska in the national news: November 2026",
+      "url": "https://news.unl.edu/article/nebraska-in-the-national-news-november-2026",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Volunteering helps Shaner find connection, perspective",
+      "url": "https://news.unl.edu/article/volunteering-helps-shaner-find-connection-perspective",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Nebraska Alumni Association, University of Nebraska Foundation to align",
+      "url": "https://news.unl.edu/article/nebraska-alumni-association-university-of-nebraska-foundation-to-align",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "alumni"
+    },
+    {
+      "title": "Honors class explores the future of food, climate",
+      "url": "https://news.unl.edu/article/honors-class-explores-the-future-of-food-climate",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
     {
       "title": "Peace Corps Prep program to celebrate renewal Dec. 4",
       "url": "https://news.unl.edu/article/peace-corps-prep-program-to-celebrate-renewal-dec-4",

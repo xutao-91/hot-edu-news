@@ -1,9 +1,27 @@
 {
   "source": "Show Me Mizzou",
   "source_url": "https://showme.missouri.edu/archive/",
-  "crawled_at": "2026-12-01T00:27:57.642833",
+  "crawled_at": "2026-12-01T19:00:12.572182",
   "total_news": 10,
   "news": [
+    {
+      "title": "Mizzou researchers gain rare access near Area 51 to search for Earth’s earliest animals",
+      "url": "https://showme.missouri.edu/2026/mizzou-researchers-gain-rare-access-near-area-51-to-search-for-earths-earliest-animals/",
+      "date": "Dec. 1, 2026",
+      "type": "News",
+      "summary_en": "The project could help reveal how the planet’s first ecosystems emerged.",
+      "source": "Show Me Mizzou",
+      "category": "research"
+    },
+    {
+      "title": "He just started sophomore year. Now his spice company is in 250 stores nationwide.",
+      "url": "https://showme.missouri.edu/2026/he-just-started-sophomore-year-now-his-spice-company-is-in-250-stores-nationwide/",
+      "date": "Dec. 1, 2026",
+      "type": "News",
+      "summary_en": "Andrew Rubin came to Mizzou with a spice business, and the Missouri Method of hands-on learning has helped his company’s reach explode nationwide.",
+      "source": "Show Me Mizzou",
+      "category": "general"
+    },
     {
       "title": "What to know about winter commencement 2026",
       "url": "https://showme.missouri.edu/2026/what-to-know-about-winter-commencement-2026/",
@@ -75,24 +93,6 @@
       "summary_en": "The framework helps scientists determine whether AI can identify meaningful patterns in human experiences and shows where human insight makes a difference.",
       "source": "Show Me Mizzou",
       "category": "research"
-    },
-    {
-      "title": "KBIA wins National Edward R. Murrow Award for investigative reporting",
-      "url": "https://showme.missouri.edu/2026/kbia-wins-national-edward-r-murrow-award-for-investigative-reporting/",
-      "date": "Nov. 17, 2026",
-      "type": "News",
-      "summary_en": "",
-      "source": "Show Me Mizzou",
-      "category": "general"
-    },
-    {
-      "title": "The gift of gratitude: Why being thankful matters beyond Thanksgiving",
-      "url": "https://showme.missouri.edu/2026/the-gift-of-gratitude-why-being-thankful-matters-beyond-thanksgiving/",
-      "date": "Nov. 17, 2026",
-      "type": "News",
-      "summary_en": "A Mizzou expert shares simple ways to make gratitude a daily habit and explains how it can improve our well-being and help us connect with others.",
-      "source": "Show Me Mizzou",
-      "category": "general"
     }
   ]
 }

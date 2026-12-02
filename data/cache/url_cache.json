@@ -37150,5 +37150,227 @@
     "fetch_time": "2026-12-01T00:27:59.800175",
     "title": "Reauthorizing EXIM to Build Jobs in the United States and Africa",
     "category": "semiconductor"
+  },
+  "https://www.csis.org/events/kim-goes-beijing-what-happened-capital-cable-148": {
+    "source": "csis",
+    "fetch_time": "2026-12-01T19:00:07.158701",
+    "title": "Kim Goes to Beijing: What Happened? | The Capital Cable #148",
+    "category": "general"
+  },
+  "https://www.csis.org/analysis/increasing-access-new-prevention-drugs-end-hiv-epidemic-early-lessons-south-africa": {
+    "source": "csis",
+    "fetch_time": "2026-12-01T19:00:07.158701",
+    "title": "Increasing Access to New Prevention Drugs to End the HIV Epidemic: Early Lessons from South Africa",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/yemens-trajectory-and-need-new-strategy": {
+    "source": "csis",
+    "fetch_time": "2026-12-01T19:00:07.158701",
+    "title": "Yemen’s Trajectory and the Need for a New Strategy",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/never-ending-tariff-story-or-more-things-change-more-they-stay-same": {
+    "source": "csis",
+    "fetch_time": "2026-12-01T19:00:07.158701",
+    "title": "The Never-Ending Tariff Story, or The More Things Change, the More They Stay the Same",
+    "category": "general"
+  },
+  "https://www.csis.org/analysis/restoring-trust-public-health-home-and-abroad": {
+    "source": "csis",
+    "fetch_time": "2026-12-01T19:00:07.158701",
+    "title": "Restoring Trust in Public Health at Home and Abroad",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/broadening-energy-constraints-and-shifting-public-opinion-us-data-centers": {
+    "source": "csis",
+    "fetch_time": "2026-12-01T19:00:07.158701",
+    "title": "Broadening Energy Constraints and Shifting Public Opinion on U.S. Data Centers",
+    "category": "ai"
+  },
+  "https://www.brookings.edu/articles/building-a-family-friendly-early-childhood-development-ecosystem-in-south-africa/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-01T19:00:07.835418",
+    "title": "Building a family-friendly early childhood development ecosystem in South Africa",
+    "category": "semiconductor"
+  },
+  "https://www.brookings.edu/articles/keeping-children-in-school-safe-and-learning-with-families-in-sierra-leone/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-01T19:00:07.835418",
+    "title": "Keeping children in school, safe, and learning with families in Sierra Leone",
+    "category": "education"
+  },
+  "https://www.brookings.edu/articles/change-sprints-spotlight-on-5-countries-enacting-family-engagement-research-in-practice/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-01T19:00:07.835418",
+    "title": "Change sprints: Spotlight on 5 countries enacting family engagement research in practice",
+    "category": "semiconductor"
+  },
+  "http://today.iu.edu/iub/live/news/54698-hoosiers-headed-back-to-big-ten-championship": {
+    "source": "iu_news",
+    "fetch_time": "2026-12-01T19:00:08.412180",
+    "title": "Hoosiers headed back to Big Ten Championship",
+    "category": "general"
+  },
+  "https://kentlaw.iit.edu/law/news-media/news/chicago-kent-moot-court-teams-finish-fall-competition-season-national-recognition": {
+    "source": "iit_news",
+    "fetch_time": "2026-12-01T19:00:08.588392",
+    "title": "Chicago-Kent Moot Court Teams Finish Fall Competition Season with National Recognition",
+    "category": "education"
+  },
+  "https://heartland.org/opinion/the-elections-ramifications-for-education/": {
+    "source": "heartland_education",
+    "fetch_time": "2026-12-01T19:00:09.160902",
+    "title": "The Election’s Ramifications For Education",
+    "category": "education"
+  },
+  "https://news.northwestern.edu/stories/2026/12/northwestern-commencement-returns-to-ryan-field-in-2027": {
+    "source": "northwestern_news",
+    "fetch_time": "2026-12-01T19:00:10.976268",
+    "title": "Northwestern commencement returns to Ryan Field in 2027",
+    "category": "general"
+  },
+  "https://news.ku.edu/news/article/first-year-student-showcase-to-highlight-student-research-experiential-learning": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-01T19:00:11.444641",
+    "title": "First-Year Student Showcase to highlight student research, experiential learning",
+    "category": "education"
+  },
+  "https://showme.missouri.edu/2026/mizzou-researchers-gain-rare-access-near-area-51-to-search-for-earths-earliest-animals/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-01T19:00:12.637848",
+    "title": "Mizzou researchers gain rare access near Area 51 to search for Earth’s earliest animals",
+    "category": "ai"
+  },
+  "https://showme.missouri.edu/2026/he-just-started-sophomore-year-now-his-spice-company-is-in-250-stores-nationwide/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-01T19:00:12.637848",
+    "title": "He just started sophomore year. Now his spice company is in 250 stores nationwide.",
+    "category": "education"
+  },
+  "https://news.uchicago.edu/story/uchicago-art-curator-exhibitions-are-form-argument": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-12-01T19:00:12.740618",
+    "title": "For UChicago art curator, exhibitions are a form of argument",
+    "category": "education"
+  },
+  "https://today.uic.edu/good-eats-on-the-food-beat-for-this-uic-alum/": {
+    "source": "uic_today",
+    "fetch_time": "2026-12-01T19:00:12.800100",
+    "title": "Good eats on the food beat for this UIC alum",
+    "category": "semiconductor"
+  },
+  "https://today.uic.edu/countering-silicosis-in-countertop-workers/": {
+    "source": "uic_today",
+    "fetch_time": "2026-12-01T19:00:12.800100",
+    "title": "Countering silicosis in countertop workers",
+    "category": "semiconductor"
+  },
+  "/news/2026/12/ui-professor-novelist-tom-lin-talks-about-nuclear-secrets-whale-books-and-his": {
+    "source": "uiowa_now",
+    "fetch_time": "2026-12-01T19:00:12.910995",
+    "title": "UI professor, novelist Tom Lin talks about nuclear secrets, whale books, and his grandfather’s tall tales",
+    "category": "general"
+  },
+  "https://insideuni.uni.edu/campus-community/uni-teaching-major-and-bands-best-friend-be-featured-iowa-public-television": {
+    "source": "uni_news",
+    "fetch_time": "2026-12-01T19:00:12.930507",
+    "title": "UNI teaching major and “Band’s Best Friend” to be featured on Iowa Public Television",
+    "category": "education"
+  },
+  "https://insideuni.uni.edu/business/uni-john-pappajohn-entrepreneurial-center-and-northern-iowa-student-government-host-second": {
+    "source": "uni_news",
+    "fetch_time": "2026-12-01T19:00:12.930507",
+    "title": "UNI John Pappajohn Entrepreneurial Center and Northern Iowa Student Government to host second annual Student Small Business Holiday Market",
+    "category": "education"
+  },
+  "https://news.unl.edu/article/carson-center-receives-132m-grant-for-us-creative-tech-exchange": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-01T19:00:13.483179",
+    "title": "Carson Center receives $1.32M grant for U.S. Creative Tech Exchange",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/figure-8-racing-team-receives-10k-sponsorship-from-allmendingers": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-01T19:00:13.483179",
+    "title": "Figure 8 racing team receives $10K sponsorship from Allmendingers",
+    "category": "ai"
+  },
+  "https://news.unl.edu/article/extension-builds-early-childhood-care-across-state": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-01T19:00:13.483179",
+    "title": "Extension builds early childhood care across state",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/nebraska-in-the-national-news-november-2026": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-01T19:00:13.483179",
+    "title": "Nebraska in the national news: November 2026",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/volunteering-helps-shaner-find-connection-perspective": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-01T19:00:13.483179",
+    "title": "Volunteering helps Shaner find connection, perspective",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/nebraska-alumni-association-university-of-nebraska-foundation-to-align": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-01T19:00:13.483179",
+    "title": "Nebraska Alumni Association, University of Nebraska Foundation to align",
+    "category": "education"
+  },
+  "https://news.unl.edu/article/honors-class-explores-the-future-of-food-climate": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-01T19:00:13.483179",
+    "title": "Honors class explores the future of food, climate",
+    "category": "general"
+  },
+  "https://onwisconsin.uwalumni.com/mighty-mycology/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-01T19:00:14.027686",
+    "title": "Mighty Mycology",
+    "category": "general"
+  },
+  "https://students.wisc.edu/news/fueling-every-badger/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-01T19:00:14.027686",
+    "title": "Fueling every Badger",
+    "category": "education"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/president-trumps-historic-permitting-reform-legislation-will-lower-costs-unleash-american-energy-and-get-america-building-again/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-01T19:00:14.113238",
+    "title": "President Trump’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again",
+    "category": "ai"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/trump-accounts-top-9-billion-as-millions-of-american-children-gain-a-financial-head-start/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-01T19:00:14.113238",
+    "title": "Trump Accounts Top $9 Billion as Millions of American Children Gain a Financial Head Start",
+    "category": "ai"
+  },
+  "https://engineering.washu.edu/news/2026/McKelvey-Engineering-entrepreneurs-win-at-Skandalaris-Venture-Competition.html": {
+    "source": "washu_engineering",
+    "fetch_time": "2026-12-01T19:00:15.763798",
+    "title": "McKelvey Engineering entrepreneurs win at Skandalaris Venture Competition",
+    "category": "general"
+  },
+  "https://engineering.washu.edu/news/2026/Can-AI-cut-through-the-noise-of-quantum-sensing.html": {
+    "source": "washu_engineering",
+    "fetch_time": "2026-12-01T19:00:15.763798",
+    "title": "Can AI cut through the noise of quantum sensing?",
+    "category": "quantum"
+  },
+  "https://engineering.washu.edu/news/2026/More-speed-less-power-the-target-of-new-light-shaping-devices.html": {
+    "source": "washu_engineering",
+    "fetch_time": "2026-12-01T19:00:15.763798",
+    "title": "More speed, less power the target of new light-shaping devices",
+    "category": "semiconductor"
+  },
+  "https://www.slu.edu/news/2026/december/sarah-pugachev-interim-dean.php": {
+    "source": "slu_news",
+    "fetch_time": "2026-12-01T19:00:16.418151",
+    "title": "Sarah Pugachev Named Interim Dean of University Libraries",
+    "category": "education"
   }
 }

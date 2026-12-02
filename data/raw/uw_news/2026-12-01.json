@@ -1,9 +1,27 @@
 {
   "source": "UW-Madison News",
   "source_url": "https://news.wisc.edu/latest-news/",
-  "crawled_at": "2026-12-01T00:27:59.040114",
-  "total_news": 1,
+  "crawled_at": "2026-12-01T19:00:13.986368",
+  "total_news": 3,
   "news": [
+    {
+      "title": "Mighty Mycology",
+      "url": "https://onwisconsin.uwalumni.com/mighty-mycology/",
+      "date": "December 1, 2026",
+      "type": "News",
+      "summary_en": "UW fungi researchers across many disciplines have created a world-class supergroup to improve our lives.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Fueling every Badger",
+      "url": "https://students.wisc.edu/news/fueling-every-badger/",
+      "date": "December 1, 2026",
+      "type": "News",
+      "summary_en": "UW–Madison staff and students expand food and basic needs access across campus through The Open Seat food panty.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
     {
       "title": "Dan Hereth named associate director of state relations for health sciences",
       "url": "https://news.wisc.edu/dan-hereth-named-associate-director-of-state-relations-for-health-sciences/",

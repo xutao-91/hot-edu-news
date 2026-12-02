@@ -1,9 +1,49 @@
 {
   "source": "The PIE News",
   "source_url": "https://thepienews.com/category/news/",
-  "crawled_at": "2026-12-01T00:27:56.501791",
-  "total_news": 4,
+  "crawled_at": "2026-12-01T19:00:11.160363",
+  "total_news": 8,
   "news": [
+    {
+      "title": "Permanent residency not a guarantee but Canada “needs and wants talent”",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-12-01",
+      "type": "Policy",
+      "summary_en": "While becoming an international student in Canada will not automatically open up a path to permanent residency, the country is keen to keep an open channel to overseas talent, Canada's immigration minister has said.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Half of uni recruiters use AI daily, but tools sit unused – report",
+      "url": "https://thepienews.com/category/news/agencies/",
+      "date": "2026-12-01",
+      "type": "Recruitment & agents",
+      "summary_en": "More than half of staff in university recruitment, marketing and admissions teams use AI daily or almost daily, according to new research. But it also finds that colleagues often leave tools unused and that AI can create extra work, with one chatbot leading to more student emails rather than fewer.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Kim Martin"
+    },
+    {
+      "title": "Student board calls for English practice beyond the classroom in Australia",
+      "url": "https://thepienews.com/category/news/student-experience/",
+      "date": "2026-12-01",
+      "type": "Student experience",
+      "summary_en": "Members of Pearson’s International Student Advisory Board also recommend careers advice from the first year of study and paid placements to help students gain local work experience.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "UK’s biggest study visa markets are now the riskiest",
+      "url": "https://thepienews.com/category/news/immigration/",
+      "date": "2026-12-01",
+      "type": "Immigration",
+      "summary_en": "Spencer Withrington (The Admit) and Dave Amor (Higher Insights) take a deep dive into the UK's immigration data for the year ending September 2026 – including a red visa refusal rating for the two biggest student markets.",
+      "source": "The PIE News",
+      "category": "immigration",
+      "author": "Spencer Withrington and Dave Amor"
+    },
     {
       "title": "UK’s financial threshold rises again for international students",
       "url": "https://thepienews.com/category/news/",

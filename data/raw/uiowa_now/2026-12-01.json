@@ -1,7 +1,17 @@
 {
   "source": "University of Iowa Now",
   "source_url": "https://now.uiowa.edu/tags/featured-headlines",
-  "crawled_at": "2026-12-01T00:27:58.177096",
-  "total_news": 0,
-  "news": []
+  "crawled_at": "2026-12-01T19:00:12.827592",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "UI professor, novelist Tom Lin talks about nuclear secrets, whale books, and his grandfather’s tall tales",
+      "url": "/news/2026/12/ui-professor-novelist-tom-lin-talks-about-nuclear-secrets-whale-books-and-his",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Lin's second novel, Babylon, South Dakota, was published in May.",
+      "source": "UIowa Now",
+      "category": "academic"
+    }
+  ]
 }

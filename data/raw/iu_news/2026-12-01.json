@@ -1,7 +1,17 @@
 {
   "source": "Indiana University News",
   "source_url": "https://news.iu.edu/news/",
-  "crawled_at": "2026-12-01T00:27:54.410525",
-  "total_news": 0,
-  "news": []
+  "crawled_at": "2026-12-01T19:00:08.309290",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Hoosiers headed back to Big Ten Championship",
+      "url": "http://today.iu.edu/iub/live/news/54698-hoosiers-headed-back-to-big-ten-championship",
+      "date": "Dec 1, 2026",
+      "type": "Campus Life",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    }
+  ]
 }

@@ -1,15 +1,24 @@
 {
   "source": "Saint Louis University News",
   "source_url": "https://www.slu.edu/news/archive.php",
-  "crawled_at": "2026-12-01T00:27:57.839002",
-  "total_news": 1,
+  "crawled_at": "2026-12-01T19:00:16.385392",
+  "total_news": 2,
   "news": [
+    {
+      "title": "Sarah Pugachev Named Interim Dean of University Libraries",
+      "url": "https://www.slu.edu/news/2026/december/sarah-pugachev-interim-dean.php",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Sarah Pugachev has been named interim dean of University Libraries at Saint Louis University, effective Dec. 7, 2026. She currently serves as the associate dean of access, collections and academic engagement.",
+      "source": "SLU News",
+      "category": "general"
+    },
     {
       "title": "Swartwout Earns Nancy McNeir Ring Award for Excellence in Teaching",
       "url": "https://www.slu.edu/news/2026/november/swartwout-nancy-mcneir-ring-award.php",
       "date": "2026-11-30",
       "type": "News",
-      "summary_en": "Michael Swartwout, Ph.D., Eugene Kranz Professorship for Excellence in Research at Saint Louis University, has been named the 2026 recipient of the Nancy McNeir Ring Award for Excellence in Teaching. Swartwout is set to receive the award at the 2026 Midyear Commencement Ceremony. He will also deliver the commencement address. The ceremony is scheduled for 9 a.m. on Saturday, Dec. 12, at Chaifetz A",
+      "summary_en": "Michael Swartwout, Ph.D., holder of the Eugene Kranz Professorship for Excellence in Research at Saint Louis University, has been named the 2026 recipient of the Nancy McNeir Ring Award for Excellence in Teaching. Swartwout is set to receive the award at the 2026 Midyear Commencement Ceremony. He will also deliver the commencement address. The ceremony is scheduled for 9 a.m. on Saturday, Dec. 12,",
       "source": "SLU News",
       "category": "general"
     }

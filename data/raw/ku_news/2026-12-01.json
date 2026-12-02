@@ -1,9 +1,18 @@
 {
   "source": "University of Kansas News",
   "source_url": "https://news.ku.edu/news",
-  "crawled_at": "2026-12-01T00:27:56.780655",
-  "total_news": 1,
+  "crawled_at": "2026-12-01T19:00:11.353917",
+  "total_news": 2,
   "news": [
+    {
+      "title": "First-Year Student Showcase to highlight student research, experiential learning",
+      "url": "https://news.ku.edu/news/article/first-year-student-showcase-to-highlight-student-research-experiential-learning",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Academic Programs & Experiential Learning will host the fourth annual First-Year Student Showcase beginning Dec. 9, exhibiting the academic achievements of more than 1,000 first-year students enrolled in First-Year Seminar and UNIV 101: Orientation Seminar courses in fall 2026.",
+      "source": "KU News",
+      "category": "research"
+    },
     {
       "title": "Kansas Geological Survey director emeritus receives Water Legacy Award",
       "url": "https://news.ku.edu/news/article/kansas-geological-survey-director-emeritus-receives-water-legacy-award",
