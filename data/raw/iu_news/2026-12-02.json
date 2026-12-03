@@ -1,0 +1,44 @@
+{
+  "source": "Indiana University News",
+  "source_url": "https://news.iu.edu/news/",
+  "crawled_at": "2026-12-02T19:00:07.859472",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Prepare for cold weather, winter break and potential for ‘limited operations’ on campus",
+      "url": "https://news.iu.edu/live/news/54711-prepare-for-cold-weather-winter-break-and",
+      "date": "Dec 2, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    },
+    {
+      "title": "Trustees to meet Dec. 4 in Indianapolis",
+      "url": "https://news.iu.edu/live/news/54702-trustees-to-meet-dec-4-in-indianapolis",
+      "date": "Dec 2, 2026",
+      "type": "Administration",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    },
+    {
+      "title": "Luddy School faculty startup uses virtual reality to help children and teens cope with challenges of ADHD",
+      "url": "https://news.iu.edu/live/news/54647-luddy-school-faculty-startup-uses-virtual-reality-to-h",
+      "date": "Dec 2, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "faculty"
+    },
+    {
+      "title": "Hoosiers headed back to Big Ten Championship",
+      "url": "http://today.iu.edu/iub/live/news/54698-hoosiers-headed-back-to-big-ten-championship",
+      "date": "Dec 1, 2026",
+      "type": "Campus Life",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    }
+  ]
+}

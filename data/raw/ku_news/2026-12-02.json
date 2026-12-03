@@ -1,0 +1,53 @@
+{
+  "source": "University of Kansas News",
+  "source_url": "https://news.ku.edu/news",
+  "crawled_at": "2026-12-02T19:00:10.868244",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "KU to host summit on community impact",
+      "url": "https://news.ku.edu/news/article/ku-to-host-summit-on-community-impact",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "The 2027 KU Community Impact Summit will bring together University of Kansas faculty, staff, students and administrators with community leaders and partners from across Kansas and the region to explore how community and academic partnerships can strengthen health and collective well-being. The summit will take place Jan. 14, 2027.",
+      "source": "KU News",
+      "category": "general"
+    },
+    {
+      "title": "Bales Choral Society will perform fall concert",
+      "url": "https://news.ku.edu/news/article/bales-choral-society-will-perform-fall-concert",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "The Bales Choral Society at the University of Kansas will present its fall semester concert at 7 p.m. Dec. 12 in the Bales Organ Recital Hall, located at the Lied Center of Kansas.",
+      "source": "KU News",
+      "category": "general"
+    },
+    {
+      "title": "History of sustainability research analyzed and defined in new study",
+      "url": "https://news.ku.edu/news/article/history-of-sustainability-research-analyzed-and-defined-in-new-study",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "A University of Kansas researcher has analyzed sustainability literature across several academic disciplines to create a holistic view of the field. “By unifying different disciplines, we can conduct more research that will have an impact in the sustainability space,” said Jonathan Beck, assistant professor of marketing. The work was published in Journal of the Academy of Marketing Science.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "First-Year Student Showcase to highlight student research, experiential learning",
+      "url": "https://news.ku.edu/news/article/first-year-student-showcase-to-highlight-student-research-experiential-learning",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Academic Programs & Experiential Learning will host the fourth annual First-Year Student Showcase beginning Dec. 9, exhibiting the academic achievements of more than 1,000 first-year students enrolled in First-Year Seminar and UNIV 101: Orientation Seminar courses in fall 2026.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "Kansas Geological Survey director emeritus receives Water Legacy Award",
+      "url": "https://news.ku.edu/news/article/kansas-geological-survey-director-emeritus-receives-water-legacy-award",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "Rex Buchanan, director emeritus of the Kansas Geological Survey, is the 2026 recipient of the prestigious Water Legacy Award, annually presented by the governor through the Kansas Water Office at the Governor’s Water Conference.",
+      "source": "KU News",
+      "category": "general"
+    }
+  ]
+}

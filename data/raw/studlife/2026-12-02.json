@@ -1,0 +1,18 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-02T19:00:12.221089",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Farmer’s fridges briefly shut down",
+      "url": "https://www.studlife.com/news/2026/11/29/farmers-fridges-briefly-shut-down",
+      "date": "2026-11-29",
+      "type": "News",
+      "summary_en": "",
+      "author": "Zoe Rhodes",
+      "source": "Student Life",
+      "category": "general"
+    }
+  ]
+}

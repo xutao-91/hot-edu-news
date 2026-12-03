@@ -37372,5 +37372,311 @@
     "fetch_time": "2026-12-01T19:00:16.418151",
     "title": "Sarah Pugachev Named Interim Dean of University Libraries",
     "category": "education"
+  },
+  "https://www.elmhurst.edu/news/alumnus-skydives-for-als-fundraiser/": {
+    "source": "elmhurst_news",
+    "fetch_time": "2026-12-02T19:00:06.457602",
+    "title": "Alumnus Skydives for ALS Fundraiser",
+    "category": "ai"
+  },
+  "https://www.brookings.edu/articles/who-gets-heard-and-who-decides-power-dynamics-and-girls-agency/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-02T19:00:06.645620",
+    "title": "Who gets heard and who decides? Power dynamics and girls’ agency",
+    "category": "semiconductor"
+  },
+  "https://bridgemi.com/michigan-education-watch/michigans-superintendent-of-the-year-on-raising-literacy-lowering-absenteeism/": {
+    "source": "bridgemi",
+    "fetch_time": "2026-12-02T19:00:06.700914",
+    "title": "Michigan’s superintendent of the year on raising literacy, lowering absenteeism",
+    "category": "education"
+  },
+  "https://www.csis.org/events/us-japan-semiconductor-alliance-david-fogel": {
+    "source": "csis",
+    "fetch_time": "2026-12-02T19:00:06.953849",
+    "title": "The U.S.-Japan Semiconductor Alliance, Featuring David Fogel, Assistant Secretary of Commerce for Global Markets | Betting on America",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/events/impossible-state-live-podcast-rights-forgotten-north-korean-human-rights-and-120th-congress": {
+    "source": "csis",
+    "fetch_time": "2026-12-02T19:00:06.953849",
+    "title": "The Impossible State Live Podcast: Rights Forgotten? North Korean Human Rights and the 120th Congress",
+    "category": "general"
+  },
+  "https://www.csis.org/analysis/why-would-adversary-steal-osint": {
+    "source": "csis",
+    "fetch_time": "2026-12-02T19:00:06.953849",
+    "title": "Why Would an Adversary Steal OSINT?",
+    "category": "general"
+  },
+  "https://www.csis.org/analysis/taiwan-votes-reading-2026-taiwan-local-elections": {
+    "source": "csis",
+    "fetch_time": "2026-12-02T19:00:06.953849",
+    "title": "Taiwan Votes: Reading the 2026 Taiwan Local Elections",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/kim-jong-uns-state-visit-china-and-north-korea-together-again": {
+    "source": "csis",
+    "fetch_time": "2026-12-02T19:00:06.953849",
+    "title": "Kim Jong-un’s State Visit: China and North Korea, Together Again?",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/ustrs-overcapacity-findings-what-they-are-and-what-they-mean": {
+    "source": "csis",
+    "fetch_time": "2026-12-02T19:00:06.953849",
+    "title": "USTR’s Overcapacity Findings: What They Are and What They Mean",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/states-weekly-december-2-2026": {
+    "source": "csis",
+    "fetch_time": "2026-12-02T19:00:06.953849",
+    "title": "States Weekly: December 2, 2026",
+    "category": "general"
+  },
+  "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx": {
+    "source": "gallup_education",
+    "fetch_time": "2026-12-02T19:00:07.185389",
+    "title": "AI Is Changing Hiring, but Human Skills Still Valued Most",
+    "category": "ai"
+  },
+  "https://www.acenet.edu/News-Room/Pages/ACEx2027-Special-Events-for-Higher-Ed-Leaders.aspx": {
+    "source": "ace",
+    "fetch_time": "2026-12-02T19:00:07.644379",
+    "title": "ACEx2027 Special Events Offer Array of Insights for Higher Ed Leaders",
+    "category": "semiconductor"
+  },
+  "https://www.iit.edu/news/blueprint-power-grid-tomorrow-engineering-professor-receives-2026-iet-achievement-medal": {
+    "source": "iit_news",
+    "fetch_time": "2026-12-02T19:00:07.713853",
+    "title": "A Blueprint for the Power Grid of Tomorrow: Engineering Professor Receives 2026 IET  Achievement Medal",
+    "category": "semiconductor"
+  },
+  "https://www.kettering.edu/kettering-volleyball-sets-its-sights-collegiate-league-play": {
+    "source": "kettering_news",
+    "fetch_time": "2026-12-02T19:00:07.900694",
+    "title": "Kettering Volleyball Sets Its Sights on Collegiate League Play",
+    "category": "general"
+  },
+  "https://news.iu.edu/live/news/54711-prepare-for-cold-weather-winter-break-and": {
+    "source": "iu_news",
+    "fetch_time": "2026-12-02T19:00:07.925960",
+    "title": "Prepare for cold weather, winter break and potential for ‘limited operations’ on campus",
+    "category": "general"
+  },
+  "https://news.iu.edu/live/news/54702-trustees-to-meet-dec-4-in-indianapolis": {
+    "source": "iu_news",
+    "fetch_time": "2026-12-02T19:00:07.925960",
+    "title": "Trustees to meet Dec. 4 in Indianapolis",
+    "category": "general"
+  },
+  "https://news.iu.edu/live/news/54647-luddy-school-faculty-startup-uses-virtual-reality-to-h": {
+    "source": "iu_news",
+    "fetch_time": "2026-12-02T19:00:07.925960",
+    "title": "Luddy School faculty startup uses virtual reality to help children and teens cope with challenges of ADHD",
+    "category": "education"
+  },
+  "https://www.news.iastate.edu/news/biomass-plus-electricity-could-equal-valuable-chemicals-us": {
+    "source": "iastate_news",
+    "fetch_time": "2026-12-02T19:00:08.344337",
+    "title": "Biomass plus electricity could equal valuable chemicals for the U.S.",
+    "category": "semiconductor"
+  },
+  "https://learningpolicyinstitute.org/product/2025-2026-annual-report": {
+    "source": "learning_policy",
+    "fetch_time": "2026-12-02T19:00:08.435833",
+    "title": "2025–2026: Annual Impact Report",
+    "category": "general"
+  },
+  "https://science.nd.edu/news-and-media/news/four-notre-dame-faculty-named-to-2026-clarivate-highly-cited-researchers-list-2/": {
+    "source": "nd_science",
+    "fetch_time": "2026-12-02T19:00:09.662938",
+    "title": "College of Science researchers among those named to 2026 Clarivate Highly Cited Researchers List",
+    "category": "education"
+  },
+  "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-12-02T19:00:10.444935",
+    "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
+    "category": "semiconductor"
+  },
+  "https://news.ku.edu/news/article/ku-to-host-summit-on-community-impact": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-02T19:00:10.941319",
+    "title": "KU to host summit on community impact",
+    "category": "education"
+  },
+  "https://news.ku.edu/news/article/bales-choral-society-will-perform-fall-concert": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-02T19:00:10.941319",
+    "title": "Bales Choral Society will perform fall concert",
+    "category": "education"
+  },
+  "https://news.ku.edu/news/article/history-of-sustainability-research-analyzed-and-defined-in-new-study": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-02T19:00:10.941319",
+    "title": "History of sustainability research analyzed and defined in new study",
+    "category": "education"
+  },
+  "https://polytechnic.purdue.edu/newsroom/purdues-bowen-school-construction-opens-new-instructional-facility-downtown-indianapolis": {
+    "source": "purdue_polytechnic",
+    "fetch_time": "2026-12-02T19:00:11.178191",
+    "title": "Purdue’s Bowen School of Construction opens new instructional facility in downtown Indianapolis",
+    "category": "education"
+  },
+  "https://globalaffairs.org/research/public-opinion-survey/americans-divided-climate-change-threat-agree-renewable-energy": {
+    "source": "global_affairs",
+    "fetch_time": "2026-12-02T19:00:11.379417",
+    "title": "Americans Divided on Climate Change Threat, but Agree on Renewable Energy Investments",
+    "category": "semiconductor"
+  },
+  "https://showme.missouri.edu/2026/when-less-is-more-mizzou-researchers-discover-how-losing-dna-may-drive-evolution/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-02T19:00:11.851287",
+    "title": "When less is more: Mizzou researchers discover how losing DNA may drive evolution",
+    "category": "semiconductor"
+  },
+  "https://news.uchicago.edu/story/restrictive-zoning-laws-could-be-costing-americans-fortune-chicago-booth-study-finds": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-12-02T19:00:11.869275",
+    "title": "Restrictive zoning laws could be costing Americans a fortune, Chicago Booth study finds",
+    "category": "ai"
+  },
+  "https://news.uchicago.edu/story/uchicago-students-watch-climate-negotiations-unfold-cop31": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-12-02T19:00:11.869275",
+    "title": "UChicago students watch climate negotiations unfold at COP31",
+    "category": "education"
+  },
+  "https://cse.umn.edu/college/news/two-cse-faculty-named-most-cited-researchers-world-0": {
+    "source": "umn_cse",
+    "fetch_time": "2026-12-02T19:00:12.390341",
+    "title": "Two CSE faculty named most cited researchers in the world",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1202-purdue-lyohub-fill-finish-facility-drug-manufacturing": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-02T19:00:12.947904",
+    "title": "In the news: Purdue pursues drug-manufacturing tech at new LyoHub facility (subscription required)",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1202-purdue-surf-program-undergraduate-researchers-around-the-world": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-02T19:00:12.947904",
+    "title": "SURF program draws undergraduate researchers from around the world",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1202-purdue-motorsports-banner-year-baja-north-american-champions": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-02T19:00:12.947904",
+    "title": "Purdue Motorsports celebrates a banner year",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1202-purdue-semiconductor-degrees-program-investing-in-america": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-02T19:00:12.947904",
+    "title": "In the news: Purdue University Semiconductor Degrees Program",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1202-purdue-talent-pipeline-indiana-workforce-economic-future": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-02T19:00:12.947904",
+    "title": "Purdue Engineering leads the way in building talent pipeline for the state's economic future",
+    "category": "education"
+  },
+  "https://www.med.wisc.edu/news/alzheimers-brain-imaging-marker/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-02T19:00:13.304789",
+    "title": "UW Alzheimer’s researchers provide key data for FDA-approved brain imaging agent",
+    "category": "education"
+  },
+  "https://onwisconsin.uwalumni.com/making-crypto-less-cryptic/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-02T19:00:13.304789",
+    "title": "Making Crypto Less Cryptic",
+    "category": "education"
+  },
+  "https://news.unl.edu/article/strengths-identification-development-in-children-reduces-support-needs-over-time": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-02T19:00:13.333305",
+    "title": "Strengths identification, development in children reduces support needs over time",
+    "category": "semiconductor"
+  },
+  "https://news.unl.edu/article/poll-nebraskans-encouraged-by-local-leadership-but-challenges-remain": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-02T19:00:13.333305",
+    "title": "Poll: Nebraskans encouraged by local leadership, but challenges remain",
+    "category": "ai"
+  },
+  "https://news.unl.edu/article/warren-buffetts-legacy-lives-on-in-generations-of-huskers": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-02T19:00:13.333305",
+    "title": "Warren Buffett's legacy lives on in generations of Huskers",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/alumnus-establishes-endowed-architecture-chair": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-02T19:00:13.333305",
+    "title": "Alumnus establishes endowed architecture chair",
+    "category": "ai"
+  },
+  "https://source.washu.edu/2026/12/washu-expert-scotus-assault-weapons-case-could-reshape-gun-regulation-nationwide/": {
+    "source": "washu_source",
+    "fetch_time": "2026-12-02T19:00:13.405639",
+    "title": "SCOTUS assault weapons case could reshape gun regulation nationwide",
+    "category": "ai"
+  },
+  "https://source.washu.edu/2026/12/class-acts-noah-levy/": {
+    "source": "washu_source",
+    "fetch_time": "2026-12-02T19:00:13.405639",
+    "title": "Class Acts: Noah Levy",
+    "category": "education"
+  },
+  "https://source.washu.edu/2026/12/forest-park-to-debut-22-acre-glade/": {
+    "source": "washu_source",
+    "fetch_time": "2026-12-02T19:00:13.405639",
+    "title": "Forest Park to debut 22-acre Glade",
+    "category": "semiconductor"
+  },
+  "https://today.wayne.edu/news/2026/12/02/gullen-family-returns-to-wayne-state-campus-to-celebrate-parents-legacy-70683": {
+    "source": "wayne_news",
+    "fetch_time": "2026-12-02T19:00:13.449880",
+    "title": "Gullen family returns to Wayne State campus to celebrate parents' legacy",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/tds-in-action-democrat-governors-block-student-scholarships-and-foster-kids-savings/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-02T19:00:13.456400",
+    "title": "TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings",
+    "category": "education"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-02T19:00:13.456400",
+    "title": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-02T19:00:13.456400",
+    "title": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-02T19:00:13.456400",
+    "title": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
+    "category": "ai"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-02T19:00:13.456400",
+    "title": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-02T19:00:13.456400",
+    "title": "“Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President Trump’s Desk",
+    "category": "semiconductor"
   }
 }

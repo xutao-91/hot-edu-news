@@ -1,0 +1,35 @@
+{
+  "source": "WashU McKelvey Engineering",
+  "source_url": "https://engineering.washu.edu/news/index.html",
+  "crawled_at": "2026-12-02T19:00:13.380350",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "McKelvey Engineering entrepreneurs win at Skandalaris Venture Competition",
+      "url": "https://engineering.washu.edu/news/2026/McKelvey-Engineering-entrepreneurs-win-at-Skandalaris-Venture-Competition.html",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Skandalaris Center awards $41,000 to a total of eight startups.",
+      "source": "WashU McKelvey Engineering",
+      "category": "general"
+    },
+    {
+      "title": "Can AI cut through the noise of quantum sensing?",
+      "url": "https://engineering.washu.edu/news/2026/Can-AI-cut-through-the-noise-of-quantum-sensing.html",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Two new WashU studies highlight advances in quantum sensing that could help scientists investigate advanced materials and better understand the inner workings of living cells.",
+      "source": "WashU McKelvey Engineering",
+      "category": "general"
+    },
+    {
+      "title": "More speed, less power the target of new light-shaping devices",
+      "url": "https://engineering.washu.edu/news/2026/More-speed-less-power-the-target-of-new-light-shaping-devices.html",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Mark Lawrence, Sang-Hoon Bae to combine expertise to improve devices.",
+      "source": "WashU McKelvey Engineering",
+      "category": "general"
+    }
+  ]
+}

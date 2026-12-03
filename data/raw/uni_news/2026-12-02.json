@@ -1,0 +1,26 @@
+{
+  "source": "University of Northern Iowa News",
+  "source_url": "https://insideuni.uni.edu/all-news",
+  "crawled_at": "2026-12-02T19:00:12.312685",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "UNI teaching major and “Band’s Best Friend” to be featured on Iowa Public Television",
+      "url": "https://insideuni.uni.edu/campus-community/uni-teaching-major-and-bands-best-friend-be-featured-iowa-public-television",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Gabi Riessen, a senior elementary education major from Denison, and her dog Winnie have been part of the Panther Marching Band since 2024.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "UNI John Pappajohn Entrepreneurial Center and Northern Iowa Student Government to host second annual Student Small Business Holiday Market",
+      "url": "https://insideuni.uni.edu/business/uni-john-pappajohn-entrepreneurial-center-and-northern-iowa-student-government-host-second",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "The Student Small Business Holiday Market will be held on Wednesday, Dec. 9, from 1 to 5 p.m. at the Gallagher Bluedorn Performing Arts Center.",
+      "source": "UNI News",
+      "category": "general"
+    }
+  ]
+}

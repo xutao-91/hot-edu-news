@@ -1,0 +1,26 @@
+{
+  "source": "Purdue Polytechnic Institute",
+  "source_url": "https://polytechnic.purdue.edu/newsroom/all-news",
+  "crawled_at": "2026-12-02T19:00:11.096664",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Purdue’s Bowen School of Construction opens new instructional facility in downtown Indianapolis",
+      "url": "https://polytechnic.purdue.edu/newsroom/purdues-bowen-school-construction-opens-new-instructional-facility-downtown-indianapolis",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "general"
+    },
+    {
+      "title": "Purdue Polytechnic New Albany Student Wins First Place at Combat Robotics Competition",
+      "url": "https://polytechnic.purdue.edu/newsroom/purdue-polytechnic-new-albany-student-wins-first-place-combat-robotics-competition",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "education"
+    }
+  ]
+}
