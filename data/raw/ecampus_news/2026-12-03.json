@@ -1,0 +1,26 @@
+{
+  "source": "eCampus News",
+  "source_url": "https://www.ecampusnews.com/top-stories/",
+  "crawled_at": "2026-12-03T19:00:05.249219",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "The hidden cost of college? Time and opportunity",
+      "url": "https://www.ecampusnews.com/campus-leadership/2026/12/03/the-hidden-cost-of-college-time-and-opportunity/",
+      "date": "2026-12-03",
+      "type": "Recruitment & Enrollment",
+      "summary_en": "Late last year, members of Congress met to scrutinize college costs and to press institutions to be more transparent about what students pay and what they get in return. But while the hearing focused on dollars and cents, the price of college takes many forms.",
+      "source": "eCampus News",
+      "category": "general"
+    },
+    {
+      "title": "The three-legged stool of AI faculty development",
+      "url": "https://www.ecampusnews.com/ai-in-education/2026/11/30/the-three-legged-stool-of-ai-faculty-development/",
+      "date": "2026-11-30",
+      "type": "AI in Education",
+      "summary_en": "Purchasing an AI platform does not prepare faculty to design coherent, reliable learning objects. When institutions treat platform introductions as sufficient preparation, they risk mistaking tool familiarity for design readiness and leaving instructors to navigate development without the foundations they need.",
+      "source": "eCampus News",
+      "category": "ai"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "source": "Pew Research Center",
+  "source_url": "https://www.pewresearch.org/publications/",
+  "crawled_at": "2026-12-03T19:00:08.048418",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
+      "date": "Dec 3, 2026",
+      "type": "short reads",
+      "categories": [
+        "Beliefs Practices",
+        "Judaism",
+        "Religion",
+        "Religion Government 2"
+      ],
+      "summary_en": "Many Jews will commemorate the holidays with extended family or friends (81%), donate to those in need (67%) or watch holiday movies (49%).",
+      "source": "Pew Research Center",
+      "category": "general"
+    },
+    {
+      "title": "How Americans Feel About the Holidays",
+      "url": "https://www.pewresearch.org/religion/2026/12/03/how-americans-feel-about-the-holidays/",
+      "date": "Dec 3, 2026",
+      "type": "report",
+      "categories": [
+        "Religion Social Values"
+      ],
+      "summary_en": "Most U.S. adults experience joy as Christmas, Hanukkah and Kwanzaa approach, but many are stressed.",
+      "source": "Pew Research Center",
+      "category": "general"
+    },
+    {
+      "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
+      "url": "https://www.pewresearch.org/race-and-ethnicity/2026/12/02/following-the-midterms-most-latino-black-and-asian-adults-view-democrats-plans-favorably/",
+      "date": "Dec 2, 2026",
+      "type": "report",
+      "categories": [
+        "Election 2026",
+        "Race Ethnicity Politics 2"
+      ],
+      "summary_en": "Most Latino, Black and Asian adults say they support the policies and plans of Democrat’s incoming congressional majority. These groups are also more likely to view Democrats – rather than Donald Trump – as having the better approach to several key issues, including economic and immigration policy.",
+      "source": "Pew Research Center",
+      "category": "general"
+    }
+  ]
+}

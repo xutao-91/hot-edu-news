@@ -1,0 +1,53 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-03T19:00:09.968704",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "UW Alzheimer’s researchers provide key data for FDA-approved brain imaging agent",
+      "url": "https://www.med.wisc.edu/news/alzheimers-brain-imaging-marker/",
+      "date": "December 2, 2026",
+      "type": "News",
+      "summary_en": "The imaging marker has used for years at the UW School of Medicine and Public Health and is now moving into the hands of doctors to treat patients.",
+      "source": "UW-Madison News",
+      "category": "research"
+    },
+    {
+      "title": "Making Crypto Less Cryptic",
+      "url": "https://onwisconsin.uwalumni.com/making-crypto-less-cryptic/",
+      "date": "December 2, 2026",
+      "type": "News",
+      "summary_en": "A UW finance professor is leading the way in cryptocurrencies education, teaching students about what some see as the future of money.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Mighty Mycology",
+      "url": "https://onwisconsin.uwalumni.com/mighty-mycology/",
+      "date": "December 1, 2026",
+      "type": "News",
+      "summary_en": "UW fungi researchers across many disciplines have created a world-class supergroup to improve our lives.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Fueling every Badger",
+      "url": "https://students.wisc.edu/news/fueling-every-badger/",
+      "date": "December 1, 2026",
+      "type": "News",
+      "summary_en": "UW–Madison staff and students expand food and basic needs access across campus through The Open Seat Food Pantry.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Dan Hereth named associate director of state relations for health sciences",
+      "url": "https://news.wisc.edu/dan-hereth-named-associate-director-of-state-relations-for-health-sciences/",
+      "date": "November 30, 2026",
+      "type": "News",
+      "summary_en": "The new role recognizes the importance of health policy in education, research and service to the people of Wisconsin.",
+      "source": "UW-Madison News",
+      "category": "research"
+    }
+  ]
+}

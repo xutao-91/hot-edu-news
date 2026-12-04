@@ -1,0 +1,44 @@
+{
+  "source": "Illinois Institute of Technology News",
+  "source_url": "https://www.iit.edu/news",
+  "crawled_at": "2026-12-03T19:00:05.975634",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Emeritus Professor Receives Twenty-First Patent for Renewable Energy Invention",
+      "url": "https://www.iit.edu/news/emeritus-professor-receives-twenty-first-patent-renewable-energy-invention",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "Chicago-Kent College of Law Professor of Law Emeritus Henry H. Perritt Jr. has received his twenty-first patent from the United States Patent and Trademark Office for an invention designed to make...",
+      "source": "IIT News",
+      "category": "academic"
+    },
+    {
+      "title": "A Blueprint for the Power Grid of Tomorrow: Engineering Professor Receives 2026 IET  Achievement Medal",
+      "url": "https://www.iit.edu/news/blueprint-power-grid-tomorrow-engineering-professor-receives-2026-iet-achievement-medal",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "Keeping the lights on seems like a simple concept: flip a switch, and the electricity flows. Behind that everyday convenience, however, is a complex system that must constantly balance the electricity...",
+      "source": "IIT News",
+      "category": "academic"
+    },
+    {
+      "title": "Chicago-Kent Moot Court Teams Finish Fall Competition Season with National Recognition",
+      "url": "https://kentlaw.iit.edu/law/news-media/news/chicago-kent-moot-court-teams-finish-fall-competition-season-national-recognition",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Chicago-Kent College of Law’s Moot Court Honor Society finished the fall competition season strong, with students earning semifinalist finishes and brief-writing honors at two national moot court...",
+      "source": "IIT News",
+      "category": "general"
+    },
+    {
+      "title": "Chicago-Kent Wins National Civil Trial Competition",
+      "url": "https://www.iit.edu/news/chicago-kent-wins-national-civil-trial-competition",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "The Chicago-Kent College of Law Trial Advocacy Team claimed the national championship at the 25th Annual National Civil Trial Competition, finishing the tournament undefeated and earning two of the...",
+      "source": "IIT News",
+      "category": "general"
+    }
+  ]
+}

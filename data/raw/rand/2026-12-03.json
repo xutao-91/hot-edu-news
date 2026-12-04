@@ -1,0 +1,26 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-03T19:00:10.265330",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "How AI Innovation Becomes Geopolitical Power: America’s Struggle to Convert Tech Breakthroughs Into a Real Lead",
+      "url": "https://www.rand.org/pubs/external_publications/EP71586.html",
+      "date": "Dec 3, 2026",
+      "type": "Expert Insights",
+      "summary_en": "Jim Mitre argues that Washington must build institutions that quickly turn AI-driven scientific breakthroughs into national security capabilities before rivals can match them.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    },
+    {
+      "title": "The Future of China’s Internal Security Apparatus: Intelligentization and the Rise of AI-Enabled Policing",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4633-1.html",
+      "date": "Nov 30, 2026",
+      "type": "Research",
+      "summary_en": "The authors examine the ramifications of the Chinese government increasingly relying on intelligentization—the integration of artificial intelligence into internal security work—to manage threats to regime security.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "ACE - American Council on Education",
+  "source_url": "https://www.acenet.edu/News-Room/Pages/default.aspx?k=((ACETileType:%22News%22%20OR%20ACETileType:%22Statement%22%20OR%20ACETileType:%22Press%20Release%22))",
+  "crawled_at": "2026-12-03T19:00:06.244274",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "ACEx2027 Special Events Offer Array of Insights for Higher Ed Leaders",
+      "url": "https://www.acenet.edu/News-Room/Pages/ACEx2027-Special-Events-for-Higher-Ed-Leaders.aspx",
+      "date": "December 2, 2026",
+      "type": "News",
+      "summary_en": "Special events during the ACE Experience 2027 (ACEx2027), March 2-6, will feature insights for female leaders, ACE Fellows past and present, chief academic officers, and others.",
+      "source": "ACE",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "University of Minnesota CSE",
+  "source_url": "https://cse.umn.edu/college/news",
+  "crawled_at": "2026-12-03T19:00:09.402481",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "A mentorship worth passing on",
+      "url": "https://cse.umn.edu/college/news/mentorship-worth-passing",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "Alumnus Lee Gordon establishes the John T. Riedl Faculty Fellowship to honor a professor who changed the course of his career",
+      "source": "UMN CSE",
+      "category": "general"
+    },
+    {
+      "title": "Two CSE faculty named most cited researchers in the world",
+      "url": "https://cse.umn.edu/college/news/two-cse-faculty-named-most-cited-researchers-world-0",
+      "date": "2026-12-02",
+      "type": "Awards-Grants",
+      "summary_en": "Two College of Science and Engineering faculty were recently named among the most \"Highly Cited Researchers\" in the world: R. Lawrence Edwards and Dan Knights along with 26 other faculty at the University of Minnesota.",
+      "source": "UMN CSE",
+      "category": "research"
+    }
+  ]
+}

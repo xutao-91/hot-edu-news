@@ -1,0 +1,16 @@
+{
+  "source": "Gallup Education",
+  "source_url": "https://news.gallup.com/topic/category-education.aspx",
+  "crawled_at": "2026-12-03T19:00:09.057963",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "AI Is Changing Hiring, but Human Skills Still Valued Most",
+      "url": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx",
+      "date": "2026-12-01",
+      "summary_en": "Two-thirds of employers say AI has changed what they look for in entry-level workers, but it does not appear to diminish the value of durable human skills.",
+      "source": "Gallup Education",
+      "category": "education"
+    }
+  ]
+}

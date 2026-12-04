@@ -1,0 +1,44 @@
+{
+  "source": "Washington University Source",
+  "source_url": "https://source.washu.edu/channels/newsroom/",
+  "crawled_at": "2026-12-03T19:00:10.161994",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "SCOTUS assault weapons case could reshape gun regulation nationwide",
+      "url": "https://source.washu.edu/2026/12/washu-expert-scotus-assault-weapons-case-could-reshape-gun-regulation-nationwide/",
+      "date": "2026-12-02",
+      "type": "Law",
+      "summary_en": "The Supreme Court heard cases challenging state laws banning semiautomatic rifles. WashU constitutional law expert Greg Magarian said the eventual decision could threaten other restrictions nationwide.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "Class Acts: Noah Levy",
+      "url": "https://source.washu.edu/2026/12/class-acts-noah-levy/",
+      "date": "2026-12-02",
+      "type": "Students",
+      "summary_en": "About 1,500 WashU students will earn their degrees this month, but graduating senior Noah Levy is the rare student to have taken classes in all four undergraduate schools. Here, Levy shares his favorite campus memories.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "Forest Park to debut 22-acre Glade",
+      "url": "https://source.washu.edu/2026/12/forest-park-to-debut-22-acre-glade/",
+      "date": "2026-12-02",
+      "type": "St. Louis Region",
+      "summary_en": "The WashU community is invited to celebrate the debut of the Glade, a new 22-acre, year-round recreational hub in eastern Forest Park. A Welcome Weekend of events is scheduled Friday through Sunday, Dec. 4-6, featuring live music, ice skating and storytelling.  WashU supported the renovation project.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "WashU celebrates inaugural Innovation & Entrepreneurship Hall of Fame inductees",
+      "url": "https://source.washu.edu/2026/11/washu-celebrates-inaugural-innovation-entrepreneurship-hall-of-fame-inductees/",
+      "date": "2026-11-30",
+      "type": "Entrepreneurship & Innovation",
+      "summary_en": "The nine entrepreneurs, innovators and leaders celebrated Nov. 4 have strengthened the WashU entrepreneurial ecosystem through their ventures, discoveries, mentorship and philanthropy.",
+      "source": "WashU Source",
+      "category": "general"
+    }
+  ]
+}

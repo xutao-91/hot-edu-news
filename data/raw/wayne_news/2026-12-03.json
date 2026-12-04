@@ -1,0 +1,44 @@
+{
+  "source": "Wayne State University News",
+  "source_url": "https://today.wayne.edu/news",
+  "crawled_at": "2026-12-03T19:00:10.302830",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Gullen family returns to Wayne State campus to celebrate parents' legacy",
+      "url": "https://today.wayne.edu/news/2026/12/02/gullen-family-returns-to-wayne-state-campus-to-celebrate-parents-legacy-70683",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    },
+    {
+      "title": "SIS students develop their voices in the professional community",
+      "url": "https://sis.wayne.edu/news/sis-students-develop-their-voices-in-the-professional-community-70679",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "academic"
+    },
+    {
+      "title": "Wayne State Social Work faculty awarded leading research prize for a second year in a row",
+      "url": "https://socialwork.wayne.edu/news/wayne-state-social-work-faculty-awarded-leading-research-prize-for-a-second-year-in-a-row-70592",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "research"
+    },
+    {
+      "title": "Award-winning civil rights historian Dr. Hasan K. Jeffries named keynote speaker for Wayne State tribute to Dr. Martin Luther King Jr.",
+      "url": "https://today.wayne.edu/news/2026/11/30/award-winning-civil-rights-historian-dr-hasan-k-jeffries-named-keynote-speaker-for-wayne-state-tribute-to-dr-martin-luther-king-jr-70658",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    }
+  ]
+}

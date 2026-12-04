@@ -1,0 +1,128 @@
+{
+  "source": "The PIE News",
+  "source_url": "https://thepienews.com/category/news/",
+  "crawled_at": "2026-12-03T19:00:08.167942",
+  "total_news": 12,
+  "news": [
+    {
+      "title": "UK unis facing £1bn income gap as international recruitment drops",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "International student recruitment has fallen 15% year on year, leaving the higher education sector facing a £1 billion income shortfall, according to the Office for Students (OfS).",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence",
+      "url": "https://thepienews.com/category/news/immigration/",
+      "date": "2026-12-03",
+      "type": "Immigration",
+      "summary_en": "The UK Home Office has revoked Buckinghamshire New University's license to sponsor international students, citing a failure to meet its minimum course completion requirement.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Wales turbocharges HE engagement with India",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "Wales is offering new funding for university partnerships in India, as UK study visas granted to Indian students have fallen by almost a third in the past year.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "Internships shouldn’t depend on who you know",
+      "url": "https://thepienews.com/category/voices/",
+      "date": "2026-12-02",
+      "type": "Voices",
+      "summary_en": "One in five young people worldwide is outside work, education and training. Experience is the way in – and access to it is far from equal, writes David Harkin.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "David Harkin"
+    },
+    {
+      "title": "Taiwan wants 70% of international graduates to stay for work",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-12-02",
+      "type": "Policy",
+      "summary_en": "With post-study work rules eased, Taiwanese universities are using internships, employer introductions and Mandarin classes to help international students find their first job.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "Permanent residency not a guarantee but Canada “needs and wants talent”",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-12-01",
+      "type": "Policy",
+      "summary_en": "While becoming an international student in Canada will not automatically open up a path to permanent residency, the country is keen to keep an open channel to overseas talent, Canada's immigration minister has said.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Half of uni recruiters use AI daily, but tools sit unused – report",
+      "url": "https://thepienews.com/category/news/agencies/",
+      "date": "2026-12-01",
+      "type": "Recruitment & agents",
+      "summary_en": "More than half of staff in university recruitment, marketing and admissions teams use AI daily or almost daily, according to new research. But it also finds that colleagues often leave tools unused and that AI can create extra work, with one chatbot leading to more student emails rather than fewer.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Kim Martin"
+    },
+    {
+      "title": "Student board calls for English practice beyond the classroom in Australia",
+      "url": "https://thepienews.com/category/news/student-experience/",
+      "date": "2026-12-01",
+      "type": "Student experience",
+      "summary_en": "Members of Pearson’s International Student Advisory Board also recommend careers advice from the first year of study and paid placements to help students gain local work experience.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "UK’s biggest study visa markets are now the riskiest",
+      "url": "https://thepienews.com/category/news/immigration/",
+      "date": "2026-12-01",
+      "type": "Immigration",
+      "summary_en": "Spencer Withrington (The Admit) and Dave Amor (Higher Insights) take a deep dive into the UK's immigration data for the year ending September 2026 – including a red visa refusal rating for the two biggest student markets.",
+      "source": "The PIE News",
+      "category": "immigration",
+      "author": "Spencer Withrington and Dave Amor"
+    },
+    {
+      "title": "UK’s financial threshold rises again for international students",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "The amount of money international students will be required to have available to meet UK study visa maintenance requirements has risen today, amid myriad policy barriers already affecting recruitment.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "Australia adds AUD $1,500 onshore charge for student visa applicants",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-11-30",
+      "type": "Policy",
+      "summary_en": "The Group of Eight and Universities Australia have condemned a surprise per-person charge that takes the cost of a standard onshore student visa application to $4,000.",
+      "source": "The PIE News",
+      "category": "immigration",
+      "author": "Kim Martin"
+    },
+    {
+      "title": "Reform UK pledges to scrap Graduate Route “scam” if elected",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-11-30",
+      "type": "News",
+      "summary_en": "Reform UK has pledged to scrap the Graduate Route if it gets into power, saying it would give international students 30 days after finishing their studies to secure a qualifying job.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Jenna O'Flynn"
+    }
+  ]
+}
