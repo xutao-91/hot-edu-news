@@ -1,0 +1,28 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-04T19:00:14.077664",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "An Olin professor embraced AI in her course. Not all students are happy about it.",
+      "url": "https://www.studlife.com/news/2026/12/03/olin-students-concerned-by-ai-integrated-coursework-ai-initiatives-expansion",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "",
+      "author": "Victor Huang",
+      "source": "Student Life",
+      "category": "ai"
+    },
+    {
+      "title": "WashU scraps South 40 food truck program",
+      "url": "https://www.studlife.com/news/2026/12/02/washu-scraps-south-40-food-truck-program",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "",
+      "author": "Nathaniel Dick",
+      "source": "Student Life",
+      "category": "campus"
+    }
+  ]
+}

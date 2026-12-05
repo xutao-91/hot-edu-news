@@ -1,0 +1,35 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-04T19:00:13.881815",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Maintaining Freedom of Action",
+      "url": "https://www.rand.org/pubs/presentations/PTA5105-1.html",
+      "date": "Dec 4, 2026",
+      "type": "Video",
+      "summary_en": "RAND’s Matt Chessen explains why no single superintelligence strategy can be justified amid deep uncertainty and why the United States should pursue a Freedom of Action strategy to secure geopolitical advantage and humanity’s survival with agency.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    },
+    {
+      "title": "AI and Biosecurity: Managing Risks, Preserving Progress",
+      "url": "https://www.rand.org/pubs/presentations/PTA4999-1.html",
+      "date": "Dec 4, 2026",
+      "type": "Video",
+      "summary_en": "Artificial intelligence can both speed up scientific and medical discoveries and make biological weapons easier to develop. In this video, RAND’s Steph Guerra discusses what can be done to reduce risks of misuse while preserving scientific progress.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    },
+    {
+      "title": "How AI Innovation Becomes Geopolitical Power: America’s Struggle to Convert Tech Breakthroughs Into a Real Lead",
+      "url": "https://www.rand.org/pubs/external_publications/EP71586.html",
+      "date": "Dec 3, 2026",
+      "type": "Expert Insights",
+      "summary_en": "Jim Mitre argues that Washington must build institutions that quickly turn AI-driven scientific breakthroughs into national security capabilities before rivals can match them.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    }
+  ]
+}

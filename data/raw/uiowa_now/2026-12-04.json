@@ -1,0 +1,53 @@
+{
+  "source": "University of Iowa Now",
+  "source_url": "https://now.uiowa.edu/tags/featured-headlines",
+  "crawled_at": "2026-12-04T19:00:16.851840",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "UI professor, novelist Tom Lin talks about nuclear secrets, whale books, and his grandfather’s tall tales",
+      "url": "/news/2026/12/ui-professor-novelist-tom-lin-talks-about-nuclear-secrets-whale-books-and-his",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Lin's second novel, Babylon, South Dakota, was published in May.",
+      "source": "UIowa Now",
+      "category": "academic"
+    },
+    {
+      "title": "UI College of Law dean candidates to participate in open forums",
+      "url": "/news/2026/12/ui-college-law-dean-candidates-participate-open-forums",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Three finalists for the next dean of the University of Iowa College of Law will participate in campus visits in December. Each candidate will participate in an open forum and meet with faculty, staff, students, shared governance representatives, and campus leadership.",
+      "source": "UIowa Now",
+      "category": "general"
+    },
+    {
+      "title": "Remembering Gail Agrawal, dean emerita of UI College of Law",
+      "url": "https://law.uiowa.edu/news/2026/12/iowa-law-community-remembers-dean-emerita-gail-agrawal",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Gail Agrawal, who served as dean of the UI College of Law from 2010 to 2018, died Nov. 12 at age 75. Known for her leadership, resilience, and dedication to students and colleagues, she guided the college through financial challenges after the Great Recession.",
+      "source": "UIowa Now",
+      "category": "general"
+    },
+    {
+      "title": "Technology reminders: Closing one semester, preparing for the next",
+      "url": "https://its.uiowa.edu/news/2026/11/closing-one-semester-while-preparing-another",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Final grades, class rosters, and course files all contain private student information. As the semester winds down, take a few minutes to review how you can protect this data, manage access to shared files, and prepare your ICON courses for spring semester.",
+      "source": "UIowa Now",
+      "category": "general"
+    },
+    {
+      "title": "Photo gallery: 2026 Amazing Room Contest winners",
+      "url": "https://studentlife.uiowa.edu/news/2026/11/meet-amazing-room-contest-winners-2026",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "This year’s Amazing Room Contest gave students a chance to showcase their creativity and personal style through their residence hall decor. Competition was stiff, but Chloe Bishop and Reagan Schulte of Daum Hall took home the top prize. See how Hawkeyes across campus added their own flair.",
+      "source": "UIowa Now",
+      "category": "general"
+    }
+  ]
+}

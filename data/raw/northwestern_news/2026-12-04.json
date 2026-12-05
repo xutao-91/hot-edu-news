@@ -1,0 +1,26 @@
+{
+  "source": "Northwestern University News",
+  "source_url": "https://news.northwestern.edu/university-news",
+  "crawled_at": "2026-12-04T19:00:13.609182",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "So long, Mr. Northwestern",
+      "url": "https://news.northwestern.edu/stories/2026/12/university-historian-kevin-leonard-retires",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "",
+      "source": "Northwestern News",
+      "category": "general"
+    },
+    {
+      "title": "Northwestern commencement returns to Ryan Field in 2027",
+      "url": "https://news.northwestern.edu/stories/2026/12/northwestern-commencement-returns-to-ryan-field-in-2027",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "",
+      "source": "Northwestern News",
+      "category": "general"
+    }
+  ]
+}

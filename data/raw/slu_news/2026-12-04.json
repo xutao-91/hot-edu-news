@@ -1,0 +1,35 @@
+{
+  "source": "Saint Louis University News",
+  "source_url": "https://www.slu.edu/news/archive.php",
+  "crawled_at": "2026-12-04T19:00:14.165221",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Three Honored at 2026 Ignite Instructor of the Year Award Ceremony",
+      "url": "https://www.slu.edu/news/2026/december/core-ignite-instructor-of-the-year.php",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "The University Core recognized three Ignite instructors at its annual Instructor of the Year awards ceremony on Tuesday, Dec. 1, at SLU's Cupples House. Kerry Wilson, Ph.D., postdoctoral fellow in African-American Studies, was honored as the spring 2026 winner for her course Black Feminism and Pop Culture. Co-teachers Caitlin Stamm, associate dean for distinctive collections and digital services, ",
+      "source": "SLU News",
+      "category": "general"
+    },
+    {
+      "title": "SLU Faculty Members Honored With Emerson's Excellence in Teaching Award",
+      "url": "https://www.slu.edu/news/2026/december/lynch-zimmerman-emerson-teaching.php",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "Two members of Saint Louis University's faculty have been recognized with Emerson's Excellence in Teaching Award. Paul Lynch, Ph.D., professor of English, and Sarah K. Zimmerman, OTD, assistant professor of occupational science and occupational therapy, were both named to the 2026 Emerson's Excellence in Teaching cohort. The Emerson Excellence in Teaching Awards program recognizes educators in the",
+      "source": "SLU News",
+      "category": "academic"
+    },
+    {
+      "title": "Sarah Pugachev Named Interim Dean of University Libraries",
+      "url": "https://www.slu.edu/news/2026/december/sarah-pugachev-interim-dean.php",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Sarah Pugachev has been named interim dean of University Libraries at Saint Louis University, effective Dec. 7, 2026. She currently serves as the associate dean of access, collections and academic engagement.",
+      "source": "SLU News",
+      "category": "general"
+    }
+  ]
+}

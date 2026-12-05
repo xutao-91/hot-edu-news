@@ -1,0 +1,26 @@
+{
+  "source": "NEA Press Releases",
+  "source_url": "https://www.nea.org/about-nea/media-center/press-releases",
+  "crawled_at": "2026-12-04T19:00:12.777202",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "NEA opposes rollback of Head Start workforce compensation standards",
+      "url": "https://www.nea.org/about-nea/media-center/press-releases/nea-opposes-rollback-head-start-workforce-compensation-standards",
+      "date": "2026-12-04",
+      "type": "Press Release",
+      "summary_en": "The Trump administration’s decision to roll back Head Start workforce compensation standards is a step backward for children, families, and the dedicated educators who help our youngest learners thrive.",
+      "source": "NEA News",
+      "category": "general"
+    },
+    {
+      "title": "NEA President: Katie Hobbs put Arizona students first",
+      "url": "https://www.nea.org/about-nea/media-center/press-releases/nea-president-katie-hobbs-put-arizona-students-first",
+      "date": "2026-12-03",
+      "type": "Press Release",
+      "summary_en": "Governor rejects federal voucher program, keeping public dollars in public schools",
+      "source": "NEA News",
+      "category": "political"
+    }
+  ]
+}

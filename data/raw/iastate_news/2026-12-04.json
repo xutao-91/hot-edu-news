@@ -1,0 +1,17 @@
+{
+  "source": "Iowa State University News",
+  "source_url": "https://www.news.iastate.edu/news-releases",
+  "crawled_at": "2026-12-04T19:00:09.872709",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Biomass plus electricity could equal valuable chemicals for the U.S.",
+      "url": "https://www.news.iastate.edu/news/biomass-plus-electricity-could-equal-valuable-chemicals-us",
+      "date": "2026-12-02",
+      "type": "Innovation and Research",
+      "summary_en": "Iowa State researchers are studying how electricity can convert biomass into valuable chemicals for the U.S. Their work is supported by DARPA, the federal government’s Defense Advanced Research Projects Agency.",
+      "source": "Iowa State News",
+      "category": "general"
+    }
+  ]
+}

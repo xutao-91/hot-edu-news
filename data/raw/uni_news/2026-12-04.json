@@ -1,0 +1,53 @@
+{
+  "source": "University of Northern Iowa News",
+  "source_url": "https://insideuni.uni.edu/all-news",
+  "crawled_at": "2026-12-04T19:00:14.528079",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "University of Northern Iowa Presidential Search Committee announced",
+      "url": "https://insideuni.uni.edu/campus-community/university-northern-iowa-presidential-search-committee-announced",
+      "date": "2026-12-04",
+      "type": "News",
+      "summary_en": "The committee will be co-chaired by Peter Cownie, member of the Board of Regents, and Brenda Bass, Dean of the UNI College of Social and Behavioral Sciences.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "Summer fellowship spotlight: Faculty research flows into Panther classrooms",
+      "url": "https://insideuni.uni.edu/campus-community/summer-fellowship-spotlight-faculty-research-flows-panther-classrooms",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "UNI Summer Research Fellowships supported faculty Daniel Lee (Chemistry) and Seunghoon Han (Elementary and Middle Level Education) as they explored light-controlled molecular switches and how fifth-graders understand patriotism. Both professors are bringing their discoveries directly back to Panther classrooms.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "JPMorganChase renews philanthropic support for IA-CEO",
+      "url": "https://insideuni.uni.edu/business/jpmorganchase-renews-philanthropic-support-ia-ceo",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "JPMorganChase has renewed its philanthropic support for the Iowa Center for Employee Ownership (IA-CEO) with an additional $250,000, bringing its total investment in the organization to $500,000.",
+      "source": "UNI News",
+      "category": "fundraising"
+    },
+    {
+      "title": "UNI teaching major and “Band’s Best Friend” to be featured on Iowa Public Television",
+      "url": "https://insideuni.uni.edu/campus-community/uni-teaching-major-and-bands-best-friend-be-featured-iowa-public-television",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "Gabi Riessen, a senior elementary education major from Denison, and her dog Winnie have been part of the Panther Marching Band since 2024.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "UNI John Pappajohn Entrepreneurial Center and Northern Iowa Student Government to host second annual Student Small Business Holiday Market",
+      "url": "https://insideuni.uni.edu/business/uni-john-pappajohn-entrepreneurial-center-and-northern-iowa-student-government-host-second",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "The Student Small Business Holiday Market will be held on Wednesday, Dec. 9, from 1 to 5 p.m. at the Gallagher Bluedorn Performing Arts Center.",
+      "source": "UNI News",
+      "category": "general"
+    }
+  ]
+}

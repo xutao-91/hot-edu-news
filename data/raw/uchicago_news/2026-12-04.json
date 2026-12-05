@@ -1,0 +1,53 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-12-04T19:00:14.067370",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "UChicago launches lecture series focused on AI in research and education",
+      "url": "https://news.uchicago.edu/story/uchicago-launches-lecture-series-focused-ai-research-and-education",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "ai"
+    },
+    {
+      "title": "UChicago-led poetry workshops explore the healing power of words",
+      "url": "https://news.uchicago.edu/story/uchicago-led-poetry-workshops-explore-healing-power-words",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "In “Poetry in Practice,” youth recovering from traumatic injury find their voices through verse",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "Restrictive zoning laws could be costing Americans a fortune, Chicago Booth study finds",
+      "url": "https://news.uchicago.edu/story/restrictive-zoning-laws-could-be-costing-americans-fortune-chicago-booth-study-finds",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "Researchers estimate more open land-use rules would increase the economic welfare of urban residents by an average of about 9%, with Chicagoans standing to gain the most",
+      "source": "UChicago News",
+      "category": "research"
+    },
+    {
+      "title": "UChicago students watch climate negotiations unfold at COP31",
+      "url": "https://news.uchicago.edu/story/uchicago-students-watch-climate-negotiations-unfold-cop31",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "At UN climate conference, student delegation met world leaders, discovered career opportunities and saw diplomacy in action",
+      "source": "UChicago News",
+      "category": "education"
+    },
+    {
+      "title": "For UChicago art curator, exhibitions are a form of argument",
+      "url": "https://news.uchicago.edu/story/uchicago-art-curator-exhibitions-are-form-argument",
+      "date": "2026-12-01",
+      "type": "News",
+      "summary_en": "In recent exhibition on art of the Obama presidency, Ph.D. student Jenny Harris considers how we interpret a period we are still living through",
+      "source": "UChicago News",
+      "category": "general"
+    }
+  ]
+}

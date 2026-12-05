@@ -1,0 +1,24 @@
+{
+  "source": "Chicago Council on Global Affairs",
+  "source_url": "https://globalaffairs.org/research",
+  "crawled_at": "2026-12-04T19:00:09.966395",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Fewer Americans Support Providing Economic and Military Aid to Ukraine",
+      "url": "https://globalaffairs.org/research/public-opinion-survey/fewer-americans-support-providing-economic-and-military-aid-ukraine",
+      "date": "2026-12-03",
+      "summary_en": "Yet bipartisan majorities oppose lifting sanctions under Trump’s Russian diesel deal.",
+      "source": "Chicago Council on Global Affairs",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Americans Divided on Climate Change Threat, but Agree on Renewable Energy Investments",
+      "url": "https://globalaffairs.org/research/public-opinion-survey/americans-divided-climate-change-threat-agree-renewable-energy",
+      "date": "2026-12-02",
+      "summary_en": "Partisan divisions shape views on climate change, but support for energy investment extends across party lines.",
+      "source": "Chicago Council on Global Affairs",
+      "category": "diplomacy"
+    }
+  ]
+}

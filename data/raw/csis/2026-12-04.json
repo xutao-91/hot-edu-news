@@ -1,0 +1,112 @@
+{
+  "source": "CSIS Analysis",
+  "source_url": "https://www.csis.org/analysis",
+  "crawled_at": "2026-12-04T19:00:08.438624",
+  "total_news": 13,
+  "news": [
+    {
+      "title": "Press Briefing: Previewing the G20 Leaders' Summit",
+      "url": "https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit",
+      "date": "2026-12-07",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "CommonHealth Live! on Restoring Trust in Public Health",
+      "url": "https://www.csis.org/events/commonhealth-live-restoring-trust-public-health",
+      "date": "2026-12-07",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others",
+      "url": "https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others",
+      "date": "2026-12-08",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "The Untapped Power of the Faith Economy",
+      "url": "https://www.csis.org/events/untapped-power-faith-economy",
+      "date": "2026-12-08",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Ukraine’s Quiet Start to Real Reconstruction",
+      "url": "https://www.csis.org/analysis/ukraines-quiet-start-real-reconstruction",
+      "date": "2026-12-04",
+      "summary_en": "Ukraine needs better project preparation now. Without it, there will be a shortage of bankable projects when reconstruction scales up.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Decoupling from Russia: Coordinating Allied Responses to Sino-Russian Collusion",
+      "url": "https://www.csis.org/analysis/decoupling-russia-coordinating-allied-responses-sino-russian-collusion",
+      "date": "2026-12-03",
+      "summary_en": "To address increasing geostrategic cooperation between Russia and China, the United States, Japan, and European partners must begin by taking steps to decouple from Russian energy and to reduce Russia’s strategic advantage in the Arctic.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "AI in Nuclear Decisionmaking: The Need for Benchmarking",
+      "url": "https://www.csis.org/analysis/ai-nuclear-decisionmaking-need-benchmarking",
+      "date": "2026-12-03",
+      "summary_en": "AI need not recommend a nuclear strike to raise nuclear risk. A Futures Lab and Scale benchmark finds models rarely advise nuclear use, but some recommend nuclear threats in about one in five crisis responses. The authors urge testing before AI informs nuclear decisions.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Israel at a Crossroads: What Should We Expect from a Government Led by Gadi Eisenkot?",
+      "url": "https://www.csis.org/analysis/israel-crossroads-what-should-we-expect-government-led-gadi-eisenkot",
+      "date": "2026-12-03",
+      "summary_en": "An Israeli government led by Gadi Eisenkot could open new avenues for regional diplomacy. Yet, translating a shift in Israel’s strategic approach to meaningful changes on the ground will depend on both domestic political dynamics and external incentives.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Recovery Under Construction",
+      "url": "https://www.csis.org/analysis/recovery-under-construction",
+      "date": "2026-12-03",
+      "summary_en": "This installment of Charting the Middle East examines the surge in Syria’s construction material imports in 2025, offering an early indication of the country’s reconstruction activity.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Why Would an Adversary Steal OSINT?",
+      "url": "https://www.csis.org/analysis/why-would-adversary-steal-osint",
+      "date": "2026-12-02",
+      "summary_en": "The fact that a foreign adversary of the United States might have taken the time to break into an OSINT system underscores that OSINT is a far more valuable intelligence target than many might expect.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Taiwan Votes: Reading the 2026 Taiwan Local Elections",
+      "url": "https://www.csis.org/analysis/taiwan-votes-reading-2026-taiwan-local-elections",
+      "date": "2026-12-02",
+      "summary_en": "Taiwan’s 2026 local elections resulted in gains for the president’s party and dampened prospects for the opposition. The implications will reverberate across Taiwan’s domestic political landscape and among relations with the United States and China.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Kim Jong-un’s State Visit: China and North Korea, Together Again?",
+      "url": "https://www.csis.org/analysis/kim-jong-uns-state-visit-china-and-north-korea-together-again",
+      "date": "2026-12-02",
+      "summary_en": "This week, Kim Jong-un arrived in Beijing on the first state visit to China of any North Korean leader since 1982, and neither side’s readout mentioned the nuclear issue. What was Xi hoping for? What was Kim hoping for? How should the United States respond?",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "USTR’s Overcapacity Findings: What They Are and What They Mean",
+      "url": "https://www.csis.org/analysis/ustrs-overcapacity-findings-what-they-are-and-what-they-mean",
+      "date": "2026-12-02",
+      "summary_en": "Last week, the Office of the U.S. Trade Representative released the results of its excess capacity investigations, finding 14 of the United States' largest trading partners guilty. However, the tariffs it proposes will hurt, not help, U.S. efforts to solve global excess capacity.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    }
+  ]
+}
