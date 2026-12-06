@@ -1,0 +1,35 @@
+{
+  "source": "University of Northern Iowa News",
+  "source_url": "https://insideuni.uni.edu/all-news",
+  "crawled_at": "2026-12-05T19:00:10.851920",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "University of Northern Iowa Presidential Search Committee announced",
+      "url": "https://insideuni.uni.edu/campus-community/university-northern-iowa-presidential-search-committee-announced",
+      "date": "2026-12-04",
+      "type": "News",
+      "summary_en": "The committee will be co-chaired by Peter Cownie, member of the Board of Regents, and Brenda Bass, Dean of the UNI College of Social and Behavioral Sciences.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "Summer fellowship spotlight: Faculty research flows into Panther classrooms",
+      "url": "https://insideuni.uni.edu/campus-community/summer-fellowship-spotlight-faculty-research-flows-panther-classrooms",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "UNI Summer Research Fellowships supported faculty Daniel Lee (Chemistry) and Seunghoon Han (Elementary and Middle Level Education) as they explored light-controlled molecular switches and how fifth-graders understand patriotism. Both professors are bringing their discoveries directly back to Panther classrooms.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "JPMorganChase renews philanthropic support for IA-CEO",
+      "url": "https://insideuni.uni.edu/business/jpmorganchase-renews-philanthropic-support-ia-ceo",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "JPMorganChase has renewed its philanthropic support for the Iowa Center for Employee Ownership (IA-CEO) with an additional $250,000, bringing its total investment in the organization to $500,000.",
+      "source": "UNI News",
+      "category": "fundraising"
+    }
+  ]
+}

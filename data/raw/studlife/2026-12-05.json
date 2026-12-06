@@ -1,0 +1,38 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-05T19:00:10.364188",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "New Missouri state representatives talk WashU Med, education funding, and state budget",
+      "url": "https://www.studlife.com/news/2026/12/05/new-missouri-state-representatives-talk-washu-med-education-funding-and-state-budget",
+      "date": "2026-12-05",
+      "type": "News",
+      "summary_en": "",
+      "author": "Coby Rinke",
+      "source": "Student Life",
+      "category": "campus"
+    },
+    {
+      "title": "An Olin professor embraced AI in her course. Not all students are happy about it.",
+      "url": "https://www.studlife.com/news/2026/12/03/olin-students-concerned-by-ai-integrated-coursework-ai-initiatives-expansion",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "",
+      "author": "Victor Huang",
+      "source": "Student Life",
+      "category": "ai"
+    },
+    {
+      "title": "WashU scraps South 40 food truck program",
+      "url": "https://www.studlife.com/news/2026/12/02/washu-scraps-south-40-food-truck-program",
+      "date": "2026-12-02",
+      "type": "News",
+      "summary_en": "",
+      "author": "Nathaniel Dick",
+      "source": "Student Life",
+      "category": "campus"
+    }
+  ]
+}

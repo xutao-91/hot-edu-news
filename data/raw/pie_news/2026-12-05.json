@@ -1,0 +1,88 @@
+{
+  "source": "The PIE News",
+  "source_url": "https://thepienews.com/category/news/",
+  "crawled_at": "2026-12-05T19:00:09.139424",
+  "total_news": 8,
+  "news": [
+    {
+      "title": "Indian education agents push back on Australia’s proposed student visa deposits",
+      "url": "https://thepienews.com/category/news/agencies/",
+      "date": "2026-12-04",
+      "type": "Recruitment & agents",
+      "summary_en": "AAERI estimates that a family financing a three-year degree could have to transfer AUD $97,500 before the student applies for a visa, and wants Australia to accept verified savings, scholarships and education loans as proof of funds.",
+      "source": "The PIE News",
+      "category": "immigration",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "UK universities report 12% drop in new international enrolments",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-12-04",
+      "type": "News",
+      "summary_en": "New international student enrolments fell in 17 of the UK’s biggest 20 recruitment markets, including China and Hong Kong, posing a threat to the government’s annual £40 billion education export target.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "Shadow rate: one in 10 UK study visa applicants did not get a visa",
+      "url": "https://thepienews.com/category/news/immigration/",
+      "date": "2026-12-04",
+      "type": "Immigration",
+      "summary_en": "Spencer Withrington (The Admit) and Dave Amor (Higher Insights) provide a third and final piece of analysis into the UK's immigration statistics, this time looking at the shadow of deeper decline behind the headline study visa refusal statistics.",
+      "source": "The PIE News",
+      "category": "immigration",
+      "author": "Spencer Withrington and Dave Amor"
+    },
+    {
+      "title": "UK unis facing £1bn income gap as international recruitment drops",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "International student recruitment has fallen 15% year on year, leaving the higher education sector facing a £1 billion income shortfall, according to the Office for Students (OfS).",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Breaking: UK Home Office revokes Buckinghamshire New University’s student sponsor licence",
+      "url": "https://thepienews.com/category/news/immigration/",
+      "date": "2026-12-03",
+      "type": "Immigration",
+      "summary_en": "The UK Home Office has revoked Buckinghamshire New University's license to sponsor international students, citing a failure to meet its minimum course completion requirement.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Wales turbocharges HE engagement with India",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "Wales is offering new funding for university partnerships in India, as UK study visas granted to Indian students have fallen by almost a third in the past year.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "Internships shouldn’t depend on who you know",
+      "url": "https://thepienews.com/category/voices/",
+      "date": "2026-12-02",
+      "type": "Voices",
+      "summary_en": "One in five young people worldwide is outside work, education and training. Experience is the way in – and access to it is far from equal, writes David Harkin.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "David Harkin"
+    },
+    {
+      "title": "Taiwan wants 70% of international graduates to stay for work",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-12-02",
+      "type": "Policy",
+      "summary_en": "With post-study work rules eased, Taiwanese universities are using internships, employer introductions and Mandarin classes to help international students find their first job.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Abhishek Nair"
+    }
+  ]
+}

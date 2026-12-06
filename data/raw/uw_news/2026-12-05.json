@@ -1,0 +1,35 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-05T19:00:11.462500",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Badger volleyball dominates 2026 NCAA tournament debut, to the delight of home fans",
+      "url": "https://news.wisc.edu/badger-volleyball-dominates-2026-ncaa-tournament-debut-to-the-delight-of-home-fans/",
+      "date": "December 4, 2026",
+      "type": "News",
+      "summary_en": "No. 7 Wisconsin swept New Hampshire at the UW Field House, advancing to host Creighton in the second round.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "UW Alzheimer’s researchers provide key data for FDA-approved brain imaging agent",
+      "url": "https://www.med.wisc.edu/news/alzheimers-brain-imaging-marker/",
+      "date": "December 2, 2026",
+      "type": "News",
+      "summary_en": "The imaging marker has used for years at the UW School of Medicine and Public Health and is now moving into the hands of doctors to treat patients.",
+      "source": "UW-Madison News",
+      "category": "research"
+    },
+    {
+      "title": "Making Crypto Less Cryptic",
+      "url": "https://onwisconsin.uwalumni.com/making-crypto-less-cryptic/",
+      "date": "December 2, 2026",
+      "type": "News",
+      "summary_en": "A UW finance professor is leading the way in cryptocurrencies education, teaching students about what some see as the future of money.",
+      "source": "UW-Madison News",
+      "category": "general"
+    }
+  ]
+}
