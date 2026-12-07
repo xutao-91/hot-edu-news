@@ -38176,5 +38176,35 @@
     "fetch_time": "2026-12-05T19:00:11.833962",
     "title": "Fact Sheet: President Donald J. Trump Preserves American Icon John Wayne’s Legacy Against Radicals Who Seek to Tear Down American Culture",
     "category": "ai"
+  },
+  "https://www.studlife.com/news/2026/12/06/anthropology-graduate-students-face-an-uncertain-future": {
+    "source": "studlife",
+    "fetch_time": "2026-12-06T19:00:13.917057",
+    "title": "Anthropology graduate students face an uncertain future",
+    "category": "education"
+  },
+  "/news/2026/12/first-candidate-announced-next-college-law-dean": {
+    "source": "uiowa_now",
+    "fetch_time": "2026-12-06T19:00:14.069079",
+    "title": "First candidate announced for next College of Law dean",
+    "category": "education"
+  },
+  "https://news.wisc.edu/uw-madison-wins-abbott-big-ten-we-give-blood-competition-for-second-straight-year/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-06T19:00:15.212364",
+    "title": "UW–Madison wins Abbott-Big Ten We Give Blood competition for second straight year",
+    "category": "education"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/ambassador-waltz-attorney-general-blanche-take-president-trumps-winning-record-to-the-sunday-shows/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-06T19:00:15.280071",
+    "title": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-06T19:00:15.280071",
+    "title": "President Trump Delivers Historic Investment in American Technological Dominance",
+    "category": "semiconductor"
   }
 }

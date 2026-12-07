@@ -1,0 +1,17 @@
+{
+  "source": "Northwestern University News",
+  "source_url": "https://news.northwestern.edu/university-news",
+  "crawled_at": "2026-12-06T19:00:12.084290",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "So long, Mr. Northwestern",
+      "url": "https://news.northwestern.edu/stories/2026/12/university-historian-kevin-leonard-retires",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "",
+      "source": "Northwestern News",
+      "category": "general"
+    }
+  ]
+}

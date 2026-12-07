@@ -1,0 +1,35 @@
+{
+  "source": "Indiana University News",
+  "source_url": "https://news.iu.edu/news/",
+  "crawled_at": "2026-12-06T19:00:09.465405",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Students raise funds to support fellow students",
+      "url": "https://www.myiu.org/news-stories/students-help-raise-funds-to-support-fellow-students.html",
+      "date": "Dec 4, 2026",
+      "type": "Campus Life",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "faculty"
+    },
+    {
+      "title": "On-campus residence hall and dining rates approved for 2027-28",
+      "url": "https://news.iu.edu/live/news/54830-on-campus-residence-hall-and-dining-rates-approved",
+      "date": "Dec 4, 2026",
+      "type": "Administration",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    },
+    {
+      "title": "Charlestown Commons project launches IU alum’s comprehensive design career",
+      "url": "https://news.iu.edu/rural/live/news/54701-charlestown-commons-project-launches-iu-alums",
+      "date": "Dec 3, 2026",
+      "type": "Arts and Humanities",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-12-06T19:00:13.914047",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "UChicago launches lecture series focused on AI in research and education",
+      "url": "https://news.uchicago.edu/story/uchicago-launches-lecture-series-focused-ai-research-and-education",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "ai"
+    },
+    {
+      "title": "UChicago-led poetry workshops explore the healing power of words",
+      "url": "https://news.uchicago.edu/story/uchicago-led-poetry-workshops-explore-healing-power-words",
+      "date": "2026-12-03",
+      "type": "News",
+      "summary_en": "In “Poetry in Practice,” youth recovering from traumatic injury find their voices through verse",
+      "source": "UChicago News",
+      "category": "general"
+    }
+  ]
+}
