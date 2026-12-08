@@ -1,0 +1,72 @@
+{
+  "source": "CSIS Analysis",
+  "source_url": "https://www.csis.org/analysis",
+  "crawled_at": "2026-12-07T19:00:07.733468",
+  "total_news": 8,
+  "news": [
+    {
+      "title": "Press Briefing: Previewing the G20 Leaders' Summit",
+      "url": "https://www.csis.org/events/press-briefing-previewing-g20-leaders-summit",
+      "date": "2026-12-07",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "CommonHealth Live! on Restoring Trust in Public Health",
+      "url": "https://www.csis.org/events/commonhealth-live-restoring-trust-public-health",
+      "date": "2026-12-07",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "The Untapped Power of the Faith Economy",
+      "url": "https://www.csis.org/events/untapped-power-faith-economy",
+      "date": "2026-12-08",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "More Red Ink: Documenting the Industrial Policy Spending Arms Race by China and Others",
+      "url": "https://www.csis.org/events/more-red-ink-documenting-industrial-policy-spending-arms-race-china-and-others",
+      "date": "2026-12-08",
+      "summary_en": "",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Prime Minister Takaichi’s Vision for a Free and Open Indo-Pacific",
+      "url": "https://www.csis.org/analysis/prime-minister-takaichis-vision-free-and-open-indo-pacific",
+      "date": "2026-12-07",
+      "summary_en": "Japan’s updated Free and Open Indo-Pacific vision emphasizes strengthening national security, including economic security and energy security. To maintain a favorable balance of power, Japan must maintain its alliance with the United States and enhance its own role in regional diplomacy.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Raise the Ceiling, Lower the Floor: The AI-Driven Step Change in the Cyber Threat Landscape Has Arrived",
+      "url": "https://www.csis.org/analysis/raise-ceiling-lower-floor-ai-driven-step-change-cyber-threat-landscape-has-arrived",
+      "date": "2026-12-07",
+      "summary_en": "A step change driven by agentic offensive frameworks is taking place in the cyber threat landscape. These frameworks raise the ceiling for already-capable threat actors and lower the floor for newer actors, posing deep challenges for cyber defenders and policymakers.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "CSIS Press Briefing: Previewing the G20 Leaders' Summit",
+      "url": "https://www.csis.org/analysis/csis-press-briefing-previewing-g20-leaders-summit",
+      "date": "2026-12-07",
+      "summary_en": "The Center for Strategic and International Studies (CSIS) hosted a virtual press briefing to preview the G20 Leaders’ summit, set to be held on December 14-15 in Miami, Florida.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Ukraine’s Quiet Start to Real Reconstruction",
+      "url": "https://www.csis.org/analysis/ukraines-quiet-start-real-reconstruction",
+      "date": "2026-12-04",
+      "summary_en": "Ukraine needs better project preparation now. Without it, there will be a shortage of bankable projects when reconstruction scales up.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    }
+  ]
+}

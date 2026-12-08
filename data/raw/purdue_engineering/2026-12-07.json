@@ -1,0 +1,26 @@
+{
+  "source": "Purdue University College of Engineering",
+  "source_url": "https://engineering.purdue.edu/Engr/AboutUs/News/all-news",
+  "crawled_at": "2026-12-07T19:00:12.829763",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "FDA funds 3 projects to drive faster medicine manufacturing, better cancer care",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-fda-funds-purdue-engineering-medicine-manufacturing-cancer-care",
+      "date": "December 7, 2026",
+      "type": "News",
+      "summary_en": "Three Purdue Engineering teams are using highly competitive U.S. Food and Drug Administration (FDA) Broad Agency Announcement (BAA) funding to support novel research with potential to help tens of millions of people.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "Mighty Tails becomes first presenting  sponsor of Purdue AI Racing, connecting education and autonomous technology",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1112-mighty-tails-title-sponsor-purdue-ai-racing",
+      "date": "December 4, 2026",
+      "type": "News",
+      "summary_en": "Mighty Tails, an educational animated series and classroom program produced by the Eden8 Foundation, has become the first presenting sponsor of Purdue AI Racing (PAIR), a Purdue University College of Engineering initiative.",
+      "source": "Purdue College of Engineering",
+      "category": "education"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "Purdue Polytechnic Institute",
+  "source_url": "https://polytechnic.purdue.edu/newsroom/all-news",
+  "crawled_at": "2026-12-07T19:00:12.227484",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Purdue Construction Management expands hands-on learning with new downtown Indianapolis space",
+      "url": "https://polytechnic.purdue.edu/newsroom/purdue-construction-management-expands-hands-learning-new-downtown-indianapolis-space",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "general"
+    },
+    {
+      "title": "Polytechnic lab in Indianapolis launches detection platform, continues deepfake detector research with industry partner",
+      "url": "https://polytechnic.purdue.edu/newsroom/polytechnic-lab-indianapolis-launches-detection-platform-continues-deepfake-detector",
+      "date": "2026-12-04",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "technology"
+    },
+    {
+      "title": "Undergraduate research connects Purdue’s Indianapolis and West Lafayette campuses",
+      "url": "https://polytechnic.purdue.edu/newsroom/undergraduate-research-connects-purdues-indianapolis-and-west-lafayette-campuses",
+      "date": "2026-12-04",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "general"
+    }
+  ]
+}

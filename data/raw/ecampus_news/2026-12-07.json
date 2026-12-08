@@ -1,0 +1,26 @@
+{
+  "source": "eCampus News",
+  "source_url": "https://www.ecampusnews.com/top-stories/",
+  "crawled_at": "2026-12-07T19:00:07.678676",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "College accreditation: Demonstrating learning in the age of AI",
+      "url": "https://www.ecampusnews.com/ai-in-education/2026/12/07/college-accreditation-demonstrating-learning-in-the-age-of-ai/",
+      "date": "2026-12-07",
+      "type": "AI in Education",
+      "summary_en": "Higher education is approaching a credibility crisis: Colleges may still be awarding degrees, but can they prove that students—not their AI tools—have actually learned? Accreditation has long depended on evidence that institutions define outcomes, assess student achievement, and use results to improve.",
+      "source": "eCampus News",
+      "category": "ai"
+    },
+    {
+      "title": "A strategic roadmap for AI in higher education",
+      "url": "https://www.ecampusnews.com/ai-in-education/2026/12/04/a-strategic-roadmap-for-ai-in-higher-education/",
+      "date": "2026-12-04",
+      "type": "AI in Education",
+      "summary_en": "The atmosphere inside the Global Connect/American Accounting Association conference at Caesar’s Palace in August 2026 was a study in contrasts. Outside, the Las Vegas sun was punishing, an environment so relentless that I joked that the swag bags should have swapped out sunblock for flame retardant.",
+      "source": "eCampus News",
+      "category": "ai"
+    }
+  ]
+}

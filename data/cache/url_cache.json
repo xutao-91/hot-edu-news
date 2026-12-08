@@ -38206,5 +38206,275 @@
     "fetch_time": "2026-12-06T19:00:15.280071",
     "title": "President Trump Delivers Historic Investment in American Technological Dominance",
     "category": "semiconductor"
+  },
+  "https://chicagoquantum.org/news/qualla-labs-hosted-chicago-quantum-exchange-advance-quantum-biotechnology-through-nsf-x-labs": {
+    "source": "chicago_quantum",
+    "fetch_time": "2026-12-07T19:00:07.433521",
+    "title": "Qualla Labs, hosted by the Chicago Quantum Exchange, to advance quantum biotechnology through NSF X-Labs initiative and Illinois support",
+    "category": "education"
+  },
+  "https://www.brookings.edu/articles/education-systems-opportunities-learn-skills-that-matter/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-07T19:00:07.678676",
+    "title": "How education systems shape opportunities to learn the skills that matter",
+    "category": "education"
+  },
+  "https://www.ecampusnews.com/ai-in-education/2026/12/07/college-accreditation-demonstrating-learning-in-the-age-of-ai/": {
+    "source": "ecampus_news",
+    "fetch_time": "2026-12-07T19:00:07.740157",
+    "title": "College accreditation: Demonstrating learning in the age of AI",
+    "category": "education"
+  },
+  "https://www.csis.org/analysis/prime-minister-takaichis-vision-free-and-open-indo-pacific": {
+    "source": "csis",
+    "fetch_time": "2026-12-07T19:00:07.798502",
+    "title": "Prime Minister Takaichi’s Vision for a Free and Open Indo-Pacific",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/raise-ceiling-lower-floor-ai-driven-step-change-cyber-threat-landscape-has-arrived": {
+    "source": "csis",
+    "fetch_time": "2026-12-07T19:00:07.798502",
+    "title": "Raise the Ceiling, Lower the Floor: The AI-Driven Step Change in the Cyber Threat Landscape Has Arrived",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/csis-press-briefing-previewing-g20-leaders-summit": {
+    "source": "csis",
+    "fetch_time": "2026-12-07T19:00:07.798502",
+    "title": "CSIS Press Briefing: Previewing the G20 Leaders' Summit",
+    "category": "semiconductor"
+  },
+  "https://news.iu.edu/live/news/54984-manager-development-lab-gives-indiana-business": {
+    "source": "kelley",
+    "fetch_time": "2026-12-07T19:00:08.872388",
+    "title": "Manager Development Lab gives Indiana business owners the tools to lead",
+    "category": "education"
+  },
+  "https://www.mtu.edu/news/2026/12/michigan-tech-chemists-explore-how-enzymes-work-to-advance-disease-treatment-research.html": {
+    "source": "mtu_news",
+    "fetch_time": "2026-12-07T19:00:09.658829",
+    "title": "Michigan Tech Chemists Explore How Enzymes Work to Advance Disease Treatment Research",
+    "category": "semiconductor"
+  },
+  "https://www.acenet.edu/News-Room/Pages/Groups-Challenge-MSI-Funding-Rollback.aspx": {
+    "source": "ace",
+    "fetch_time": "2026-12-07T19:00:09.828712",
+    "title": "Associations Challenge ED’s Rollback of Funding for Minority-Serving Institutions",
+    "category": "education"
+  },
+  "https://science.nd.edu/news-and-media/news/yunrui-qiu-applies-theoretical-chemistry-to-biomolecule-behavior/": {
+    "source": "nd_science",
+    "fetch_time": "2026-12-07T19:00:10.239334",
+    "title": "Yunrui Qiu applies theoretical chemistry to biomolecule behavior",
+    "category": "semiconductor"
+  },
+  "https://www.kettering.edu/rebuilding-first-rung-kettering-president-examines-career-preparation-age-ai": {
+    "source": "kettering_news",
+    "fetch_time": "2026-12-07T19:00:11.364353",
+    "title": "Rebuilding the First Rung: Kettering President Examines Career Preparation in the Age of AI",
+    "category": "ai"
+  },
+  "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-12-07T19:00:11.366461",
+    "title": "Americans Increasingly Say They See AI Summaries in Search Results",
+    "category": "ai"
+  },
+  "https://www.pewresearch.org/short-reads/2026/12/07/the-share-of-americans-who-get-news-from-ai-chatbots-has-ticked-up-since-2025/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-12-07T19:00:11.366461",
+    "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+    "category": "ai"
+  },
+  "https://www.pewresearch.org/journalism/2026/12/07/how-americans-use-search-engines-to-get-news/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-12-07T19:00:11.366461",
+    "title": "How Americans Use Search Engines to Get News",
+    "category": "semiconductor"
+  },
+  "https://www.pewresearch.org/global/2026/12/07/americans-like-other-countries-food-athletes-and-music-more-than-their-politics/": {
+    "source": "pewresearch",
+    "fetch_time": "2026-12-07T19:00:11.366461",
+    "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
+    "category": "semiconductor"
+  },
+  "https://news.ku.edu/news/article/ku-kudos-faculty-and-staff-achievements-december-2026": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-07T19:00:11.949323",
+    "title": "KU Kudos: Faculty and staff achievements, December 2026",
+    "category": "semiconductor"
+  },
+  "https://news.ku.edu/news/article/researchers-publish-study-on-how-negative-portrayals-of-latinos-influence-civic-participation": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-07T19:00:11.949323",
+    "title": "Researchers publish study on how negative portrayals of Latinos influence civic participation",
+    "category": "semiconductor"
+  },
+  "https://news.ku.edu/news/article/kansas-geological-survey-launches-first-collaborative-teen-paleontology-themed-day-camp": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-07T19:00:11.949323",
+    "title": "Kansas Geological Survey launches first collaborative teen paleontology-themed day camp",
+    "category": "education"
+  },
+  "https://news.ku.edu/news/article/kus-spencer-museum-of-art-receives-reaccreditation-from-american-alliance-of-museums": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-07T19:00:11.949323",
+    "title": "KU’s Spencer Museum of Art receives reaccreditation from American Alliance of Museums",
+    "category": "ai"
+  },
+  "https://polytechnic.purdue.edu/newsroom/purdue-construction-management-expands-hands-learning-new-downtown-indianapolis-space": {
+    "source": "purdue_polytechnic",
+    "fetch_time": "2026-12-07T19:00:12.274888",
+    "title": "Purdue Construction Management expands hands-on learning with new downtown Indianapolis space",
+    "category": "education"
+  },
+  "https://globalaffairs.org/research/public-opinion-survey/survey-american-public-opinion-china": {
+    "source": "global_affairs",
+    "fetch_time": "2026-12-07T19:00:12.433814",
+    "title": "Survey of American Public Opinion on China",
+    "category": "ai"
+  },
+  "https://news.uchicago.edu/story/qualla-labs-hosted-university-chicago-advance-quantum-biotechnology-through-nsf-x-labs": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-12-07T19:00:12.489733",
+    "title": "Qualla Labs, hosted by UChicago, to advance quantum biotechnology through NSF X-Labs Initiative and Illinois support",
+    "category": "education"
+  },
+  "https://news.uchicago.edu/quantums-big-week-chicago": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-12-07T19:00:12.489733",
+    "title": "Quantum’s Big Week in Chicago",
+    "category": "quantum"
+  },
+  "https://www.usatoday.com/story/money/personal-finance/healthcare/2026/12/06/health-care-costs-limit-pay-raises-for-workers/92826395007/": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-12-07T19:00:12.489733",
+    "title": "How the health care industry takes pay raises from workers",
+    "category": "ai"
+  },
+  "https://www.studlife.com/news/2026/12/06/fall-2026-su-elections-results-reached-despite-technical-difficulties": {
+    "source": "studlife",
+    "fetch_time": "2026-12-07T19:00:12.543798",
+    "title": "Fall 2026 SU elections results reached despite technical difficulties",
+    "category": "semiconductor"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1124-fda-funds-purdue-engineering-medicine-manufacturing-cancer-care": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-07T19:00:12.940613",
+    "title": "FDA funds 3 projects to drive faster medicine manufacturing, better cancer care",
+    "category": "semiconductor"
+  },
+  "https://www.nytimes.com/2026/12/05/health/missouri-death-alpha-gal-syndrome.html?unlocked_article_code=1.WFE.ZnGW.RGI9-6CS2Lft&smid=url-share&utm_campaign=1021714_12-07-26%20Clips&utm_medium=email&utm_source=The_Curators_of_the_University_of_Missouri&dm_t=0,0,0,0,0,0,0,0": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-07T19:00:12.951658",
+    "title": "He Died After Eating a Cheesesteak, but a Tick Was Likely to Blame",
+    "category": "semiconductor"
+  },
+  "https://showme.missouri.edu/2026/deck-the-columns-brings-holiday-spirit-to-mizzou/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-07T19:00:12.951658",
+    "title": "Deck the Columns brings holiday spirit to Mizzou",
+    "category": "general"
+  },
+  "https://showme.missouri.edu/2026/didnt-we-just-do-this-why-the-holidays-seem-to-arrive-faster-every-year/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-07T19:00:12.951658",
+    "title": "Didn't we just do this? Why the holidays seem to arrive faster every year",
+    "category": "ai"
+  },
+  "https://cse.umn.edu/college/news/cse-alumna-raises-rare-disease-awareness-world-record-row": {
+    "source": "umn_cse",
+    "fetch_time": "2026-12-07T19:00:13.109229",
+    "title": "CSE alumna raises rare disease awareness with world-record row",
+    "category": "ai"
+  },
+  "https://insideuni.uni.edu/arts-design/uni-gallery-art-announces-bfa-exhibition-close-out-2026": {
+    "source": "uni_news",
+    "fetch_time": "2026-12-07T19:00:13.166928",
+    "title": "UNI Gallery of Art announces BFA exhibition to close out 2026",
+    "category": "general"
+  },
+  "https://insideuni.uni.edu/business/local-owners-anchor-hometown-restylings-future-through-uni-hosted-esop-education": {
+    "source": "uni_news",
+    "fetch_time": "2026-12-07T19:00:13.166928",
+    "title": "Local owners anchor Hometown Restyling’s future through UNI-hosted ESOP education",
+    "category": "education"
+  },
+  "https://news.unl.edu/article/innovation-studio-earns-38m-grant-to-design-3d-models-for-blind-students": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-07T19:00:13.464629",
+    "title": "Innovation Studio earns $3.8M grant to design 3D models for blind students",
+    "category": "education"
+  },
+  "https://news.unl.edu/article/nebraska-to-award-1100-plus-degrees-in-december-ceremonies": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-07T19:00:13.464629",
+    "title": "Nebraska to award 1,100-plus degrees in December ceremonies",
+    "category": "general"
+  },
+  "https://www.wilsoncenter.org/video/wilson-world-china-india-border-dispute": {
+    "source": "wilson_china",
+    "fetch_time": "2026-12-07T19:00:13.741635",
+    "title": "Wilson in the World: The China-India Border Dispute",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/president-trump-names-decorated-green-beret-and-un-ambassador-mike-waltz-as-white-house-press-secretary/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-07T19:00:13.776701",
+    "title": "President Trump Names Decorated Green Beret and UN Ambassador Mike Waltz as White House Press Secretary",
+    "category": "general"
+  },
+  "https://source.washu.edu/2026/12/washu-bears-score-two-ncaa-national-championships/": {
+    "source": "washu_source",
+    "fetch_time": "2026-12-07T19:00:13.791045",
+    "title": "WashU Bears score two NCAA national championships",
+    "category": "ai"
+  },
+  "https://source.washu.edu/2026/12/missouri-representatives-freshmen-tour-visits-washu-for-first-time/": {
+    "source": "washu_source",
+    "fetch_time": "2026-12-07T19:00:13.791045",
+    "title": "Missouri representatives’ Freshmen Tour visits WashU for first time",
+    "category": "general"
+  },
+  "https://comm.wayne.edu/news/student-spotlight-piper-shano-70719": {
+    "source": "wayne_news",
+    "fetch_time": "2026-12-07T19:00:13.806912",
+    "title": "Student Spotlight: Piper Shano",
+    "category": "education"
+  },
+  "https://news.wisc.edu/meet-some-of-uw-madisons-notable-graduates-of-winter-2026/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-07T19:00:14.275360",
+    "title": "Meet some of UW–Madison’s notable graduates of winter 2026",
+    "category": "general"
+  },
+  "https://news.wisc.edu/a-recreation-space-for-every-badger/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-07T19:00:14.275360",
+    "title": "A recreation space for every Badger",
+    "category": "general"
+  },
+  "https://grow.cals.wisc.edu/farmers-best-friend/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-07T19:00:14.275360",
+    "title": "Farmer’s best friend",
+    "category": "semiconductor"
+  },
+  "https://arts.wisc.edu/2026/11/24/from-design-degree-to-fortune-500-company/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-07T19:00:14.275360",
+    "title": "From design degree to Fortune 500 company",
+    "category": "general"
+  },
+  "https://onwisconsin.uwalumni.com/francis-halzens-big-idea/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-07T19:00:14.275360",
+    "title": "Francis Halzen’s big idea",
+    "category": "semiconductor"
+  },
+  "https://www.rand.org/pubs/rgs_dissertations/RGSDA5509-1.html": {
+    "source": "rand",
+    "fetch_time": "2026-12-07T19:00:16.456858",
+    "title": "Exploring Teacher Well-Being in Community Schools: A Phenomenological Inquiry",
+    "category": "education"
   }
 }
