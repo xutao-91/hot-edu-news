@@ -1,0 +1,26 @@
+{
+  "source": "University of Northern Iowa News",
+  "source_url": "https://insideuni.uni.edu/all-news",
+  "crawled_at": "2026-12-08T19:00:10.534311",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "UNI Gallery of Art announces BFA exhibition to close out 2026",
+      "url": "https://insideuni.uni.edu/arts-design/uni-gallery-art-announces-bfa-exhibition-close-out-2026",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "UNI BFA senior Leah Presnall’s exhibition “Eternal Threads” explores the interconnections between humans, animals and objects throughout history.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "Local owners anchor Hometown Restyling’s future through UNI-hosted ESOP education",
+      "url": "https://insideuni.uni.edu/business/local-owners-anchor-hometown-restylings-future-through-uni-hosted-esop-education",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "When Hometown Restyling’s owners began planning for retirement, a UNI conference helped them find a way to keep 65 jobs in Hiawatha and put the company in the hands of its employees.",
+      "source": "UNI News",
+      "category": "general"
+    }
+  ]
+}

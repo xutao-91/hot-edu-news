@@ -38476,5 +38476,377 @@
     "fetch_time": "2026-12-07T19:00:16.456858",
     "title": "Exploring Teacher Well-Being in Community Schools: A Phenomenological Inquiry",
     "category": "education"
+  },
+  "https://www.elmhurst.edu/news/art-collection-awarded-grant-from-illinois-arts-council/": {
+    "source": "elmhurst_news",
+    "fetch_time": "2026-12-08T19:00:05.378618",
+    "title": "Art Collection Awarded Grant from Illinois Arts Council",
+    "category": "general"
+  },
+  "https://stories.butler.edu/building-a-team-to-support-student-success-elgin-phillips-%ca%bc29/": {
+    "source": "butler_stories",
+    "fetch_time": "2026-12-08T19:00:05.455571",
+    "title": "Building a Team to Support Student Success: Elgin Phillips ʼ29",
+    "category": "education"
+  },
+  "https://www.ecampusnews.com/campus-leadership/2026/12/08/she-passed-high-school-math-with-as-and-bs-in-college-she-had-to-start-over-2/": {
+    "source": "ecampus_news",
+    "fetch_time": "2026-12-08T19:00:05.524442",
+    "title": "She passed high school math with A’s and B’s. In college, she had to start over.",
+    "category": "education"
+  },
+  "https://chicagoquantum.org/news/globalfoundries-joins-chicago-quantum-exchange-corporate-partner": {
+    "source": "chicago_quantum",
+    "fetch_time": "2026-12-08T19:00:05.538534",
+    "title": "GlobalFoundries joins the Chicago Quantum Exchange as a corporate partner",
+    "category": "quantum"
+  },
+  "https://chicagoquantum.org/news/cqe-establishes-timmerman-oqi-research-prize": {
+    "source": "chicago_quantum",
+    "fetch_time": "2026-12-08T19:00:05.538534",
+    "title": "CQE establishes Timmerman OQI Research Prize",
+    "category": "general"
+  },
+  "https://chicagoquantum.org/news/cqe-expand-quantum-law-navigatortm-japan-chapter-authored-leading-tokyo-law-firm": {
+    "source": "chicago_quantum",
+    "fetch_time": "2026-12-08T19:00:05.538534",
+    "title": "CQE to expand Quantum Law Navigator™ with Japan chapter authored by leading Tokyo law firm",
+    "category": "quantum"
+  },
+  "https://www.dualityaccelerator.com/2026/12/07/iqmp-and-duality-announce-partnership-to-advance-the-illinois-quantum-ecosystem/": {
+    "source": "chicago_quantum",
+    "fetch_time": "2026-12-08T19:00:05.538534",
+    "title": "IQMP and Duality Announce Partnership to Advance the Illinois Quantum Ecosystem",
+    "category": "quantum"
+  },
+  "https://www.iit.edu/news/illinois-tech-athletics-digest-mens-hoops-pushes-winning-streak-four": {
+    "source": "iit_news",
+    "fetch_time": "2026-12-08T19:00:06.179220",
+    "title": "Illinois Tech Athletics Digest: Men’s Hoops Pushes Winning Streak to Four",
+    "category": "semiconductor"
+  },
+  "https://www.iit.edu/news/chicago-kent-hosts-superdebate-event-exploring-ai-and-human-nature": {
+    "source": "iit_news",
+    "fetch_time": "2026-12-08T19:00:06.179220",
+    "title": "Chicago-Kent Hosts SuperDebate Event Exploring AI and Human Nature",
+    "category": "education"
+  },
+  "https://education.indiana.edu/news/2026/jul-dec/2026-12-08-iu-doctoral-student-brings-fresh-perspective-to-the-future-of-science-education.html": {
+    "source": "iu_education",
+    "fetch_time": "2026-12-08T19:00:06.378685",
+    "title": "IU doctoral student brings fresh perspective to the future of science education",
+    "category": "education"
+  },
+  "https://www.brookings.edu/articles/implementing-automatic-financial-aid-eligibility-for-snap-recipients-in-washington-state/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-08T19:00:06.667799",
+    "title": "Implementing automatic financial aid eligibility for SNAP recipients in Washington state",
+    "category": "ai"
+  },
+  "https://www.brookings.edu/articles/the-department-of-educations-office-for-civil-rights-ocr-the-deep-cuts-podcast-episode-5/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-08T19:00:06.667799",
+    "title": "The Department of Education’s Office for Civil Rights (OCR) | The Deep Cuts Podcast, Episode 5",
+    "category": "education"
+  },
+  "http://today.iu.edu/iub/live/news/54835-winter-commencement-student-speaker-celebrate-the": {
+    "source": "iu_news",
+    "fetch_time": "2026-12-08T19:00:06.697919",
+    "title": "Winter commencement student speaker: Celebrate the little wins in your journeys",
+    "category": "education"
+  },
+  "https://news.iu.edu/kelley/live/news/kelley-business-school-dress-code": {
+    "source": "kelley",
+    "fetch_time": "2026-12-08T19:00:06.965096",
+    "title": "What to wear at Kelley: A student’s guide to business school dress codes",
+    "category": "education"
+  },
+  "https://www.msoe.edu/about-msoe/news/details/university-innovation-fellows-engage-new-initiatives-across-campus": {
+    "source": "msoe",
+    "fetch_time": "2026-12-08T19:00:07.648866",
+    "title": "University Innovation Fellows engage new initiatives across campus",
+    "category": "education"
+  },
+  "https://science.nd.edu/news-and-media/news/notre-dame-statistician-xiufan-yu-received-the-2027-bernoulli-society-new-researcher-award/": {
+    "source": "nd_science",
+    "fetch_time": "2026-12-08T19:00:08.479308",
+    "title": "Notre Dame statistician Xiufan Yu received the 2027 Bernoulli Society New Researcher Award",
+    "category": "semiconductor"
+  },
+  "https://science.nd.edu/news-and-media/news/jungle-juice-how-a-notre-dame-postdoc-is-uncovering-the-origin-of-alcohol-use/": {
+    "source": "nd_science",
+    "fetch_time": "2026-12-08T19:00:08.479308",
+    "title": "Jungle Juice: How a Notre Dame Postdoc is uncovering the origin of alcohol use",
+    "category": "semiconductor"
+  },
+  "https://oneill.indiana.edu/news/2026-1208-zirogiannis-ortega-study.html": {
+    "source": "oneill",
+    "fetch_time": "2026-12-08T19:00:09.115828",
+    "title": "New study shows abandoned reading program more effective than previously thought",
+    "category": "education"
+  },
+  "https://www.csis.org/events/future-us-republic-korea-rok-economic-partnership": {
+    "source": "csis",
+    "fetch_time": "2026-12-08T19:00:09.324947",
+    "title": "The Future of the U.S.-Republic of Korea (ROK) Economic Partnership",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/events/venezuela-one-year-later-public-opinion-and-road-ahead": {
+    "source": "csis",
+    "fetch_time": "2026-12-08T19:00:09.324947",
+    "title": "Venezuela One Year Later: Public Opinion and the Road Ahead",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/more-red-ink": {
+    "source": "csis",
+    "fetch_time": "2026-12-08T19:00:09.324947",
+    "title": "More Red Ink: The Industrial Policy Spending Arms Race by China and Others",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/two-years-syrias-transition-six-charts": {
+    "source": "csis",
+    "fetch_time": "2026-12-08T19:00:09.324947",
+    "title": "Two Years On: Syria's Transition in Six Charts",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/south-korea-country-economic-security-glance": {
+    "source": "csis",
+    "fetch_time": "2026-12-08T19:00:09.324947",
+    "title": "South Korea: Country Economic Security at a Glance",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/finding-new-partners": {
+    "source": "csis",
+    "fetch_time": "2026-12-08T19:00:09.324947",
+    "title": "Finding New Partners",
+    "category": "general"
+  },
+  "https://news.ku.edu/news/article/architecture-students-work-with-kc-leaders-developing-multifamily-housing": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-08T19:00:09.507133",
+    "title": "Architecture students work with KC leaders developing multifamily housing",
+    "category": "education"
+  },
+  "https://news.ku.edu/news/article/study-links-mfgm-enriched-baby-formula-to-lower-rate-of-developmental-delay": {
+    "source": "ku_news",
+    "fetch_time": "2026-12-08T19:00:09.507133",
+    "title": "Study links MFGM-enriched baby formula to lower rate of developmental delay",
+    "category": "education"
+  },
+  "https://polytechnic.purdue.edu/newsroom/purdue-cybersecurity-major-receives-nsf-cybercorps-scholarship": {
+    "source": "purdue_polytechnic",
+    "fetch_time": "2026-12-08T19:00:09.608124",
+    "title": "Purdue cybersecurity major receives NSF CyberCorps Scholarship",
+    "category": "general"
+  },
+  "https://polytechnic.purdue.edu/newsroom/purdue-interior-architecture-students-explore-human-centered-design-and-ai-indianapolis": {
+    "source": "purdue_polytechnic",
+    "fetch_time": "2026-12-08T19:00:09.608124",
+    "title": "Purdue interior architecture students explore human-centered design and AI in Indianapolis",
+    "category": "education"
+  },
+  "https://news.uchicago.edu/story/life-edge-uchicago-course-examines-human-adaptation-extreme-environments": {
+    "source": "uchicago_news",
+    "fetch_time": "2026-12-08T19:00:10.103757",
+    "title": "Life at the Edge: UChicago course examines human adaptation to extreme environments",
+    "category": "education"
+  },
+  "https://today.uic.edu/meet-these-outstanding-december-grads/": {
+    "source": "uic_today",
+    "fetch_time": "2026-12-08T19:00:10.143054",
+    "title": "Meet these outstanding December grads",
+    "category": "general"
+  },
+  "https://today.uic.edu/uic-student-qualifies-for-racquetball-championships-in-bolivia/": {
+    "source": "uic_today",
+    "fetch_time": "2026-12-08T19:00:10.143054",
+    "title": "UIC student qualifies for racquetball championships in Bolivia",
+    "category": "education"
+  },
+  "https://today.uic.edu/yueyang-lin-impact-through-sharing-what-you-know/": {
+    "source": "uic_today",
+    "fetch_time": "2026-12-08T19:00:10.143054",
+    "title": "Yueyang Lin: Impact through sharing what you know",
+    "category": "semiconductor"
+  },
+  "https://today.uic.edu/matt-burch-making-waves-with-a-once-in-a-lifetime-build/": {
+    "source": "uic_today",
+    "fetch_time": "2026-12-08T19:00:10.143054",
+    "title": "Matt Burch: Making waves with a ‘once-in-a-lifetime’ build",
+    "category": "general"
+  },
+  "https://today.uic.edu/learn-and-lead-ai-series-gives-students-a-leg-up/": {
+    "source": "uic_today",
+    "fetch_time": "2026-12-08T19:00:10.143054",
+    "title": "Learn and Lead AI series gives students a leg up",
+    "category": "education"
+  },
+  "https://today.uic.edu/heidi-parra-i-think-i-know-my-purpose-now/": {
+    "source": "uic_today",
+    "fetch_time": "2026-12-08T19:00:10.143054",
+    "title": "Heidi Parra: ‘I think I know my purpose now.’",
+    "category": "education"
+  },
+  "https://showme.missouri.edu/2026/entrepreneur-quest-awards-30000-to-three-mizzou-student-businesses/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-08T19:00:10.165565",
+    "title": "Entrepreneur Quest awards $30,000 to three Mizzou student businesses",
+    "category": "education"
+  },
+  "https://showme.missouri.edu/2026/mizzou-researchers-look-beyond-the-protein-craze-to-understand-its-effects-on-the-body/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-08T19:00:10.165565",
+    "title": "Mizzou researchers look beyond the protein craze to understand its effects on the body",
+    "category": "general"
+  },
+  "https://showme.missouri.edu/2026/before-you-go-your-mizzou-winter-break-checklist/": {
+    "source": "showme_mizzou",
+    "fetch_time": "2026-12-08T19:00:10.165565",
+    "title": "Before you go: Your Mizzou winter break checklist",
+    "category": "general"
+  },
+  "https://www.slu.edu/news/2026/december/slu-celebrates-christmas-quad.php": {
+    "source": "slu_news",
+    "fetch_time": "2026-12-08T19:00:10.351576",
+    "title": "Saint Louis University Celebrates 10th Annual Christmas on the Quad Celebration",
+    "category": "education"
+  },
+  "https://www.slu.edu/news/2026/december/sse-gingerbread-challenge.php": {
+    "source": "slu_news",
+    "fetch_time": "2026-12-08T19:00:10.351576",
+    "title": "Cookie Crush: SSE Teams Use Gingerbread House for Innovation Challenge",
+    "category": "education"
+  },
+  "https://cse.umn.edu/college/news/chemistry-professor-receives-prestigious-innovation-fund-award-new-ways-destroy-drug": {
+    "source": "umn_cse",
+    "fetch_time": "2026-12-08T19:00:10.478407",
+    "title": "Chemistry professor receives prestigious Innovation Fund award for new ways to destroy drug-resistant bacteria",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1130-my-victory-purdue-ece-senior-leo-malachowski": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-08T19:00:11.002508",
+    "title": "Driven by curiosity, guided by collaboration",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1208-purdue-saab-autonomous-boat-docking-adaptive-algorithms": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-08T19:00:11.002508",
+    "title": "Boats dock autonomously in unpredictable waters using adaptive algorithms",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1208-purdue-rachel-surowiec-glp-1-drugs-teen-bone-development": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-08T19:00:11.002508",
+    "title": "BME's Surowiec researches GLP-1 drugs and teen bone development with implications for lifelong bone health",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1208-izi-mulchandani-industrial-engineering-alumnus-scholarships-traffic-safety": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-08T19:00:11.002508",
+    "title": "For Izi: Family turns tragedy into opportunity to inspire change",
+    "category": "general"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1208-purdue-wenzhuo-wu-lignin-electronic-ink-wearable-health-sensors": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-08T19:00:11.002508",
+    "title": "Purdue formulation turns lignin into electronic ink for wearable health sensors",
+    "category": "semiconductor"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1208-purdue-engineering-faculty-newly-issued-patents-december": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-08T19:00:11.002508",
+    "title": "December Edition: Newly Issued Patents",
+    "category": "education"
+  },
+  "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1208-purdue-tongcang-li-room-temperature-quantum-entanglement-sensors": {
+    "source": "purdue_engineering",
+    "fetch_time": "2026-12-08T19:00:11.002508",
+    "title": "Room-temperature 'spooky action' may lead to more efficient quantum sensors",
+    "category": "quantum"
+  },
+  "https://news.unl.edu/article/hickham-turns-language-requirement-into-an-adventure-in-japan": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-08T19:00:11.088008",
+    "title": "Hickham turns language requirement into an adventure in Japan",
+    "category": "semiconductor"
+  },
+  "https://news.unl.edu/article/huskers-document-rare-19th-century-german-half-timber-house": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-08T19:00:11.088008",
+    "title": "Huskers document rare 19th-century German half-timber house",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/are-you-ready-for-winter-and-weather-related-news-1": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-08T19:00:11.088008",
+    "title": "Are you ready for winter and weather-related news?",
+    "category": "general"
+  },
+  "https://news.unl.edu/article/nebraskas-computing-faculty-explore-new-ways-to-use-ai-in-the-classroom": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-08T19:00:11.088008",
+    "title": "Nebraska's computing faculty explore new ways to use AI in the classroom",
+    "category": "ai"
+  },
+  "https://news.unl.edu/article/nominations-sought-for-2027-christa-mcauliffe-prize": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-08T19:00:11.088008",
+    "title": "Nominations sought for 2027 Christa McAuliffe Prize",
+    "category": "general"
+  },
+  "https://news.wisc.edu/its-study-time-with-permission-to-pause/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-08T19:00:11.229641",
+    "title": "It’s study time — with permission to pause",
+    "category": "education"
+  },
+  "https://news.wisc.edu/computing-collaborations-drive-nobel-winning-discoveries-from-proteins-to-black-holes/": {
+    "source": "uw_news",
+    "fetch_time": "2026-12-08T19:00:11.229641",
+    "title": "Computing collaborations drive Nobel-winning discoveries, from proteins to black holes",
+    "category": "semiconductor"
+  },
+  "https://www.rand.org/pubs/research_reports/RRA5277-1.html": {
+    "source": "rand",
+    "fetch_time": "2026-12-08T19:00:11.241643",
+    "title": "Risk Thresholds and Policy Responses for AI-Enabled Biological Tools: An “If-Then” Biorisk Management Strategy",
+    "category": "ai"
+  },
+  "https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html": {
+    "source": "rand",
+    "fetch_time": "2026-12-08T19:00:11.241643",
+    "title": "When AI Does the Homework, Students Lose the Skills That Matter Most",
+    "category": "education"
+  },
+  "https://source.washu.edu/2026/12/volunteering-may-boost-heart-health-especially-for-uninsured-adults/": {
+    "source": "washu_source",
+    "fetch_time": "2026-12-08T19:00:11.400719",
+    "title": "Volunteering may boost heart health, especially for uninsured adults",
+    "category": "education"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/icymi-vps-task-force-exposes-another-massive-fraud-scheme-run-by-illegal-aliens/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-08T19:00:11.528565",
+    "title": "ICYMI: VP’s Task Force Exposes Another Massive Fraud Scheme Run by Illegal Aliens",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-08T19:00:11.528565",
+    "title": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-08T19:00:11.528565",
+    "title": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/a-police-chief-is-dead-minnesota-democrats-built-the-sanctuary-where-his-accused-killer-roamed-free/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-08T19:00:11.528565",
+    "title": "A Police Chief Is Dead. Minnesota Democrats Built the “Sanctuary” Where His Accused Killer Roamed Free.",
+    "category": "semiconductor"
   }
 }

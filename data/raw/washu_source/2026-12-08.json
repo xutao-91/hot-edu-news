@@ -1,0 +1,35 @@
+{
+  "source": "Washington University Source",
+  "source_url": "https://source.washu.edu/channels/newsroom/",
+  "crawled_at": "2026-12-08T19:00:11.330277",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Volunteering may boost heart health, especially for uninsured adults",
+      "url": "https://source.washu.edu/2026/12/volunteering-may-boost-heart-health-especially-for-uninsured-adults/",
+      "date": "2026-12-08",
+      "type": "Social Work",
+      "summary_en": "Volunteering for charitable organizations may do more than strengthen communities. It also may support cardiovascular health, particularly among adults without health insurance, according to new research from the Brown School at Washington University in St. Louis.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "WashU Bears score two NCAA national championships",
+      "url": "https://source.washu.edu/2026/12/washu-bears-score-two-ncaa-national-championships/",
+      "date": "2026-12-07",
+      "type": "Athletics",
+      "summary_en": "In a day of remarkable play and new records, the WashU Bears took two NCAA Division III national championships Dec. 5. Women’s soccer won its third straight national championship, while volleyball won its NCAA-record 11th national title.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "Missouri representatives’ Freshmen Tour visits WashU for first time",
+      "url": "https://source.washu.edu/2026/12/missouri-representatives-freshmen-tour-visits-washu-for-first-time/",
+      "date": "2026-12-07",
+      "type": "St. Louis Region",
+      "summary_en": "New Missouri state lawmakers learned more about WashU during a special on-campus event Dec. 2.",
+      "source": "WashU Source",
+      "category": "general"
+    }
+  ]
+}

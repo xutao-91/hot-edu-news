@@ -1,0 +1,26 @@
+{
+  "source": "Indiana University News",
+  "source_url": "https://news.iu.edu/news/",
+  "crawled_at": "2026-12-08T19:00:06.634417",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Winter commencement student speaker: Celebrate the little wins in your journeys",
+      "url": "http://today.iu.edu/iub/live/news/54835-winter-commencement-student-speaker-celebrate-the",
+      "date": "Dec 8, 2026",
+      "type": "Arts and Humanities",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "Manager Development Lab gives Indiana business owners the tools to lead",
+      "url": "https://news.iu.edu/live/news/54984-manager-development-lab-gives-indiana-business",
+      "date": "Dec 7, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    }
+  ]
+}

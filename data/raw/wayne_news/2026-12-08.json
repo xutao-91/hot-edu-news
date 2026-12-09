@@ -1,0 +1,17 @@
+{
+  "source": "Wayne State University News",
+  "source_url": "https://today.wayne.edu/news",
+  "crawled_at": "2026-12-08T19:00:11.491845",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Student Spotlight: Piper Shano",
+      "url": "https://comm.wayne.edu/news/student-spotlight-piper-shano-70719",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "academic"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-08T19:00:10.148597",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Fall 2026 SU elections results reached despite technical difficulties",
+      "url": "https://www.studlife.com/news/2026/12/06/fall-2026-su-elections-results-reached-despite-technical-difficulties",
+      "date": "2026-12-06",
+      "type": "News",
+      "summary_en": "",
+      "author": "Caroline Goldstein, Macy Ott",
+      "source": "Student Life",
+      "category": "general"
+    },
+    {
+      "title": "Anthropology graduate students face an uncertain future",
+      "url": "https://www.studlife.com/news/2026/12/06/anthropology-graduate-students-face-an-uncertain-future",
+      "date": "2026-12-06",
+      "type": "News",
+      "summary_en": "",
+      "author": "Zana Kennedy",
+      "source": "Student Life",
+      "category": "ai"
+    },
+    {
+      "title": "New Missouri state representatives talk WashU Med, education funding, and state budget",
+      "url": "https://www.studlife.com/news/2026/12/05/new-missouri-state-representatives-talk-washu-med-education-funding-and-state-budget",
+      "date": "2026-12-05",
+      "type": "News",
+      "summary_en": "",
+      "author": "Coby Rinke",
+      "source": "Student Life",
+      "category": "campus"
+    }
+  ]
+}

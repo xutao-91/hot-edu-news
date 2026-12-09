@@ -1,0 +1,53 @@
+{
+  "source": "Chicago Quantum Exchange",
+  "source_url": "https://chicagoquantum.org/news",
+  "crawled_at": "2026-12-08T19:00:05.480688",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "GlobalFoundries joins the Chicago Quantum Exchange as a corporate partner",
+      "url": "https://chicagoquantum.org/news/globalfoundries-joins-chicago-quantum-exchange-corporate-partner",
+      "date": "2026-12-15",
+      "summary_en": "",
+      "source": "Chicago Quantum Exchange",
+      "source_url": "https://chicagoquantum.org/news",
+      "category": "quantum"
+    },
+    {
+      "title": "CQE establishes Timmerman OQI Research Prize",
+      "url": "https://chicagoquantum.org/news/cqe-establishes-timmerman-oqi-research-prize",
+      "date": "2026-12-08",
+      "summary_en": "",
+      "source": "Chicago Quantum Exchange",
+      "source_url": "https://chicagoquantum.org/news",
+      "category": "quantum"
+    },
+    {
+      "title": "CQE to expand Quantum Law Navigator™ with Japan chapter authored by leading Tokyo law firm",
+      "url": "https://chicagoquantum.org/news/cqe-expand-quantum-law-navigatortm-japan-chapter-authored-leading-tokyo-law-firm",
+      "date": "2026-12-08",
+      "summary_en": "",
+      "source": "Chicago Quantum Exchange",
+      "source_url": "https://chicagoquantum.org/news",
+      "category": "quantum"
+    },
+    {
+      "title": "Qualla Labs, hosted by the Chicago Quantum Exchange, to advance quantum biotechnology through NSF X-Labs initiative and Illinois support",
+      "url": "https://chicagoquantum.org/news/qualla-labs-hosted-chicago-quantum-exchange-advance-quantum-biotechnology-through-nsf-x-labs",
+      "date": "2026-12-07",
+      "summary_en": "University of Chicago spinout is developing a transformative biological measurement platform that brings quantum sensing into living systems, unlocking new possibilities across a wide range of industries, including healthcare, pharmaceuticals, biotechnology and biomanufacturing.",
+      "source": "Chicago Quantum Exchange",
+      "source_url": "https://chicagoquantum.org/news",
+      "category": "quantum"
+    },
+    {
+      "title": "IQMP and Duality Announce Partnership to Advance the Illinois Quantum Ecosystem",
+      "url": "https://www.dualityaccelerator.com/2026/12/07/iqmp-and-duality-announce-partnership-to-advance-the-illinois-quantum-ecosystem/",
+      "date": "2026-12-07",
+      "summary_en": "",
+      "source": "Chicago Quantum Exchange",
+      "source_url": "https://chicagoquantum.org/news",
+      "category": "quantum"
+    }
+  ]
+}

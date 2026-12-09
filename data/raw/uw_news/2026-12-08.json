@@ -1,0 +1,80 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-08T19:00:11.155164",
+  "total_news": 8,
+  "news": [
+    {
+      "title": "It’s study time — with permission to pause",
+      "url": "https://news.wisc.edu/its-study-time-with-permission-to-pause/",
+      "date": "December 8, 2026",
+      "type": "News",
+      "summary_en": "A new campaign encourages UW–Madison students to practice self-care as they prepare for finals.",
+      "source": "UW-Madison News",
+      "category": "research"
+    },
+    {
+      "title": "Computing collaborations drive Nobel-winning discoveries, from proteins to black holes",
+      "url": "https://news.wisc.edu/computing-collaborations-drive-nobel-winning-discoveries-from-proteins-to-black-holes/",
+      "date": "December 8, 2026",
+      "type": "News",
+      "summary_en": "The Center for High Throughput Computing is now associated with four Nobel Prize-winning scientific projects. What’s the secret behind such feats?",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Meet some of UW–Madison’s notable graduates of winter 2026",
+      "url": "https://news.wisc.edu/meet-some-of-uw-madisons-notable-graduates-of-winter-2026/",
+      "date": "December 7, 2026",
+      "type": "News",
+      "summary_en": "Here are just a few of the remarkable Badgers celebrating winter commencement Dec. 13.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "A recreation space for every Badger",
+      "url": "https://news.wisc.edu/a-recreation-space-for-every-badger/",
+      "date": "December 7, 2026",
+      "type": "News",
+      "summary_en": "In recent years, UW–Madison has transformed its fitness and wellness facilities across campus. Here’s how to find the right spot for you.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Farmer’s best friend",
+      "url": "https://grow.cals.wisc.edu/farmers-best-friend/",
+      "date": "December 7, 2026",
+      "type": "News",
+      "summary_en": "Four-legged, electromechanical friends may be the future of precision agriculture.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "From design degree to Fortune 500 company",
+      "url": "https://arts.wisc.edu/2026/11/24/from-design-degree-to-fortune-500-company/",
+      "date": "December 7, 2026",
+      "type": "News",
+      "summary_en": "UW–Madison’s Master of Science in Design and Innovation degree is the perfect—and perfectly marketable—blending of art, engineering, and entrepreneurship.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Francis Halzen’s big idea",
+      "url": "https://onwisconsin.uwalumni.com/francis-halzens-big-idea/",
+      "date": "December 7, 2026",
+      "type": "News",
+      "summary_en": "How a UW physics professor defied the doubters and won a Nobel Prize for solving cosmic mysteries.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "UW–Madison wins Abbott-Big Ten We Give Blood competition for second straight year",
+      "url": "https://news.wisc.edu/uw-madison-wins-abbott-big-ten-we-give-blood-competition-for-second-straight-year/",
+      "date": "December 5, 2026",
+      "type": "News",
+      "summary_en": "Badgers logged 21,811 blood donations to win back-to-back titles and $1 million for student or community health efforts.",
+      "source": "UW-Madison News",
+      "category": "general"
+    }
+  ]
+}

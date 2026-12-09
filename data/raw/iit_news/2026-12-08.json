@@ -1,0 +1,26 @@
+{
+  "source": "Illinois Institute of Technology News",
+  "source_url": "https://www.iit.edu/news",
+  "crawled_at": "2026-12-08T19:00:06.137098",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Illinois Tech Athletics Digest: Men’s Hoops Pushes Winning Streak to Four",
+      "url": "https://www.iit.edu/news/illinois-tech-athletics-digest-mens-hoops-pushes-winning-streak-four",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "Each week, the Illinois Tech Athletics Digest will look back at the week that was in Scarlet Hawks athletics and provide a brief glimpse at what is up next. Up First December 9: Men’s Basketball at...",
+      "source": "IIT News",
+      "category": "general"
+    },
+    {
+      "title": "Chicago-Kent Hosts SuperDebate Event Exploring AI and Human Nature",
+      "url": "https://www.iit.edu/news/chicago-kent-hosts-superdebate-event-exploring-ai-and-human-nature",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "More than 120 people gathered at Chicago-Kent College of Law on November 19, 2026, for the second Chicago showcase hosted by SuperDebate Chicago, a newly launched local chapter of a national debate...",
+      "source": "IIT News",
+      "category": "general"
+    }
+  ]
+}

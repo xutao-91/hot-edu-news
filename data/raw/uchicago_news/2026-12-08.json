@@ -1,0 +1,44 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-12-08T19:00:10.047112",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Life at the Edge: UChicago course examines human adaptation to extreme environments",
+      "url": "https://news.uchicago.edu/story/life-edge-uchicago-course-examines-human-adaptation-extreme-environments",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "New Core biology class uses hands-on experiments to show students how the body works to keep us alive",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "Qualla Labs, hosted by UChicago, to advance quantum biotechnology through NSF X-Labs Initiative and Illinois support",
+      "url": "https://news.uchicago.edu/story/qualla-labs-hosted-university-chicago-advance-quantum-biotechnology-through-nsf-x-labs",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "University spinout aims to develop transformative biological measurement platform to bring quantum sensing into living systems",
+      "source": "UChicago News",
+      "category": "technology"
+    },
+    {
+      "title": "Quantum’s Big Week in Chicago",
+      "url": "https://news.uchicago.edu/quantums-big-week-chicago",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "How the health care industry takes pay raises from workers",
+      "url": "https://www.usatoday.com/story/money/personal-finance/healthcare/2026/12/06/health-care-costs-limit-pay-raises-for-workers/92826395007/",
+      "date": "2026-12-06",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "ai"
+    }
+  ]
+}
