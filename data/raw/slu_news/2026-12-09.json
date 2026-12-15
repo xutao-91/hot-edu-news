@@ -1,0 +1,26 @@
+{
+  "source": "Saint Louis University News",
+  "source_url": "https://www.slu.edu/news/archive.php",
+  "crawled_at": "2026-12-09T19:00:13.580110",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Saint Louis University Celebrates 10th Annual Christmas on the Quad Celebration",
+      "url": "https://www.slu.edu/news/2026/december/slu-celebrates-christmas-quad.php",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "On Saturday, Dec. 5, Saint Louis University hosted its 10th annual Christmas on the Quad, featuring a tree-lighting ceremony and Christmas celebration for the SLU community. Christmas on the Quad is one of SLU's biggest events of the season. It’s a wonderful way to kick off the holiday season, bring generations of Billikens together and share the joy of Christmas with the greater St. Louis communi",
+      "source": "SLU News",
+      "category": "general"
+    },
+    {
+      "title": "Cookie Crush: SSE Teams Use Gingerbread House for Innovation Challenge",
+      "url": "https://www.slu.edu/news/2026/december/sse-gingerbread-challenge.php",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "Teams of students, faculty and staff in Saint Louis University's School of Science and Engineering put their engineering skills to work for a December Innovation Challenge, building gingerbread houses designed to stand up during a weight-loading competition.",
+      "source": "SLU News",
+      "category": "general"
+    }
+  ]
+}

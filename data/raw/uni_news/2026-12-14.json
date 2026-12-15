@@ -1,0 +1,35 @@
+{
+  "source": "University of Northern Iowa News",
+  "source_url": "https://insideuni.uni.edu/all-news",
+  "crawled_at": "2026-12-14T19:00:14.455131",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "UNI’s Allison Rank is shaping how we think about civic education",
+      "url": "https://insideuni.uni.edu/campus-community/unis-allison-rank-shaping-how-we-think-about-civic-education",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "From national partnerships to professional development for Iowa teachers, UNI’s Center for Civic Education is expanding how and where civic learning takes place.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "UNI students create graphic novels through interdisciplinary collaboration",
+      "url": "https://insideuni.uni.edu/campus-community/uni-students-create-graphic-novels-through-interdisciplinary-collaboration",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "One group of UNI students is taking a hands-on approach to storytelling, learning the value of creating a narrative from scratch, complete with original images.",
+      "source": "UNI News",
+      "category": "students"
+    },
+    {
+      "title": "For this UNI grad, becoming a better teacher means never stopping learning",
+      "url": "https://insideuni.uni.edu/education/uni-grad-becoming-better-teacher-means-never-stopping-learning",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "As she prepares to graduate with a Master of Arts in Education (MAE) in transformative education, Chloey Wood is already putting what she's learned into practice, finding new ways to advocate for her students while also helping prepare the next generation of UNI teachers.",
+      "source": "UNI News",
+      "category": "general"
+    }
+  ]
+}

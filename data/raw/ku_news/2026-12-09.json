@@ -1,0 +1,89 @@
+{
+  "source": "University of Kansas News",
+  "source_url": "https://news.ku.edu/news",
+  "crawled_at": "2026-12-09T19:00:11.650514",
+  "total_news": 9,
+  "news": [
+    {
+      "title": "Get into the swing of the season with KPR’s Big Band Christmas",
+      "url": "https://news.ku.edu/news/article/get-into-the-swing-of-the-season-with-kprs-big-band-christmas",
+      "date": "2026-12-09",
+      "type": "News",
+      "summary_en": "Kansas Public Radio will welcome back the Big Band Christmas holiday jazz concert for another year of festive cheer. Tickets are on sale for the event, which will begin at 8 p.m. Dec. 12 in Liberty Hall, downtown Lawrence.",
+      "source": "KU News",
+      "category": "general"
+    },
+    {
+      "title": "KU Engineering professor recognized for pioneering research",
+      "url": "https://news.ku.edu/news/article/ku-engineering-professor-recognized-for-pioneering-research",
+      "date": "2026-12-09",
+      "type": "News",
+      "summary_en": "Erik Perrins, University Distinguished Professor and chair of the Department of Electrical Engineering & Computer Science, received the 2026 Pioneer Award “for outstanding technical achievements and leadership in the field of telemetry” from the International Foundation for Telemetering.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "KU researcher joins national partnership to evaluate program to prevent violence among college men",
+      "url": "https://news.ku.edu/news/article/ku-researcher-joins-national-partnership-to-evaluate-program-to-prevent-violence-among-college-men",
+      "date": "2026-12-09",
+      "type": "News",
+      "summary_en": "Juliana Carlson of the University of Kansas has landed a grant to evaluate “Unscripted,” a program that aims to engage college aged men to prevent violence and measure how effective and embedded the program is on campuses.",
+      "source": "KU News",
+      "category": "event"
+    },
+    {
+      "title": "Architecture students work with KC leaders developing multifamily housing",
+      "url": "https://news.ku.edu/news/article/architecture-students-work-with-kc-leaders-developing-multifamily-housing",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "The University of Kansas School of Architecture & Design will host “Model Housing: Collective Living Prototypes for the 18th Street Corridor,” an exhibition from 6 p.m. to 8 p.m. Dec. 9 at Keystone CoLab in Kansas City, Missouri. The exhibition is part of KU’s Urban Housing Lab for Kansas City.",
+      "source": "KU News",
+      "category": "students"
+    },
+    {
+      "title": "Study links MFGM-enriched baby formula to lower rate of developmental delay",
+      "url": "https://news.ku.edu/news/article/study-links-mfgm-enriched-baby-formula-to-lower-rate-of-developmental-delay",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "In research conducted in part at the University of Kansas, at 12 months, 4.8% of infants receiving MFGM-enriched formula met the study's threshold for delayed cognition, compared with 11.5% of infants receiving standard formula.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "KU Kudos: Faculty and staff achievements, December 2026",
+      "url": "https://news.ku.edu/news/article/ku-kudos-faculty-and-staff-achievements-december-2026",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "It’s time to celebrate Jayhawk colleagues’ achievements: KU News Service accepted submissions and combed websites, social media and newsletters for recent external honors and awards for current faculty and staff at the Lawrence, Edwards and Medical Center campuses and affiliates.",
+      "source": "KU News",
+      "category": "academic"
+    },
+    {
+      "title": "Researchers publish study on how negative portrayals of Latinos influence civic participation",
+      "url": "https://news.ku.edu/news/article/researchers-publish-study-on-how-negative-portrayals-of-latinos-influence-civic-participation",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "Two communication studies researchers at KU have published a book chapter and received a grant to expand their studies on how negative and stigmatizing messages about Latinos influence their civic participation. Research has found so far that negative messages can both stimulate and repress participation like voting.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "Kansas Geological Survey launches first collaborative teen paleontology-themed day camp",
+      "url": "https://news.ku.edu/news/article/kansas-geological-survey-launches-first-collaborative-teen-paleontology-themed-day-camp",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "The Kansas Geological Survey recently partnered with Scott City’s El Quartelejo Museum to host their first joint paleontology camp experience for high schoolers. The free event was designed to educate participants about the vast array of prehistoric life in Kansas while also addressing what campers might be interested in pursuing professionally.",
+      "source": "KU News",
+      "category": "general"
+    },
+    {
+      "title": "KU’s Spencer Museum of Art receives reaccreditation from American Alliance of Museums",
+      "url": "https://news.ku.edu/news/article/kus-spencer-museum-of-art-receives-reaccreditation-from-american-alliance-of-museums",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "The Spencer Museum of Art has been reaccredited by the American Alliance of Museums, maintaining its elite status held by only 3% of museums nationwide.",
+      "source": "KU News",
+      "category": "general"
+    }
+  ]
+}

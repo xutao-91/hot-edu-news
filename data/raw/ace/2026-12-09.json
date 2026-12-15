@@ -1,0 +1,17 @@
+{
+  "source": "ACE - American Council on Education",
+  "source_url": "https://www.acenet.edu/News-Room/Pages/default.aspx?k=((ACETileType:%22News%22%20OR%20ACETileType:%22Statement%22%20OR%20ACETileType:%22Press%20Release%22))",
+  "crawled_at": "2026-12-09T19:00:08.051961",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Associations Challenge ED’s Rollback of Funding for Minority-Serving Institutions",
+      "url": "https://www.acenet.edu/News-Room/Pages/Groups-Challenge-MSI-Funding-Rollback.aspx",
+      "date": "December 7, 2026",
+      "type": "News",
+      "summary_en": "ACE and 14 other higher education organizations are calling on the Department of Education to restore congressionally mandated funding for Minority-Serving Institutions and abandon plans to dismantle grant programs dedicated to these institutions.",
+      "source": "ACE",
+      "category": "general"
+    }
+  ]
+}

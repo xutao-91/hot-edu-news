@@ -1,0 +1,35 @@
+{
+  "source": "Purdue Polytechnic Institute",
+  "source_url": "https://polytechnic.purdue.edu/newsroom/all-news",
+  "crawled_at": "2026-12-09T19:00:13.152770",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Purdue cybersecurity major receives NSF CyberCorps Scholarship",
+      "url": "https://polytechnic.purdue.edu/newsroom/purdue-cybersecurity-major-receives-nsf-cybercorps-scholarship",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "general"
+    },
+    {
+      "title": "Purdue interior architecture students explore human-centered design and AI in Indianapolis",
+      "url": "https://polytechnic.purdue.edu/newsroom/purdue-interior-architecture-students-explore-human-centered-design-and-ai-indianapolis",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "education"
+    },
+    {
+      "title": "Purdue Construction Management expands hands-on learning with new downtown Indianapolis space",
+      "url": "https://polytechnic.purdue.edu/newsroom/purdue-construction-management-expands-hands-learning-new-downtown-indianapolis-space",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "general"
+    }
+  ]
+}

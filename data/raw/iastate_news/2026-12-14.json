@@ -1,0 +1,53 @@
+{
+  "source": "Iowa State University News",
+  "source_url": "https://www.news.iastate.edu/news-releases",
+  "crawled_at": "2026-12-14T19:00:09.793942",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "Study finds gig-worker insurance benefit generated unintended gains for competitors",
+      "url": "https://www.news.iastate.edu/news/study-finds-gig-worker-insurance-benefit-generated-unintended-gains-competitors",
+      "date": "2026-12-15",
+      "type": "Innovation and Research",
+      "summary_en": "A gig-economy company offered its drivers free comprehensive on-road insurance to encourage loyalty, but the strategy ended up helping a major competitor. A new study co-authored by Iowa State researcher Sukrit Pal found that drivers responded by adjusting how they divided their time across platforms, highlighting how policies that change worker behavior can reshape an entire market.",
+      "source": "Iowa State News",
+      "category": "general"
+    },
+    {
+      "title": "Pursuing her passions",
+      "url": "https://www.news.iastate.edu/news/pursuing-her-passions",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "Graduating senior Nandini Soni turned her curiosity about microbiology into a passion for research while finding friendship, confidence and a place to call home.",
+      "source": "Iowa State News",
+      "category": "general"
+    },
+    {
+      "title": "Rooted in service",
+      "url": "https://www.news.iastate.edu/news/rooted-service",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "Iowa State University graduating senior Justin Irby combined hands-on research, student leadership and community service to prepare for a career in dentistry focused on helping others.",
+      "source": "Iowa State News",
+      "category": "general"
+    },
+    {
+      "title": "Producing success",
+      "url": "https://www.news.iastate.edu/news/producing-success",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "Emma Lea Werling combined her passions for fashion design and dance at Iowa State University, paving the way for a dream job designing professional dancewear.",
+      "source": "Iowa State News",
+      "category": "general"
+    },
+    {
+      "title": "Fall 2026 commencement and celebrations",
+      "url": "https://www.news.iastate.edu/news/fall-2026-commencement-and-celebrations",
+      "date": "2026-12-14",
+      "type": "Student Success",
+      "summary_en": "Iowa State University will celebrate fall graduates with commencement ceremonies at Hilton Coliseum on Dec. 18-19. An estimated 1,908 students are completing degrees this semester, including 1,490 bachelor’s degree recipients and 418 graduate students earning a master’s or doctoral degree.",
+      "source": "Iowa State News",
+      "category": "general"
+    }
+  ]
+}

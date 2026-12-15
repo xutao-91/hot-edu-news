@@ -1,0 +1,17 @@
+{
+  "source": "UIC Today",
+  "source_url": "https://today.uic.edu/uicnews/section/uic-news/",
+  "crawled_at": "2026-12-14T19:00:14.167191",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Engineering faculty elected National Academy of Inventors fellows",
+      "url": "https://today.uic.edu/engineering-faculty-elected-national-academy-of-inventors-fellows/",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "Constantine Megaridis and Sudip Mazumder were recognized for their achievement in the field of patented invention.",
+      "source": "UIC Today",
+      "category": "awards"
+    }
+  ]
+}

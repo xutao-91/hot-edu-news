@@ -1,0 +1,26 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-14T19:00:15.467897",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Winter 2026 Commencement: ‘Keep your own scoreboard’",
+      "url": "https://news.wisc.edu/winter-2026-commencement-keep-your-own-scoreboard/",
+      "date": "December 13, 2026",
+      "type": "News",
+      "summary_en": "At the Dec. 13 commencement, speakers urged newly-minted alumni to define success on their own terms, never stop learning, and embrace the many possibilities ahead.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Francis Halzen honored during Nobel Week 2026",
+      "url": "https://news.wisc.edu/francis-halzen-honored-during-nobel-week-2026/",
+      "date": "December 11, 2026",
+      "type": "News",
+      "summary_en": "The UW–Madison physics professor, celebrated for his pioneering work detecting neutrinos from beyond the solar system, formally received his prize at a ceremony in Stockholm, Sweden.",
+      "source": "UW-Madison News",
+      "category": "general"
+    }
+  ]
+}

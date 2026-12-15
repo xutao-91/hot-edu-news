@@ -1,0 +1,68 @@
+{
+  "source": "The PIE News",
+  "source_url": "https://thepienews.com/category/news/",
+  "crawled_at": "2026-12-14T19:00:13.134552",
+  "total_news": 6,
+  "news": [
+    {
+      "title": "FT probe finds UK Home Office has changed visa criteria – but won’t tell unis the details",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "The UK Home Office issued new guidance to UKVI agents just before a surge in study visa refusals – but did not share the changes with universities amid fears this would lead to bogus applications, an investigation by the Financial Times has revealed.",
+      "source": "The PIE News",
+      "category": "immigration",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Philippines first in SE Asia to join UNESCO degree recognition pact",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-12-14",
+      "type": "Policy",
+      "summary_en": "As Filipino universities seek more overseas partners, the Tokyo Convention could give students greater certainty about how their degrees will be assessed in countries such as Australia and Japan.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "Studyportals acquires Singapore scholarship platform BrightSparks",
+      "url": "https://thepienews.com/category/news/partnerships/",
+      "date": "2026-12-14",
+      "type": "Partnerships",
+      "summary_en": "The deal will see the Netherlands-based company expand BrightSparks’ scholarship model internationally, with the aim of making funding a more central part of students’ study choices.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "OfS grants MLA College degree awarding powers",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "The Plymouth-based institution can now award its own taught degrees up to master's level, alongside its existing university validation partnerships.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    },
+    {
+      "title": "Waikato eyes India’s first New Zealand university campus",
+      "url": "https://thepienews.com/category/news/tne/",
+      "date": "2026-12-11",
+      "type": "Transnational education",
+      "summary_en": "The Hyderabad proposal comes as New Zealand pursues international education growth, with Australian universities already operating campuses across India.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "International education must help deliver Canada’s new foreign policy, sector says",
+      "url": "https://thepienews.com/category/news/",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "International education organisations have welcomed the Canadian government's new foreign policy framework, but say the role the sector must play in its success is not yet \"explicit\".",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Jenna O'Flynn"
+    }
+  ]
+}

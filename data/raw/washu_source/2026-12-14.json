@@ -1,0 +1,26 @@
+{
+  "source": "Washington University Source",
+  "source_url": "https://source.washu.edu/channels/newsroom/",
+  "crawled_at": "2026-12-14T19:00:16.062096",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "When faith enters the classroom",
+      "url": "https://source.washu.edu/2026/12/washu-expert-when-faith-enters-the-classrooom/",
+      "date": "2026-12-14",
+      "type": "Law",
+      "summary_en": "Requiring the display of the Ten Commandments in public schools is problematic in a society where people hold many different religious beliefs or none at all, says John Inazu, an expert on freedom of religion.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "CAPS responds to St. Louis workforce needs with new certificates",
+      "url": "https://source.washu.edu/2026/12/caps-responds-to-st-louis-workforce-needs-with-new-certificates/",
+      "date": "2026-12-14",
+      "type": "St. Louis Region",
+      "summary_en": "WashU CAPS certificate programs help working adults build leadership, project management and communication skills through flexible, online learning designed to meet evolving workforce needs.",
+      "source": "WashU Source",
+      "category": "general"
+    }
+  ]
+}

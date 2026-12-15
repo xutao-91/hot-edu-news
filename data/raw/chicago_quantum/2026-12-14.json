@@ -1,0 +1,17 @@
+{
+  "source": "Chicago Quantum Exchange",
+  "source_url": "https://chicagoquantum.org/news",
+  "crawled_at": "2026-12-14T19:00:08.211298",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Gov. Pritzker announces workforce initiative with Google.org to expand quantum and technology career opportunities",
+      "url": "https://chicagoquantum.org/news/qbit-announcement",
+      "date": "2026-12-10",
+      "summary_en": "New statewide workforce initiative, announced at Q2B x Chicago Quantum Summit, will reach thousands of Illinois students and workers for career pathways in high-growth industries",
+      "source": "Chicago Quantum Exchange",
+      "source_url": "https://chicagoquantum.org/news",
+      "category": "quantum"
+    }
+  ]
+}

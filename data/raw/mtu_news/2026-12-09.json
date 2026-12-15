@@ -1,0 +1,26 @@
+{
+  "source": "Michigan Technological University News",
+  "source_url": "https://www.mtu.edu/news/archives/",
+  "crawled_at": "2026-12-09T19:00:11.180333",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Cosmic Connections: Midyear Commencement Student Speaker Finds Path from Argentina and Back Again",
+      "url": "https://www.mtu.edu/news/2026/12/cosmic-connections-midyear-commencement-student-speaker-finds-path-from-argentina-and-back-again.html",
+      "date": "2026-12-09",
+      "type": "News",
+      "summary_en": "Thanks to an astronomical connection between his hometown in Argentina and Michigan Technological University, engineering student Felipe Altamirano set his sights on being a Husky when he was young. Now he's leading the pack as the 2026 Midyear Commencement student  . . .",
+      "source": "MTU News",
+      "category": "student_life"
+    },
+    {
+      "title": "Michigan Tech Chemists Explore How Enzymes Work to Advance Disease Treatment Research",
+      "url": "https://www.mtu.edu/news/2026/12/michigan-tech-chemists-explore-how-enzymes-work-to-advance-disease-treatment-research.html",
+      "date": "2026-12-07",
+      "type": "News",
+      "summary_en": "Michigan Tech researcher Tatyana G. Karabencheva-Christova uses computational chemistry to better comprehend metalloenzyme interactions, a crucial stepping stone in the effort to better assess, analyze and fight diseases.  Enzymes help keep the human body functioning, driving chemical reactions involved in  . . .",
+      "source": "MTU News",
+      "category": "research"
+    }
+  ]
+}

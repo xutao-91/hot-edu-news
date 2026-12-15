@@ -1,0 +1,35 @@
+{
+  "source": "Indiana University News",
+  "source_url": "https://news.iu.edu/news/",
+  "crawled_at": "2026-12-14T19:00:10.210539",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "IU School of Medicine to continue advancing research for neurological disease cures with $81M grant",
+      "url": "https://news.iu.edu/live/news/55021-iu-school-of-medicine-to-continue-advancing-research-f",
+      "date": "Dec 14, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "science"
+    },
+    {
+      "title": "Sport psychology program gives IU Bloomington students head start helping athletes mentally prepare",
+      "url": "https://news.iu.edu/live/news/55018-sport-psychology-program-gives-iu-bloomington",
+      "date": "Dec 14, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "IU collaboration will pioneer safer, more precise medical interventions for patients",
+      "url": "https://news.iu.edu/live/news/55029-iu-collaboration-will-pioneer-safer-more-precise",
+      "date": "Dec 11, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    }
+  ]
+}

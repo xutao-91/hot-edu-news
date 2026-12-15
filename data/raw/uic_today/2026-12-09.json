@@ -1,0 +1,71 @@
+{
+  "source": "UIC Today",
+  "source_url": "https://today.uic.edu/uicnews/section/uic-news/",
+  "crawled_at": "2026-12-09T19:00:13.403216",
+  "total_news": 7,
+  "news": [
+    {
+      "title": "UIC College of Education marks 60th anniversary",
+      "url": "https://today.uic.edu/uic-college-of-education-marks-60th-anniversary/",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "College of Education celebrates six decades of preparing educators, researchers and leaders.",
+      "source": "UIC Today",
+      "category": "general"
+    },
+    {
+      "title": "Meet these outstanding December grads",
+      "url": "https://today.uic.edu/meet-these-outstanding-december-grads/",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "With graduation, they’re taking a step toward careers in sports media, engineering and more.",
+      "source": "UIC Today",
+      "category": "general"
+    },
+    {
+      "title": "UIC student qualifies for racquetball championships in Bolivia",
+      "url": "https://today.uic.edu/uic-student-qualifies-for-racquetball-championships-in-bolivia/",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "Montserrat Torres to compete with USA Racquetball’s 2026-27 Junior Team.",
+      "source": "UIC Today",
+      "category": "students"
+    },
+    {
+      "title": "Yueyang Lin: Impact through sharing what you know",
+      "url": "https://today.uic.edu/yueyang-lin-impact-through-sharing-what-you-know/",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "Lin’s resume is impeccable, but her greatest gift to UIC is the knowledge she’s passed along.",
+      "source": "UIC Today",
+      "category": "general"
+    },
+    {
+      "title": "Matt Burch: Making waves with a ‘once-in-a-lifetime’ build",
+      "url": "https://today.uic.edu/matt-burch-making-waves-with-a-once-in-a-lifetime-build/",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "How one December grad brings excellence to engineering.",
+      "source": "UIC Today",
+      "category": "general"
+    },
+    {
+      "title": "Learn and Lead AI series gives students a leg up",
+      "url": "https://today.uic.edu/learn-and-lead-ai-series-gives-students-a-leg-up/",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "Nearly 170 UIC students signed up to advance their learning — and critical thinking — about AI.",
+      "source": "UIC Today",
+      "category": "students"
+    },
+    {
+      "title": "Heidi Parra: ‘I think I know my purpose now.’",
+      "url": "https://today.uic.edu/heidi-parra-i-think-i-know-my-purpose-now/",
+      "date": "2026-12-08",
+      "type": "News",
+      "summary_en": "At UIC, Heidi Parra immersed herself in student organizations, leadership roles and research opportunities.",
+      "source": "UIC Today",
+      "category": "general"
+    }
+  ]
+}

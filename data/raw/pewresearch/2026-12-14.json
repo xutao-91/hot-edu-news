@@ -1,0 +1,45 @@
+{
+  "source": "Pew Research Center",
+  "source_url": "https://www.pewresearch.org/publications/",
+  "crawled_at": "2026-12-14T19:00:12.973599",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Striking Findings From 2026",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+      "date": "Dec 14, 2026",
+      "type": "short reads",
+      "categories": [
+        "Artificial Intelligence",
+        "Donald Trump",
+        "Economy Work",
+        "Election 2026",
+        "Gambling",
+        "Global Image Of Countries",
+        "Hispanics Latinos",
+        "Medicine Health",
+        "Pew Templeton Global Religious Futures Project",
+        "Religion Social Values",
+        "Social Media"
+      ],
+      "summary_en": "From AI-written webpages and Democratic midterm wins to prediction markets and gas price worries, here’s a look back at 2026 through 15 of Pew Research Center’s most striking findings.",
+      "source": "Pew Research Center",
+      "category": "general"
+    },
+    {
+      "title": "Latter-day Saints Tend to Have More Children, and Atheists and Agnostics Fewer, Than Americans Overall",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/11/latter-day-saints-tend-to-have-more-children-and-atheists-and-agnostics-fewer-than-americans-overall/",
+      "date": "Dec 11, 2026",
+      "type": "short reads",
+      "categories": [
+        "Beliefs Practices",
+        "Birth Rate Fertility",
+        "Fertility",
+        "Latter Day Saint Mormon"
+      ],
+      "summary_en": "35% of Latter-day Saints ages 30 and older have had four or more children. That’s a much higher share than for any other religious group we can analyze separately.",
+      "source": "Pew Research Center",
+      "category": "technology"
+    }
+  ]
+}

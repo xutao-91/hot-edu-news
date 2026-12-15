@@ -1,0 +1,26 @@
+{
+  "source": "Wayne State University News",
+  "source_url": "https://today.wayne.edu/news",
+  "crawled_at": "2026-12-14T19:00:15.645841",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Wayne State University’s Center for Emerging and Infectious Diseases announces public webinar on staying healthy from infectious diseases during the holidays",
+      "url": "https://research.wayne.edu/news/wayne-state-universitys-center-for-emerging-and-infectious-diseases-announces-public-webinar-on-staying-healthy-from-infectious-diseases-during-the-holidays-70768",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "health"
+    },
+    {
+      "title": "The Academy prepares Warriors for futures in social work",
+      "url": "https://today.wayne.edu/news/2026/12/11/the-academy-prepares-warriors-for-futures-in-social-work-70770",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    }
+  ]
+}

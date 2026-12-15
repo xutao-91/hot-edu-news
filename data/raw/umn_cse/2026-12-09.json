@@ -1,0 +1,26 @@
+{
+  "source": "University of Minnesota CSE",
+  "source_url": "https://cse.umn.edu/college/news",
+  "crawled_at": "2026-12-09T19:00:13.696294",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Chemistry professor receives prestigious Innovation Fund award for new ways to destroy drug-resistant bacteria",
+      "url": "https://cse.umn.edu/college/news/chemistry-professor-receives-prestigious-innovation-fund-award-new-ways-destroy-drug",
+      "date": "2026-12-08",
+      "type": "Awards-Grants",
+      "summary_en": "The Pew Charitable Trusts has named University of Minnesota Twin Cities professor Erin E. Carlson to the 2026 class of Innovation Fund investigators.",
+      "source": "UMN CSE",
+      "category": "awards"
+    },
+    {
+      "title": "Professor Jian-Ping Wang named to Twin Cities Business 100 honoree list",
+      "url": "https://cse.umn.edu/college/news/professor-jian-ping-wang-named-twin-cities-business-100-honoree-list",
+      "date": "2026-12-08",
+      "type": "Awards-Grants",
+      "summary_en": "University of Minnesota Twin Cities Professor Jian-Ping Wang has been named to the Twin Cities Business (TCB) 100, recognizing his contributions to technologies and companies that connect University research with Minnesota’s economy.",
+      "source": "UMN CSE",
+      "category": "awards"
+    }
+  ]
+}

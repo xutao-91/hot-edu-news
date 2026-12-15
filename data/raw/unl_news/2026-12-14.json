@@ -1,0 +1,80 @@
+{
+  "source": "University of Nebraska-Lincoln News",
+  "source_url": "https://news.unl.edu/headlines",
+  "crawled_at": "2026-12-14T19:00:15.232552",
+  "total_news": 8,
+  "news": [
+    {
+      "title": "20 students at Nebraska named Chancellor’s Scholars",
+      "url": "https://news.unl.edu/article/20-students-at-nebraska-named-chancellors-scholars",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Nebraska humanities scholars earn NEH grant to expand Whitman Archive",
+      "url": "https://news.unl.edu/article/nebraska-humanities-scholars-earn-neh-grant-to-expand-whitman-archive",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Shrake is the new executive director of the Raikes School",
+      "url": "https://news.unl.edu/article/shrake-is-the-new-executive-director-of-the-raikes-school",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "20 semesters of giving: Huskers invest $200K in local nonprofits",
+      "url": "https://news.unl.edu/article/20-semesters-of-giving-huskers-invest-200k-in-local-nonprofits",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "alumni"
+    },
+    {
+      "title": "Architecture students give Nebraska timber a second life",
+      "url": "https://news.unl.edu/article/architecture-students-give-nebraska-timber-a-second-life",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "As student manager, Rine helps keep Husker basketball rolling",
+      "url": "https://news.unl.edu/article/as-student-manager-rine-helps-keep-husker-basketball-rolling",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "alumni"
+    },
+    {
+      "title": "Nebraska finishes second in Big Ten blood donation competition",
+      "url": "https://news.unl.edu/article/nebraska-finishes-second-in-big-ten-blood-donation-competition",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Big Ten Open Books project expands with three new collections",
+      "url": "https://news.unl.edu/article/big-ten-open-books-project-expands-with-three-new-collections",
+      "date": "2026-12-11",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    }
+  ]
+}
