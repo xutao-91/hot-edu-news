@@ -1,0 +1,26 @@
+{
+  "source": "University of Iowa Now",
+  "source_url": "https://now.uiowa.edu/tags/featured-headlines",
+  "crawled_at": "2026-12-15T19:00:10.296279",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Photo Gallery: Hawkeye football numbers beyond the box score",
+      "url": "/news/2026/12/photo-gallery-hawkeye-football-numbers-beyond-box-score",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "Take a look beyond the box score and appreciate the fun numbers put up by the Hawkeye football team in 2026.",
+      "source": "UIowa Now",
+      "category": "general"
+    },
+    {
+      "title": "Second candidate announced for next College of Law dean",
+      "url": "/news/2026/12/second-candidate-announced-next-college-law-dean",
+      "date": "2026-12-13",
+      "type": "News",
+      "summary_en": "A University of Iowa search committee has announced the second candidate for the next dean of the College of Law.",
+      "source": "UIowa Now",
+      "category": "general"
+    }
+  ]
+}

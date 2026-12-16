@@ -1,0 +1,26 @@
+{
+  "source": "Purdue University College of Engineering",
+  "source_url": "https://engineering.purdue.edu/Engr/AboutUs/News/all-news",
+  "crawled_at": "2026-12-15T19:00:23.043715",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Purdue Engineering lab earns international quality management certification",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1215-purdue-herrick-labs-iso-9001-quality-management-certification",
+      "date": "December 15, 2026",
+      "type": "News",
+      "summary_en": "ISO 9001 will help bolster Ray W. Herrick Laboratories’ long-standing relationships with industry partners",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "CCE's Wang leads research of Carmel's roundabouts as part of $3.52 million USDOT grant",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1214-purdue-carmel-ai-digital-twins-roundabout-safety",
+      "date": "December 14, 2026",
+      "type": "News",
+      "summary_en": "Through this initiative – funded by the U.S. Department of Transportation – city engineers and research partners from Purdue University will deploy real-time, camera-based sensors and communication technology at select roundabouts and traditional signalized intersections across Carmel.",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    }
+  ]
+}

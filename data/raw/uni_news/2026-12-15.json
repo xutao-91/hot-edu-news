@@ -1,0 +1,35 @@
+{
+  "source": "University of Northern Iowa News",
+  "source_url": "https://insideuni.uni.edu/all-news",
+  "crawled_at": "2026-12-15T19:00:10.350624",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Meet the UNI graduating class of fall 2026",
+      "url": "https://insideuni.uni.edu/campus-community/meet-uni-graduating-class-fall-2026",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "Get to know a few of our UNI fall 2026 graduates, and make sure you tell them “Congrats” if you see them in person.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "UNI’s Allison Rank is shaping how we think about civic education",
+      "url": "https://insideuni.uni.edu/campus-community/unis-allison-rank-shaping-how-we-think-about-civic-education",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "From national partnerships to professional development for Iowa teachers, UNI’s Center for Civic Education is expanding how and where civic learning takes place.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "UNI students create graphic novels through interdisciplinary collaboration",
+      "url": "https://insideuni.uni.edu/campus-community/uni-students-create-graphic-novels-through-interdisciplinary-collaboration",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "One group of UNI students is taking a hands-on approach to storytelling, learning the value of creating a narrative from scratch, complete with original images.",
+      "source": "UNI News",
+      "category": "students"
+    }
+  ]
+}

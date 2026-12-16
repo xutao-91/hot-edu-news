@@ -1,0 +1,35 @@
+{
+  "source": "Washington University Source",
+  "source_url": "https://source.washu.edu/channels/newsroom/",
+  "crawled_at": "2026-12-15T19:00:11.196696",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "The origins and care of poinsettias",
+      "url": "https://source.washu.edu/2026/12/the-origins-and-care-of-poinsettias/",
+      "date": "2026-12-15",
+      "type": "Biology",
+      "summary_en": "Lúcia Lohmann, the George Engelmann Professor of Botany in WashU Arts & Sciences and president of the Missouri Botanical Garden, explains the origins of the poinsettia plant and how it became associated with Christmas.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "When faith enters the classroom",
+      "url": "https://source.washu.edu/2026/12/washu-expert-when-faith-enters-the-classrooom/",
+      "date": "2026-12-14",
+      "type": "Law",
+      "summary_en": "Requiring the display of the Ten Commandments in public schools is problematic in a society where people hold many different religious beliefs or none at all, says John Inazu, an expert on freedom of religion.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "CAPS responds to St. Louis workforce needs with new certificates",
+      "url": "https://source.washu.edu/2026/12/caps-responds-to-st-louis-workforce-needs-with-new-certificates/",
+      "date": "2026-12-14",
+      "type": "St. Louis Region",
+      "summary_en": "WashU CAPS certificate programs help working adults build leadership, project management and communication skills through flexible, online learning designed to meet evolving workforce needs.",
+      "source": "WashU Source",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "Saint Louis University News",
+  "source_url": "https://www.slu.edu/news/archive.php",
+  "crawled_at": "2026-12-15T19:00:10.373060",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "SLU Graduates Honored at Midyear Commencement Ceremony",
+      "url": "https://www.slu.edu/news/2026/december/midyear-commencement-wrap.php",
+      "date": "2026-12-12",
+      "type": "News",
+      "summary_en": "Saint Louis University recognized its graduates at the midyear commencement ceremony on Saturday, Dec. 12, at Chaifetz Arena. Commencement speaker Michael Swartwout, Ph.D., wished the new graduates luck and offered advice as they begin the next chapter of their lives.",
+      "source": "SLU News",
+      "category": "students"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-12-15T19:00:10.147144",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "UChicago scientists participate in commissioning the Roman Space Telescope",
+      "url": "https://news.uchicago.edu/story/uchicago-scientists-participate-commissioning-roman-space-telescope",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "The calibration process behind the newly launched NASA telescope yields striking data",
+      "source": "UChicago News",
+      "category": "research"
+    },
+    {
+      "title": "IMAX in 4D, but for nanoparticles: Researchers invent new way to see down to the atomic level",
+      "url": "https://news.uchicago.edu/story/imax-4d-nanoparticles-researchers-invent-new-way-see-down-atomic-level",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "UChicago, University of Illinois Urbana-Champaign, University of Illinois Chicago, Argonne scientists capture ‘nanovideos’ of particles in liquid",
+      "source": "UChicago News",
+      "category": "research"
+    },
+    {
+      "title": "The Staying Power of Holiday Traditions",
+      "url": "https://news.uchicago.edu/staying-power-holiday-traditions",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "How to make a gift feel more special",
+      "url": "https://news.uchicago.edu/story/how-make-gift-feel-more-special",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "New research from Chicago Booth finds that being too widely generous can backfire on givers",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "‘The Supreme Court Reform Conversation Has Gone Off the Rails’",
+      "url": "https://www.nytimes.com/2026/12/14/opinion/supreme-court-reform.html",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "ai"
+    }
+  ]
+}

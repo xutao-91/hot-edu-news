@@ -1,0 +1,35 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-15T19:00:11.216729",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Festive fir real",
+      "url": "https://news.wisc.edu/festive-fir-real/",
+      "date": "December 15, 2026",
+      "type": "News",
+      "summary_en": "Give yourself Permission to Pause, grab a mug of your favorite warm beverage and enjoy some of our favorite winter moments on campus.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "2026 in photos",
+      "url": "https://news.wisc.edu/2026-in-photos/",
+      "date": "December 15, 2026",
+      "type": "News",
+      "summary_en": "On the UW–Madison campus, a year of celebration and exhilaration.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Winter 2026 Commencement: ‘Keep your own scoreboard’",
+      "url": "https://news.wisc.edu/winter-2026-commencement-keep-your-own-scoreboard/",
+      "date": "December 13, 2026",
+      "type": "News",
+      "summary_en": "At the Dec. 13 commencement, speakers urged newly-minted alumni to define success on their own terms, never stop learning, and embrace the many possibilities ahead.",
+      "source": "UW-Madison News",
+      "category": "general"
+    }
+  ]
+}

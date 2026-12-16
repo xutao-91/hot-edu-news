@@ -1,0 +1,26 @@
+{
+  "source": "ACE - American Council on Education",
+  "source_url": "https://www.acenet.edu/News-Room/Pages/default.aspx?k=((ACETileType:%22News%22%20OR%20ACETileType:%22Statement%22%20OR%20ACETileType:%22Press%20Release%22))",
+  "crawled_at": "2026-12-15T19:00:06.896521",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "ACE Annual Meeting Sessions, Centerpiece of ACEx2027, Explore Range of Vital Higher Ed Issues",
+      "url": "https://www.acenet.edu/News-Room/Pages/ACE-Annual-Meeting-Sessions-ACEx2027.aspx",
+      "date": "December 14, 2026",
+      "type": "News",
+      "summary_en": "From big-picture main stage conversations to concurrent sessions offering practical insights, the ACE Annual Meeting, March 4-6, will feature a wide range of key topics and issues.",
+      "source": "ACE",
+      "category": "general"
+    },
+    {
+      "title": "Congress Averts Shutdown, Faces Decisions on Other Higher Education Priorities",
+      "url": "https://www.acenet.edu/News-Room/Pages/Congress-Averts-Shutdown.aspx",
+      "date": "December 14, 2026",
+      "type": "News",
+      "summary_en": "With government funding secured through March 19, Congress is working to complete three other major bills with significant implications for higher education.",
+      "source": "ACE",
+      "category": "federal_policy"
+    }
+  ]
+}
