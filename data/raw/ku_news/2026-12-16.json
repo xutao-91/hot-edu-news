@@ -1,0 +1,35 @@
+{
+  "source": "University of Kansas News",
+  "source_url": "https://news.ku.edu/news",
+  "crawled_at": "2026-12-16T19:00:11.704940",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Study highlights link between early menopause and poorer brain health",
+      "url": "https://news.ku.edu/news/article/study-highlights-link-between-early-menopause-and-poorer-brain-health",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "New research from the University of Kansas reviewed 21 separate studies that reported data about the timing of menopause in women and their brain health. The scoping review, appearing in the peer-reviewed journal Maturitas, broadly suggests that early menopause is tied to worse brain health, though the reasons for the association remain murky.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "Spending more time with others boosts energy, reduces fatigue in the present and future, study finds",
+      "url": "https://news.ku.edu/news/article/spending-more-time-with-others-boosts-energy-reduces-fatigue-in-the-present-and-future-study-finds",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "Jeffrey Hall of the University of Kansas has published research showing that when people reported spending more time than average with others being social, it reduced their fatigue levels and they felt more vitalized, both immediately and the next day. That shows it is a factor of well-being people can control every day, Hall said.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "KU researchers awarded nearly $4M to answer fundamental questions in physics and chemistry",
+      "url": "https://news.ku.edu/news/article/ku-researchers-awarded-nearly-4m-to-answer-fundamental-questions-in-physics-and-chemistry",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "The four projects will close knowledge gaps in their respective disciplines, create research opportunities for KU students and early-career scientists, and could result in technologies that have secondary applications across multiple industries.",
+      "source": "KU News",
+      "category": "research"
+    }
+  ]
+}

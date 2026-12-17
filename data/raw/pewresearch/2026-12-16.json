@@ -1,0 +1,45 @@
+{
+  "source": "Pew Research Center",
+  "source_url": "https://www.pewresearch.org/publications/",
+  "crawled_at": "2026-12-16T19:00:11.314486",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "The ‘Religious Left’: A Look at Religion Among Democrats",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/16/the-religious-left-a-look-at-religion-among-democrats/",
+      "date": "Dec 16, 2026",
+      "type": "short reads",
+      "categories": [
+        "Beliefs Practices",
+        "Political Parties",
+        "Religion Politics 1",
+        "Religion Politics 3"
+      ],
+      "summary_en": "Most Democrats identify with a religion and pray, but religiousness varies widely by race and ethnicity.",
+      "source": "Pew Research Center",
+      "category": "religion"
+    },
+    {
+      "title": "Striking Findings From 2026",
+      "url": "https://www.pewresearch.org/short-reads/2026/12/14/striking-findings-from-2026/",
+      "date": "Dec 14, 2026",
+      "type": "short reads",
+      "categories": [
+        "Artificial Intelligence",
+        "Donald Trump",
+        "Economy Work",
+        "Election 2026",
+        "Gambling",
+        "Global Image Of Countries",
+        "Hispanics Latinos",
+        "Medicine Health",
+        "Pew Templeton Global Religious Futures Project",
+        "Religion Social Values",
+        "Social Media"
+      ],
+      "summary_en": "From AI-written webpages and Democratic midterm wins to prediction markets and gas price worries, here’s a look back at 2026 through 15 of Pew Research Center’s most striking findings.",
+      "source": "Pew Research Center",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source": "eCampus News",
+  "source_url": "https://www.ecampusnews.com/top-stories/",
+  "crawled_at": "2026-12-16T19:00:06.722479",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "How High-Impact Technology Redefines Campus Differentiation and Enrollment Strategy",
+      "url": "https://www.ecampusnews.com/campus-leadership/2026/12/16/how-high-impact-technology-redefines-campus-differentiation-and-enrollment-strategy/",
+      "date": "2026-12-16",
+      "type": "Recruitment & Enrollment",
+      "summary_en": "In the current higher education landscape, waning enrollment is still a present challenge. While overall enrollment numbers are showing signs of a rebound, National Student Clearinghouse Research Center data indicates that undergraduate enrollment has yet to fully return to pre-pandemic levels.",
+      "source": "eCampus News",
+      "category": "edtech"
+    },
+    {
+      "title": "Institutions’ AI strategies need instructional designers",
+      "url": "https://www.ecampusnews.com/ai-in-education/2026/12/15/institutions-ai-strategies-need-instructional-designers/",
+      "date": "2026-12-15",
+      "type": "AI in Education",
+      "summary_en": "Higher education institutions are investing significant time in selecting AI tools, developing policies, and encouraging faculty experimentation. Yet one of the most important parts of an institutional AI strategy may be receiving far less attention: the people who help educators connect technology to the realities of teaching.",
+      "source": "eCampus News",
+      "category": "ai"
+    },
+    {
+      "title": "Colleges are adopting AI faster than they can manage it",
+      "url": "https://www.ecampusnews.com/ai-in-education/2026/12/14/colleges-are-adopting-ai-faster-than-they-can-manage-it/",
+      "date": "2026-12-14",
+      "type": "AI in Education",
+      "summary_en": "Higher education is no longer standing at the edge of the artificial intelligence debate; it is already inside it, and the ground is shifting under its feet. Over the past six months, the most unsettling development has not been that students are using generative AI more often.",
+      "source": "eCampus News",
+      "category": "ai"
+    }
+  ]
+}

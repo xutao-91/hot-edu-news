@@ -1,0 +1,71 @@
+{
+  "source": "Indiana University News",
+  "source_url": "https://news.iu.edu/news/",
+  "crawled_at": "2026-12-16T19:00:08.047629",
+  "total_news": 7,
+  "news": [
+    {
+      "title": "Innovation for Impact course makes entrepreneurs out of IU students taking on critical global issues",
+      "url": "https://news.iu.edu/live/news/55517-innovation-for-impact-course-makes-entrepreneurs",
+      "date": "Dec 16, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "Indiana universities, healthcare partners to launch AI education initiative with $16.77M grant",
+      "url": "https://news.iu.edu/live/news/55223-indiana-universities-healthcare-partners-to-launch-ai-",
+      "date": "Dec 15, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "Sage Collection houses a treasure trove of American fashion history at Indiana University",
+      "url": "https://news.iu.edu/live/news/55211-sage-collection-houses-a-treasure-trove-of-american-fa",
+      "date": "Dec 15, 2026",
+      "type": "Arts and Humanities",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    },
+    {
+      "title": "Kelley School executive certificate program equips life sciences leaders with management skills",
+      "url": "https://news.iu.edu/live/news/55206-kelley-school-executive-certificate-program-equips",
+      "date": "Dec 15, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "science"
+    },
+    {
+      "title": "Sport psychology program gives IU Bloomington students head start helping athletes mentally prepare",
+      "url": "https://news.iu.edu/live/news/55018-sport-psychology-program-gives-iu-bloomington",
+      "date": "Dec 14, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "IU School of Medicine to continue advancing research for neurological disease cures with $81M grant",
+      "url": "https://news.iu.edu/live/news/55021-iu-school-of-medicine-to-continue-advancing-research-f",
+      "date": "Dec 14, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "science"
+    },
+    {
+      "title": "IU physicists explore how quantum spin continues to unlock mysteries of matter and the universe",
+      "url": "https://news.iu.edu/college/live/news/55174-iu-physicists-explore-how-quantum-spin-continues",
+      "date": "Dec 16, 2026",
+      "type": "Science and Technology",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    }
+  ]
+}
