@@ -1,0 +1,18 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-17T19:00:13.845837",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Protesters march against animal testing at WashU",
+      "url": "https://www.studlife.com/news/2026/12/15/protesters-march-against-animal-testing-at-washu",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "",
+      "author": "Nicholas Demba",
+      "source": "Student Life",
+      "category": "ai"
+    }
+  ]
+}

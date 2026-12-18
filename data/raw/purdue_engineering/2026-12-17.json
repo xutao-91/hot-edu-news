@@ -1,0 +1,62 @@
+{
+  "source": "Purdue University College of Engineering",
+  "source_url": "https://engineering.purdue.edu/Engr/AboutUs/News/all-news",
+  "crawled_at": "2026-12-17T19:00:15.148889",
+  "total_news": 6,
+  "news": [
+    {
+      "title": "As wildfires become more destructive, Purdue Engineering research protects water systems",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1217-purdue-wildfire-research-protect-repair-water-systems",
+      "date": "December 17, 2026",
+      "type": "News",
+      "summary_en": "Purdue University professor Andrew Whelton examines a burned water meter from a system damaged by a wildfire. Whelton's work at some of the nation's most destructive wildfires has produced research and strategies for protecting water systems from damage.",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    },
+    {
+      "title": "Titus, Jun named interim co-directors of Purdue’s Manufacturing and Materials Research Laboratories",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1216-titus-jun-named-purdue-mmrl-interim-co-directors",
+      "date": "December 17, 2026",
+      "type": "News",
+      "summary_en": "Co-director model pairs physical and digital manufacturing leadership as MMRL enters its next phase",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    },
+    {
+      "title": "Purdue Engineering Dean Mark Lundstrom joins OFE podcast to talk semiconductors and AI at Purdue",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1216-purdue-engineering-semiconductor-research-future-of-ai-podcast",
+      "date": "December 17, 2026",
+      "type": "News",
+      "summary_en": "Dean Lundstrom talks about the evolution of semiconductor research at Purdue, how AI is at a pivotal time in higher education and why Purdue might be the center of the new Silicon Valley.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "SK hynix supports Purdue Engineering's VIP Program to advance future semiconductor workforce",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1208-sk-hynix-gift-purdue-engineering-vip-semiconductor-workforce",
+      "date": "December 16, 2026",
+      "type": "News",
+      "summary_en": "Gift expands hands-on cleanroom education and reflects SK hynix’s long-term commitment to developing the next generation of semiconductor professionals",
+      "source": "Purdue College of Engineering",
+      "category": "education"
+    },
+    {
+      "title": "Purdue Engineering lab earns international quality management certification",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1215-purdue-herrick-labs-iso-9001-quality-management-certification",
+      "date": "December 15, 2026",
+      "type": "News",
+      "summary_en": "ISO 9001 will help bolster Ray W. Herrick Laboratories’ long-standing relationships with industry partners",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "CCE's Wang leads research of Carmel's roundabouts as part of $3.52 million USDOT grant",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1214-purdue-carmel-ai-digital-twins-roundabout-safety",
+      "date": "December 14, 2026",
+      "type": "News",
+      "summary_en": "Through this initiative – funded by the U.S. Department of Transportation – city engineers and research partners from Purdue University will deploy real-time, camera-based sensors and communication technology at select roundabouts and traditional signalized intersections across Carmel.",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    }
+  ]
+}

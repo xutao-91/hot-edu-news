@@ -1,0 +1,26 @@
+{
+  "source": "Elmhurst University News",
+  "source_url": "https://www.elmhurst.edu/news/",
+  "crawled_at": "2026-12-17T19:00:07.741496",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "The 10 Most-Viewed News Stories from 2026",
+      "url": "https://www.elmhurst.edu/news/the-10-most-viewed-news-stories-from-2026/",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Elmhurst News",
+      "category": "general"
+    },
+    {
+      "title": "Kristin Bukata ’27 Named Elmhurst’s 2026 Lincoln Laureate",
+      "url": "https://www.elmhurst.edu/news/kristin-bukata-27-named-elmhursts-2026-lincoln-laureate/",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "",
+      "source": "Elmhurst News",
+      "category": "general"
+    }
+  ]
+}

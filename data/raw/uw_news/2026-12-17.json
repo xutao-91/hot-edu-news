@@ -1,0 +1,62 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-17T19:00:15.300695",
+  "total_news": 6,
+  "news": [
+    {
+      "title": "Body-powered electric gauze amps up wound healing",
+      "url": "https://engineering.wisc.edu/news/body-powered-electric-gauze-amps-up-wound-healing/",
+      "date": "December 16, 2026",
+      "type": "News",
+      "summary_en": "A new cotton-like gauze turns the body’s tiniest movements into electrical stimulation that can speed healing of wounds.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "The U.S. National Science Foundation award propels the next generation of IceCube",
+      "url": "https://icecube.wisc.edu/news/awards/2026/12/the-u-s-national-science-foundation-award-propels-the-next-generation-of-icecube/",
+      "date": "December 16, 2026",
+      "type": "News",
+      "summary_en": "The NSF IceCube Neutrino Observatory has been awarded $17.5 million to support the design and development of IceCube-Gen2.",
+      "source": "UW-Madison News",
+      "category": "research"
+    },
+    {
+      "title": "Remembering Wally Douma, longtime UW–Madison student financial aid director",
+      "url": "https://news.wisc.edu/remembering-wally-douma-longtime-uw-madison-student-financial-aid-director/",
+      "date": "December 16, 2026",
+      "type": "News",
+      "summary_en": "Even after UW’s “dean of financial aid” retired in 1994, he spent 15 more summers helping families navigate the process — with a healthy dose of humor. He died Dec. 10 at 96.",
+      "source": "UW-Madison News",
+      "category": "campus"
+    },
+    {
+      "title": "Chancellor’s year-end message: Thank you, Badgers",
+      "url": "https://news.wisc.edu/chancellors-year-end-message-thank-you-badgers/",
+      "date": "December 16, 2026",
+      "type": "News",
+      "summary_en": "From a Nobel Prize to a Final Four to the new Levy Hall, interim Chancellor Eric Wilcots looks back on 10 highlights from an extraordinary fall at UW–Madison.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Festive fir real",
+      "url": "https://news.wisc.edu/festive-fir-real/",
+      "date": "December 15, 2026",
+      "type": "News",
+      "summary_en": "Give yourself Permission to Pause, grab a mug of your favorite warm beverage and enjoy some of our favorite winter moments on campus.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "2026 in photos",
+      "url": "https://news.wisc.edu/2026-in-photos/",
+      "date": "December 15, 2026",
+      "type": "News",
+      "summary_en": "On the UW–Madison campus, a year of celebration and exhilaration.",
+      "source": "UW-Madison News",
+      "category": "general"
+    }
+  ]
+}

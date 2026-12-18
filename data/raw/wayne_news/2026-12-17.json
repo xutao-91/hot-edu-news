@@ -1,0 +1,80 @@
+{
+  "source": "Wayne State University News",
+  "source_url": "https://today.wayne.edu/news",
+  "crawled_at": "2026-12-17T19:00:15.758975",
+  "total_news": 8,
+  "news": [
+    {
+      "title": "Today@Wayne: 2026 year in review",
+      "url": "https://today.wayne.edu/news/2026/12/17/today-at-wayne-2026-year-in-review-70750",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    },
+    {
+      "title": "Wayne State celebrates 2026 graduates",
+      "url": "https://today.wayne.edu/news/2026/12/17/wayne-state-celebrates-2026-graduates-70793",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    },
+    {
+      "title": "Wayne State helps close gaps in health care for Michigan’s aging population through its Geriatric Workforce Enhancement Program",
+      "url": "https://today.wayne.edu/news/2026/12/17/wayne-state-helps-close-gaps-in-health-care-for-michigans-aging-population-through-its-geriatric-workforce-enhancement-program-70800",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "health"
+    },
+    {
+      "title": "An Intentional Approach to Success: Antonio Čapelj's Journey at the Ilitch School",
+      "url": "https://ilitchbusiness.wayne.edu/news/an-intentional-approach-to-success-antonio-capeljs-journey-at-the-ilitch-school-70738",
+      "date": "2026-12-16",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    },
+    {
+      "title": "From a soccer ball in a car trunk to a championship, Wayne State basks in historic first season",
+      "url": "https://today.wayne.edu/news/2026/12/15/from-a-soccer-ball-in-a-car-trunk-to-a-championship-wayne-state-basks-in-historic-first-season-70786",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    },
+    {
+      "title": "WSU OPEN helps student group launch first-ever 24-hour BuilderWars hackathon at Newlab",
+      "url": "https://economicdevelopment.wayne.edu/news/wsu-open-helps-student-group-launch-first-ever-24-hour-builderwars-hackathon-at-newlab-70756",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "academic"
+    },
+    {
+      "title": "Wayne State recognizes transfer student champions at annual summit",
+      "url": "https://today.wayne.edu/news/2026/12/14/wayne-state-recognizes-transfer-student-champions-at-annual-summit-70775",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "academic"
+    },
+    {
+      "title": "Board of Governors approves College of Education name change, hears Academic Affairs' strategic vision and celebrates university accomplishments",
+      "url": "https://today.wayne.edu/news/2026/12/14/board-of-governors-approves-college-of-education-name-change-hears-academic-affairs-strategic-vision-and-celebrates-university-accomplishments-70776",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "academic"
+    }
+  ]
+}

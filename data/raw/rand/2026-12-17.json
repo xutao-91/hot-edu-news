@@ -1,0 +1,53 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-17T19:00:14.876008",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Governance",
+      "url": "https://www.rand.org/pubs/external_publications/EP71599.html",
+      "date": "Dec 17, 2026",
+      "type": "Research",
+      "summary_en": "This study draws on interviews with 16 expert practitioners to identify methodological challenges in human uplift studies of frontier AI systems and maps those challenges to proposed solutions.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    },
+    {
+      "title": "Secondary Students’ Access to and Perceptions About Math Tutoring: Selected Findings from the American Youth Panel",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4742-6.html",
+      "date": "Dec 17, 2026",
+      "type": "Research",
+      "summary_en": "Math tutoring can boost student achievement, but many students experience barriers to accessing it. This report details which students receive math tutoring, their perceptions of it, and what schools can do to enhance its effectiveness.",
+      "source": "Rand Corporation",
+      "category": "students"
+    },
+    {
+      "title": "Mapping the terrain of AI in research: A rapid review of the literature to inform the design of the 2026 National AI in Research Survey in the UK",
+      "url": "https://www.rand.org/pubs/research_reports/RRA5216-1.html",
+      "date": "Dec 16, 2026",
+      "type": "Research",
+      "summary_en": "Commissioned by the UK Metascience Unit, RAND Europe’s rapid literature review examines AI adoption, researcher attitudes and potential impacts across research. Its 12 findings helped shape the UK’s inaugural National AI in Research Survey in 2026.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    },
+    {
+      "title": "Mapping the terrain of AI in research: Findings from the 2026 National AI in Research Survey in the UK",
+      "url": "https://www.rand.org/pubs/research_reports/RRA5216-2.html",
+      "date": "Dec 16, 2026",
+      "type": "Research",
+      "summary_en": "The UK National AI in Research Survey provides a first UK-wide baseline of how researchers use AI, what shapes uptake, and its perceived impacts. Based on 3,545 responses, it will inform policy for responsible, effective AI use in research.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    },
+    {
+      "title": "2026 RAND Wrap-Up: Research That Defined Our Year",
+      "url": "https://www.rand.org/pubs/commentary/2026/12/2026-rand-wrap-up-research-that-defined-our-year.html",
+      "date": "Dec 15, 2026",
+      "type": "Article",
+      "summary_en": "For almost 80 years, RAND has helped leaders make decisions in the face of turmoil, technological change, and deep uncertainty. Here is how we brought clarity and evidence to some of the defining policy challenges of 2026.",
+      "source": "Rand Corporation",
+      "category": "general"
+    }
+  ]
+}

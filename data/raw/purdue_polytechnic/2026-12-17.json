@@ -1,0 +1,35 @@
+{
+  "source": "Purdue Polytechnic Institute",
+  "source_url": "https://polytechnic.purdue.edu/newsroom/all-news",
+  "crawled_at": "2026-12-17T19:00:13.381356",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Purdue brings Indiana’s workforce development expertise to Costa Rica’s growing high-tech industries",
+      "url": "https://polytechnic.purdue.edu/newsroom/purdue-brings-indianas-workforce-development-expertise-costa-ricas-growing-high-tech",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "game_development"
+    },
+    {
+      "title": "Purdue cybersecurity students earn top honors in cybersecurity competitions",
+      "url": "https://polytechnic.purdue.edu/newsroom/purdue-cybersecurity-students-earn-top-honors-cybersecurity-competitions",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "education"
+    },
+    {
+      "title": "Polytechnic research awards - November 2026",
+      "url": "https://polytechnic.purdue.edu/newsroom/polytechnic-research-awards-november-2026",
+      "date": "2026-12-14",
+      "type": "News",
+      "summary_en": "",
+      "source": "Purdue Polytechnic Institute",
+      "category": "technology"
+    }
+  ]
+}
