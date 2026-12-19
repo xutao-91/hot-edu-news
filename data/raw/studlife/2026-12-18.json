@@ -1,0 +1,38 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-18T19:00:14.600045",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Up to $2 million in new humanities research funding to become available this spring",
+      "url": "https://www.studlife.com/news/2026/12/18/up-to-2-million-in-new-humanities-research-funding-to-become-available-this-spring",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "",
+      "author": "Coby Rinke",
+      "source": "Student Life",
+      "category": "ai"
+    },
+    {
+      "title": "The Fontbonne campus’s next occupants? Elementary schoolers",
+      "url": "https://www.studlife.com/news/2026/12/18/the-fontbonne-campuss-next-occupants-elementary-schoolers",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "",
+      "author": "Nicholas Demba",
+      "source": "Student Life",
+      "category": "campus"
+    },
+    {
+      "title": "Protesters march against animal testing at WashU",
+      "url": "https://www.studlife.com/news/2026/12/15/protesters-march-against-animal-testing-at-washu",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "",
+      "author": "Nicholas Demba",
+      "source": "Student Life",
+      "category": "ai"
+    }
+  ]
+}

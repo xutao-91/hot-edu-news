@@ -1,0 +1,44 @@
+{
+  "source": "UIC Today",
+  "source_url": "https://today.uic.edu/uicnews/section/uic-news/",
+  "crawled_at": "2026-12-18T19:00:14.523299",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Hot chocolate with the chancellor",
+      "url": "https://today.uic.edu/hot-chocolate-with-the-chancellor-2026/",
+      "date": "2026-12-16",
+      "type": "News",
+      "summary_en": "Chancellor Marie Lynn Miranda hosts gatherings for faculty and staff.",
+      "source": "UIC Today",
+      "category": "general"
+    },
+    {
+      "title": "Biological sciences professor receives innovator award",
+      "url": "https://today.uic.edu/biological-sciences-professor-receives-innovator-award/",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "Constance Jeffery honored by the Association for Women in Science’s Chicago chapter.",
+      "source": "UIC Today",
+      "category": "awards"
+    },
+    {
+      "title": "Q&A with Fulbright Scholar Emily Shi",
+      "url": "https://today.uic.edu/qa-with-fulbright-scholar-emily-shi/",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "Medical student Emily Shi discusses researching endometriosis abroad.",
+      "source": "UIC Today",
+      "category": "general"
+    },
+    {
+      "title": "UIC alums at Google return to mentor students",
+      "url": "https://today.uic.edu/uic-alums-at-google-return-to-mentor-students/",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "UIC graduates Blake Weston and Luis Flores partner with the Chicago Tech Circle program.",
+      "source": "UIC Today",
+      "category": "students"
+    }
+  ]
+}

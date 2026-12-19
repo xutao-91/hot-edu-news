@@ -1,0 +1,35 @@
+{
+  "source": "Washington University Source",
+  "source_url": "https://source.washu.edu/channels/newsroom/",
+  "crawled_at": "2026-12-18T19:00:16.127054",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Cancer therapy triggers broad immune response against solid tumors",
+      "url": "https://source.washu.edu/2026/12/cancer-therapy-triggers-broad-immune-response-against-solid-tumors/",
+      "date": "2026-12-16",
+      "type": "Cancer Research",
+      "summary_en": "Studying mice and human cells, WashU Medicine researchers have developed an innovative cell-based cancer treatment that avoids many of the limitations of traditional cell-based immunotherapies.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "WashU reaffirms mission, principles in response to ‘National Call to Action’",
+      "url": "https://source.washu.edu/2026/12/washu-reaffirms-mission-principles-in-response-to-national-call-to-action/",
+      "date": "2026-12-16",
+      "type": "Academics",
+      "summary_en": "WashU has reaffirmed its mission and principles in response to the “National Call to Action” letter from U.S. Education Secretary Linda McMahon. A faculty-led report highlights the university’s contributions to society and its commitment to public trust.",
+      "source": "WashU Source",
+      "category": "general"
+    },
+    {
+      "title": "The origins and care of poinsettias",
+      "url": "https://source.washu.edu/2026/12/the-origins-and-care-of-poinsettias/",
+      "date": "2026-12-15",
+      "type": "Biology",
+      "summary_en": "Lúcia Lohmann, the George Engelmann Professor of Botany in WashU Arts & Sciences and president of the Missouri Botanical Garden, explains the origins of the poinsettia plant and how it became associated with Christmas.",
+      "source": "WashU Source",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "source": "Milwaukee School of Engineering (MSOE)",
+  "source_url": "https://www.msoe.edu/about-msoe/news/1/",
+  "crawled_at": "2026-12-18T19:00:10.768486",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "MSOE Fall Commencement is Dec. 19, 2026",
+      "url": "https://www.msoe.edu/about-msoe/news/details/msoe-fall-commencement-is-dec-19-2026",
+      "date": "2026-12-18",
+      "type": "Students",
+      "summary_en": "",
+      "source": "MSOE",
+      "category": "general"
+    },
+    {
+      "title": "MSOE Padel Club duo wins College Padel League Championship",
+      "url": "https://www.msoe.edu/about-msoe/news/details/msoe-padel-club-duo-wins-college-padel-league-championship",
+      "date": "2026-12-17",
+      "type": "Students",
+      "summary_en": "",
+      "source": "MSOE",
+      "category": "general"
+    },
+    {
+      "title": "President Eric Baumgartner named to Wisconsin 275",
+      "url": "https://www.msoe.edu/about-msoe/news/details/president-eric-baumgartner-named-to-wisconsin-275",
+      "date": "2026-12-16",
+      "type": "MSOE",
+      "summary_en": "",
+      "source": "MSOE",
+      "category": "faculty"
+    },
+    {
+      "title": "Fred and Jane Perner invest $2.1 million to advance AI education at MSOE",
+      "url": "https://www.msoe.edu/about-msoe/news/details/fred-and-jane-perner-invest-2-1-million-to-advance-ai-education-at-msoe",
+      "date": "2026-12-15",
+      "type": "Alumni",
+      "summary_en": "",
+      "source": "MSOE",
+      "category": "academic"
+    }
+  ]
+}

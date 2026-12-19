@@ -1,0 +1,53 @@
+{
+  "source": "University of Northern Iowa News",
+  "source_url": "https://insideuni.uni.edu/all-news",
+  "crawled_at": "2026-12-18T19:00:15.381806",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "The moments that made 2026 at UNI",
+      "url": "https://insideuni.uni.edu/campus-community/moments-made-2026-uni",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "Here are a few of the biggest highlights of 2026 that show just how awesome it is to be a Panther!",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "UNI to celebrate more than 600 graduates at fall commencement",
+      "url": "https://insideuni.uni.edu/campus-community/uni-celebrate-more-600-graduates-fall-commencement",
+      "date": "2026-12-16",
+      "type": "News",
+      "summary_en": "613 students are about to graduate from the University of Northern Iowa, with many being recognized at Fall 2026 Commencement on Saturday.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "A New Hub for the Humanities",
+      "url": "https://insideuni.uni.edu/languages-communications/new-hub-humanities",
+      "date": "2026-12-16",
+      "type": "News",
+      "summary_en": "The UNI Humanities Hub, established with a five-year, $1.4 million grant from the Mellon Foundation, is creating new ways for students to connect their humanities education with professional experience and future careers. The initiative brings together efforts across humanities disciplines, expands paid internship opportunities and builds partnerships with organizations and employers throughout Io",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "From undergrad to grad study: Why SLP students continue at UNI",
+      "url": "https://insideuni.uni.edu/campus-community/undergrad-grad-study-why-slp-students-continue-uni",
+      "date": "2026-12-16",
+      "type": "News",
+      "summary_en": "The University of Northern Iowa creates a seamless pathway for undergraduates to transition directly into graduate study, particularly in fields like Speech-Language Pathology where a master's degree is required for professional licensure. Undergraduates choose to stay at UNI because established relationships with supportive faculty and strong peer connections make continuing their education a nat",
+      "source": "UNI News",
+      "category": "students"
+    },
+    {
+      "title": "Meet the UNI graduating class of fall 2026",
+      "url": "https://insideuni.uni.edu/campus-community/meet-uni-graduating-class-fall-2026",
+      "date": "2026-12-15",
+      "type": "News",
+      "summary_en": "Get to know a few of our UNI fall 2026 graduates, and make sure you tell them “Congrats” if you see them in person.",
+      "source": "UNI News",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "source": "Indiana University News",
+  "source_url": "https://news.iu.edu/news/",
+  "crawled_at": "2026-12-18T19:00:09.635632",
+  "total_news": 8,
+  "news": [
+    {
+      "title": "Innovation for Impact course makes entrepreneurs out of IU students taking on critical global issues",
+      "url": "https://news.iu.edu/live/news/55517-innovation-for-impact-course-makes-entrepreneurs",
+      "date": "Dec 16, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "Kelley School executive certificate program equips life sciences leaders with management skills",
+      "url": "https://news.iu.edu/live/news/55206-kelley-school-executive-certificate-program-equips",
+      "date": "Dec 15, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "science"
+    },
+    {
+      "title": "First-year students lead interdisciplinary exhibition at historic Wylie House",
+      "url": "https://libraries.indiana.edu/historic-house-also-classroom",
+      "date": "Dec 18, 2026",
+      "type": "Arts and Humanities",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "Federal funding supports maternal and child health career paths at IU Bloomington",
+      "url": "https://publichealth.indiana.edu/news-events/_news/2026/2026-obengleapgrantfeature.html",
+      "date": "Dec 17, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    },
+    {
+      "title": "Cancer researcher leads $11.7M grant to advance treatments for NF1-related cancers",
+      "url": "https://medicine.iu.edu/news/2026/12/clapp-spore-grant-renewal",
+      "date": "Dec 17, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "science"
+    },
+    {
+      "title": "IU physicists explore how quantum spin continues to unlock mysteries of matter and the universe",
+      "url": "https://news.iu.edu/college/live/news/55174-iu-physicists-explore-how-quantum-spin-continues",
+      "date": "Dec 16, 2026",
+      "type": "Science and Technology",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    },
+    {
+      "title": "Indiana universities, healthcare partners to launch AI education initiative with $16.77M grant",
+      "url": "https://news.iu.edu/live/news/55223-indiana-universities-healthcare-partners-to-launch-ai-",
+      "date": "Dec 15, 2026",
+      "type": "Business and Innovation",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "Sage Collection houses a treasure trove of American fashion history at Indiana University",
+      "url": "https://news.iu.edu/live/news/55211-sage-collection-houses-a-treasure-trove-of-american-fa",
+      "date": "Dec 15, 2026",
+      "type": "Arts and Humanities",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    }
+  ]
+}

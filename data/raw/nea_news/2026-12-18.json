@@ -1,0 +1,26 @@
+{
+  "source": "NEA Press Releases",
+  "source_url": "https://www.nea.org/about-nea/media-center/press-releases",
+  "crawled_at": "2026-12-18T19:00:11.770229",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "NEA on the passage of the Farm, Food, and National Security Act of 2026",
+      "url": "https://www.nea.org/about-nea/media-center/press-releases/nea-passage-farm-food-and-national-security-act-2026",
+      "date": "2026-12-18",
+      "type": "Press Release",
+      "summary_en": "President Moss: Every student should have access to the nutrition they need to succeed in school and in life",
+      "source": "NEA News",
+      "category": "general"
+    },
+    {
+      "title": "NEA President: Gov. Moore prioritizes Maryland's public schools over private school subsidies",
+      "url": "https://www.nea.org/about-nea/media-center/press-releases/nea-president-gov-moore-prioritizes-marylands-public-schools-over-private-school-subsidies",
+      "date": "2026-12-18",
+      "type": "Press Release",
+      "summary_en": "NEA thanks the governor for rejection of federal vouchers and his support for the public schools Maryland communities depend on",
+      "source": "NEA News",
+      "category": "political"
+    }
+  ]
+}
