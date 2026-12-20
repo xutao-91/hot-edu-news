@@ -1,0 +1,35 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-12-19T19:00:14.437527",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "New biotech molds itself to your skin, wrinkles and all",
+      "url": "https://news.uchicago.edu/story/new-biotech-molds-itself-your-skin-wrinkles-and-all",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "In our doomscroll era, a case for looking away, with Benjamin Saltzman",
+      "url": "https://news.uchicago.edu/big-brains-podcast-our-doomscroll-era-case-looking-away",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "What makes art memorable? UChicago psychology study reveals visual traits that stick",
+      "url": "https://news.uchicago.edu/story/what-makes-art-memorable-uchicago-psychology-study-reveals-visual-traits-stick",
+      "date": "2026-12-16",
+      "type": "News",
+      "summary_en": "Researchers hosted an art contest and exhibition, discovering simple, easy-to-process elements stayed with viewers longer",
+      "source": "UChicago News",
+      "category": "ai"
+    }
+  ]
+}

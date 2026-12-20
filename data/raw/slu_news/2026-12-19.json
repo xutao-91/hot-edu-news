@@ -1,0 +1,17 @@
+{
+  "source": "Saint Louis University News",
+  "source_url": "https://www.slu.edu/news/archive.php",
+  "crawled_at": "2026-12-19T19:00:14.719150",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "SLU Geospatial Research to Track Carbon, Methane in Wetlands Across the Midwest",
+      "url": "https://www.slu.edu/news/2026/december/wetland-research.php",
+      "date": "2026-12-16",
+      "type": "News",
+      "summary_en": "Saint Louis University research to develop more affordable and accurate ways to measure carbon and methane in wetlands received $1.655 million in funding from the Allen Family Philanthropies (AFP). The research team, led by Orhun Aydin, Ph.D., assistant professor of earth, atmospheric and geospatial science in the School of Science and Engineering, will develop new ways to measure how wetlands sto",
+      "source": "SLU News",
+      "category": "research"
+    }
+  ]
+}

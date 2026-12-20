@@ -40474,5 +40474,29 @@
     "fetch_time": "2026-12-18T19:00:16.239711",
     "title": "Presidential Message on Wright Brothers Day",
     "category": "general"
+  },
+  "https://www.studlife.com/news/2026/12/19/domestic-assault-charge-against-washu-student-dismissed": {
+    "source": "studlife",
+    "fetch_time": "2026-12-19T19:00:14.577590",
+    "title": "Domestic assault charge against WashU student dismissed",
+    "category": "education"
+  },
+  "https://news.unl.edu/article/clare-tells-grads-to-work-hard-appreciate-others-be-kind": {
+    "source": "unl_news",
+    "fetch_time": "2026-12-19T19:00:15.762527",
+    "title": "Clare tells grads to work hard, appreciate others, be kind",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/trump-administration-ends-the-refugee-status-of-somali-nationals/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-19T19:00:16.192422",
+    "title": "Trump Administration Ends the Refugee Status of Somali Nationals",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-trump-administration-terminates-refugee-status-for-somali-nationals/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-19T19:00:16.192422",
+    "title": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
+    "category": "general"
   }
 }

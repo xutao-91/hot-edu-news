@@ -1,0 +1,71 @@
+{
+  "source": "Purdue University College of Engineering",
+  "source_url": "https://engineering.purdue.edu/Engr/AboutUs/News/all-news",
+  "crawled_at": "2026-12-19T19:00:15.140735",
+  "total_news": 7,
+  "news": [
+    {
+      "title": "College of Engineering honors staff at 25th annual Awards of Excellence celebration",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1216-purdue-engineering-staff-awards-of-excellence-2026",
+      "date": "December 18, 2026",
+      "type": "News",
+      "summary_en": "Twelve staff members and one five-person team received top honors Dec. 11, 2026, as the College of Engineering marked a quarter-century of recognizing the people behind its students, research and operations.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "9 Boilermaker engineers named fall Academic All-Big Ten honorees",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1218-2026-purdue-academic-all-big-ten-honorees",
+      "date": "December 18, 2026",
+      "type": "News",
+      "summary_en": "Nine College of Engineering students are among 86 Purdue University student-athletes who earned Academic All-Big Ten accolades in the fall 2025 sports season.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "AAE's Howell elected AIAA Honorary Fellow",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1218-purdue-kathleen-howell-aiaa-honorary-fellow-trajectory-design",
+      "date": "December 18, 2026",
+      "type": "News",
+      "summary_en": "The title acknowledges Howell's career-long contributions to astrodynamics, especially in solving the restricted three-body problem",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "As wildfires become more destructive, Purdue Engineering research protects water systems",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1217-purdue-wildfire-research-protect-repair-water-systems",
+      "date": "December 17, 2026",
+      "type": "News",
+      "summary_en": "Purdue University professor Andrew Whelton examines a burned water meter from a system damaged by a wildfire. Whelton's work at some of the nation's most destructive wildfires has produced research and strategies for protecting water systems from damage.",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    },
+    {
+      "title": "Titus, Jun named interim co-directors of Purdue’s Manufacturing and Materials Research Laboratories",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1216-titus-jun-named-purdue-mmrl-interim-co-directors",
+      "date": "December 17, 2026",
+      "type": "News",
+      "summary_en": "Co-director model pairs physical and digital manufacturing leadership as MMRL enters its next phase",
+      "source": "Purdue College of Engineering",
+      "category": "research"
+    },
+    {
+      "title": "Purdue Engineering Dean Mark Lundstrom joins OFE podcast to talk semiconductors and AI at Purdue",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1216-purdue-engineering-semiconductor-research-future-of-ai-podcast",
+      "date": "December 17, 2026",
+      "type": "News",
+      "summary_en": "Dean Lundstrom talks about the evolution of semiconductor research at Purdue, how AI is at a pivotal time in higher education and why Purdue might be the center of the new Silicon Valley.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "SK hynix supports Purdue Engineering's VIP Program to advance future semiconductor workforce",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1208-sk-hynix-gift-purdue-engineering-vip-semiconductor-workforce",
+      "date": "December 16, 2026",
+      "type": "News",
+      "summary_en": "Gift expands hands-on cleanroom education and reflects SK hynix’s long-term commitment to developing the next generation of semiconductor professionals",
+      "source": "Purdue College of Engineering",
+      "category": "education"
+    }
+  ]
+}

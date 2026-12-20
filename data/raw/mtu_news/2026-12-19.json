@@ -1,0 +1,35 @@
+{
+  "source": "Michigan Technological University News",
+  "source_url": "https://www.mtu.edu/news/archives/",
+  "crawled_at": "2026-12-19T19:00:11.992291",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Tree Ring Analysis Shows Trees Are More Adaptive to Rising Carbon Dioxide than Climate Models Suggest",
+      "url": "https://www.mtu.edu/news/2026/12/tree-ring-analysis-shows-trees-are-more-adaptive-to-rising-carbon-dioxide-than-climate-models-suggest.html",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "Forests have been more responsive to rising concentrations of atmospheric carbon dioxide than commonly used models suggest, according to tree ring analyses by a group of scientists including Michigan Tech's Steve Voelker.  Forests play a vital role in regulating global  . . .",
+      "source": "MTU News",
+      "category": "general"
+    },
+    {
+      "title": "DOE Selects Michigan Tech for $5M Critical Minerals Workforce Prize",
+      "url": "https://www.mtu.edu/news/2026/12/doe-selects-michigan-tech-for-5m-critical-minerals-workforce-prize.html",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "Michigan Technological University has been awarded a $5 million PROSPECT Implementation Prize by the U.S. Department of Energy to train the next generation of the mining, materials science and critical materials workforce.  The U.S. Department of Energy (DOE) Office of  . . .",
+      "source": "MTU News",
+      "category": "general"
+    },
+    {
+      "title": "First-year Engineering Meets American Muscle: Husky Connects Coursework with Lifelong Passion",
+      "url": "https://www.mtu.edu/news/2026/12/firstyear-engineering-meets-american-muscle-husky-connects-coursework-with-lifelong-passion.html",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "Carter Worm has been working on cars and engines since he was in kindergarten. Becoming a mechanical engineering student at Michigan Technological University propelled his passion into the beginnings of a successful automotive career.  At Michigan Tech, engineering students combine  . . .",
+      "source": "MTU News",
+      "category": "student_life"
+    }
+  ]
+}

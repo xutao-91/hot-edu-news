@@ -1,0 +1,44 @@
+{
+  "source": "University of Iowa Now",
+  "source_url": "https://now.uiowa.edu/tags/featured-headlines",
+  "crawled_at": "2026-12-19T19:00:14.914064",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Artistic tradition helps UI professor, alumna find her roots",
+      "url": "/news/2026/12/artistic-tradition-helps-ui-professor-alumna-find-her-roots",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "After reconnecting with her Korean heritage through hanji, Steph Rue returned to Iowa to teach the traditional Korean papermaking technique, which recently received UNESCO recognition as an intangible cultural heritage",
+      "source": "UIowa Now",
+      "category": "academic"
+    },
+    {
+      "title": "Iowa's Kaveh Akbar wins $100,000 Pillars Prize, donates it to caregiver foundation",
+      "url": "/news/2026/12/iowas-kaveh-akbar-wins-100000-pillars-prize-donates-it-caregiver-foundation",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "When University of Iowa English professor Kaveh Akbar learned last month that he was one of the winners of a $100,000 cultural award, one of the first things he asked was whether he could give the money away.",
+      "source": "UIowa Now",
+      "category": "general"
+    },
+    {
+      "title": "International Writing Program to build on legacy with Culverhouse gift",
+      "url": "https://iwp.uiowa.edu/1-million-culverhouse-gift-helps-international-writing-program-sustain-traditions-expand",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "After the loss of its federal funding in 2025, philanthropic support became vital to the International Writing Program’s future. A four-year gift commitment from Hugh Culverhouse Jr. will help sustain the program’s flagship fall residency and launch a new spring residency, expanding opportunities for writers worldwide.",
+      "source": "UIowa Now",
+      "category": "general"
+    },
+    {
+      "title": "Add these books by 10 Iowa grads to your holiday list",
+      "url": "https://stories.uiowa.edu/10-books-iowa-grads-add-your-holiday-list-2026",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "Searching for your next great read or a gift for the book lover in your life? Explore 2026 releases by Iowa graduates, including Still House in the Desert, a National Book Award–winning poetry collection by Brenda Hillman.",
+      "source": "UIowa Now",
+      "category": "general"
+    }
+  ]
+}

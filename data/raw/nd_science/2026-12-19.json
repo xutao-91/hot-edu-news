@@ -1,0 +1,26 @@
+{
+  "source": "Notre Dame College of Science",
+  "source_url": "https://science.nd.edu/news-and-media/news/",
+  "crawled_at": "2026-12-19T19:00:12.071230",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Researchers develop vaccine against drug-resistant infections",
+      "url": "https://science.nd.edu/news-and-media/news/researchers-develop-vaccine-against-drug-resistant-infections/",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Notre Dame College of Science",
+      "category": "science"
+    },
+    {
+      "title": "Universe unlikely to collapse for billions of years",
+      "url": "https://science.nd.edu/news-and-media/news/universe-unlikely-to-collapse-for-billions-of-years/",
+      "date": "2026-12-16",
+      "type": "News",
+      "summary_en": "",
+      "source": "Notre Dame College of Science",
+      "category": "general"
+    }
+  ]
+}
