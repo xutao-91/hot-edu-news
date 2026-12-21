@@ -1,0 +1,35 @@
+{
+  "source": "University of Kansas News",
+  "source_url": "https://news.ku.edu/news",
+  "crawled_at": "2026-12-20T19:00:12.180914",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Greater R&D spending by companies more likely to prompt auditors to issue bankruptcy warnings, study finds",
+      "url": "https://news.ku.edu/news/article/greater-rd-spending-by-companies-more-likely-to-prompt-auditors-to-issue-bankruptcy-warnings-study-finds",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "Scott Bronson, associate professor of accounting at the University of Kansas, examines how auditors evaluate companies that invest heavily in research and development, finding companies with greater R&D spending are more likely to receive “going concern modification” warnings, and this signal is more accurate as R&D spending increases for those that eventually declare bankruptcy.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "KU Osher Lifelong Learning Institute hosting 2 free sneak-peek class preview events",
+      "url": "https://news.ku.edu/news/article/ku-osher-lifelong-learning-institute-hosting-2-free-sneak-peek-class-preview-events",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "Osher Lifelong Learning Institute at the University of Kansas will host two free sneak-peek course preview events in Overland Park and Lawrence. Attendees will receive a copy of the catalog before it is officially released, have a chance to listen to presentations from instructors and enjoy light refreshments.",
+      "source": "KU News",
+      "category": "event"
+    },
+    {
+      "title": "Kansas Geological Survey awarded $884K to partner in Midwest critical minerals research",
+      "url": "https://news.ku.edu/news/article/kansas-geological-survey-awarded-884k-to-partner-in-midwest-critical-minerals-research",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "The Kansas Geological Survey recently received funding from the Department of Energy and the U.S. Geological Survey to improve U.S. understanding of critical minerals locations, concentrations and recovery potential. These raw materials — including zinc, gallium, germanium and indium — are crucial for products like batteries, cell phones and clean energy technology like wind turbines and solar pan",
+      "source": "KU News",
+      "category": "research"
+    }
+  ]
+}

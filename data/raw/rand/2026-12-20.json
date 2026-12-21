@@ -1,0 +1,26 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-20T19:00:15.126211",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "RCTs & Human Uplift Studies: Methodological Challenges and Practical Solutions for Frontier AI Governance",
+      "url": "https://www.rand.org/pubs/external_publications/EP71599.html",
+      "date": "Dec 17, 2026",
+      "type": "Research",
+      "summary_en": "This study draws on interviews with 16 expert practitioners to identify methodological challenges in human uplift studies of frontier AI systems and maps those challenges to proposed solutions.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    },
+    {
+      "title": "Secondary Students’ Access to and Perceptions About Math Tutoring: Selected Findings from the American Youth Panel",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4742-6.html",
+      "date": "Dec 17, 2026",
+      "type": "Research",
+      "summary_en": "Math tutoring can boost student achievement, but many students experience barriers to accessing it. This report details which students receive math tutoring, their perceptions of it, and what schools can do to enhance its effectiveness.",
+      "source": "Rand Corporation",
+      "category": "students"
+    }
+  ]
+}

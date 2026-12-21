@@ -1,0 +1,35 @@
+{
+  "source": "Indiana University News",
+  "source_url": "https://news.iu.edu/news/",
+  "crawled_at": "2026-12-20T19:00:09.112814",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "First-year students lead interdisciplinary exhibition at historic Wylie House",
+      "url": "https://libraries.indiana.edu/historic-house-also-classroom",
+      "date": "Dec 18, 2026",
+      "type": "Arts and Humanities",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "education"
+    },
+    {
+      "title": "Federal funding supports maternal and child health career paths at IU Bloomington",
+      "url": "https://publichealth.indiana.edu/news-events/_news/2026/2026-obengleapgrantfeature.html",
+      "date": "Dec 17, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "general"
+    },
+    {
+      "title": "Cancer researcher leads $11.7M grant to advance treatments for NF1-related cancers",
+      "url": "https://medicine.iu.edu/news/2026/12/clapp-spore-grant-renewal",
+      "date": "Dec 17, 2026",
+      "type": "Health and Wellness",
+      "summary_en": "",
+      "source": "Indiana University",
+      "category": "science"
+    }
+  ]
+}

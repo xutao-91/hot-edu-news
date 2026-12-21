@@ -1,0 +1,26 @@
+{
+  "source": "eCampus News",
+  "source_url": "https://www.ecampusnews.com/top-stories/",
+  "crawled_at": "2026-12-20T19:00:07.251000",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Most students must use AI for coursework, but universities are slow to offer AI courses",
+      "url": "https://www.ecampusnews.com/ai-in-education/2026/12/18/most-students-must-use-ai-for-coursework-but-universities-are-slow-to-offer-ai-courses/",
+      "date": "2026-12-18",
+      "type": "AI in Education",
+      "summary_en": "A major gap in how colleges and universities are preparing students to leverage advanced AI in the workplace could leave students at a professional disadvantage, according to new research from Honorlock.",
+      "source": "eCampus News",
+      "category": "ai"
+    },
+    {
+      "title": "How AI is reshaping entry-level work and the talent pipeline",
+      "url": "https://www.ecampusnews.com/ai-in-education/2026/12/17/how-ai-is-reshaping-entry-level-work-and-the-talent-pipeline/",
+      "date": "2026-12-17",
+      "type": "AI in Education",
+      "summary_en": "While entry-level hiring is not disappearing entirely, AI is beginning to influence the work traditionally assigned to early career professionals and is increasing expectations for what entry-level workers can produce from day one, according to a new report.",
+      "source": "eCampus News",
+      "category": "ai"
+    }
+  ]
+}

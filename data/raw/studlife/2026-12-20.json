@@ -1,0 +1,38 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-20T19:00:14.710166",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Domestic assault charge against WashU student dismissed",
+      "url": "https://www.studlife.com/news/2026/12/19/domestic-assault-charge-against-washu-student-dismissed",
+      "date": "2026-12-19",
+      "type": "News",
+      "summary_en": "",
+      "author": "Tanvi Gorre",
+      "source": "Student Life",
+      "category": "ai"
+    },
+    {
+      "title": "Up to $2 million in new humanities research funding to become available this spring",
+      "url": "https://www.studlife.com/news/2026/12/18/up-to-2-million-in-new-humanities-research-funding-to-become-available-this-spring",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "",
+      "author": "Coby Rinke",
+      "source": "Student Life",
+      "category": "ai"
+    },
+    {
+      "title": "The Fontbonne campus’s next occupants? Elementary schoolers",
+      "url": "https://www.studlife.com/news/2026/12/18/the-fontbonne-campuss-next-occupants-elementary-schoolers",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "",
+      "author": "Nicholas Demba",
+      "source": "Student Life",
+      "category": "campus"
+    }
+  ]
+}

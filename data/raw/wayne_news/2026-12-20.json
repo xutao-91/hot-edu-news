@@ -1,0 +1,44 @@
+{
+  "source": "Wayne State University News",
+  "source_url": "https://today.wayne.edu/news",
+  "crawled_at": "2026-12-20T19:00:16.485492",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Health Sciences Research Building takes shape",
+      "url": "https://today.wayne.edu/news/2026/12/18/health-sciences-research-building-takes-shape-70812",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "research"
+    },
+    {
+      "title": "Today@Wayne: 2026 year in review",
+      "url": "https://today.wayne.edu/news/2026/12/17/today-at-wayne-2026-year-in-review-70750",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    },
+    {
+      "title": "Wayne State celebrates 2026 graduates",
+      "url": "https://today.wayne.edu/news/2026/12/17/wayne-state-celebrates-2026-graduates-70793",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "general"
+    },
+    {
+      "title": "Wayne State helps close gaps in health care for Michigan’s aging population through its Geriatric Workforce Enhancement Program",
+      "url": "https://today.wayne.edu/news/2026/12/17/wayne-state-helps-close-gaps-in-health-care-for-michigans-aging-population-through-its-geriatric-workforce-enhancement-program-70800",
+      "date": "2026-12-17",
+      "type": "News",
+      "summary_en": "",
+      "source": "Wayne State News",
+      "category": "health"
+    }
+  ]
+}
