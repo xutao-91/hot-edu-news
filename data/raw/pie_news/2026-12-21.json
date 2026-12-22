@@ -1,0 +1,68 @@
+{
+  "source": "The PIE News",
+  "source_url": "https://thepienews.com/category/news/",
+  "crawled_at": "2026-12-21T19:00:13.098957",
+  "total_news": 6,
+  "news": [
+    {
+      "title": "India and EU deepen research ties with Horizon Europe deal",
+      "url": "https://thepienews.com/category/news/research/",
+      "date": "2026-12-21",
+      "type": "Research",
+      "summary_en": "India has agreed to pay an initial €16.64m to join the EU’s flagship research program, while a separate trade deal would require a review of Indian students’ work rights.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Abhishek Nair"
+    },
+    {
+      "title": "Beech-side views: new year, new thinking about international education?",
+      "url": "https://thepienews.com/category/voices/",
+      "date": "2026-12-21",
+      "type": "Voices",
+      "summary_en": "As another challenging year for international education draws to a close, Diana Beech argues that universities could find renewed strength by looking beyond their campuses and making more of the places they call home.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Diana Beech"
+    },
+    {
+      "title": "A call for collective advocacy in international education in 2027",
+      "url": "https://thepienews.com/category/voices/",
+      "date": "2026-12-21",
+      "type": "Voices",
+      "summary_en": "Visa restrictions, shifting immigration policies and shrinking pathways have made international education increasingly uncertain. As we look towards 2027, the sector must do more than adapt – it must advocate, writes Bimpe Femi-Oyewo",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Bimpe Femi-Oyewo"
+    },
+    {
+      "title": "Cyprus’s Schengen bid could widen north–south divide for international students",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-12-21",
+      "type": "Policy",
+      "summary_en": "Cyprus is a step closer to joining the Schengen area, but its accession could widen the gap between international students in the north and south of the island.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "Australia’s net overseas migration falls for third straight year as student arrivals drop",
+      "url": "https://thepienews.com/category/news/immigration/",
+      "date": "2026-12-18",
+      "type": "Immigration",
+      "summary_en": "Fewer student and permanent arrivals pushed Australia's net overseas migration down for a third straight year in 2025/26, data from the Australian Bureau of Statistics shows.",
+      "source": "The PIE News",
+      "category": "international",
+      "author": "Kim Martin"
+    },
+    {
+      "title": "The Home Office has lost its RAG on compliance",
+      "url": "https://thepienews.com/category/news/government/",
+      "date": "2026-12-18",
+      "type": "Policy",
+      "summary_en": "The Home Office's gung ho approach to its compliance crackdown risks the UK's reputation as a world-class study destination, says The PIE's editor Beth Kennedy.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Beth Kennedy"
+    }
+  ]
+}

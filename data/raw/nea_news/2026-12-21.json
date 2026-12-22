@@ -1,0 +1,35 @@
+{
+  "source": "NEA Press Releases",
+  "source_url": "https://www.nea.org/about-nea/media-center/press-releases",
+  "crawled_at": "2026-12-21T19:00:13.161143",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Ferguson stands up for public education that serves every WA child",
+      "url": "https://www.nea.org/about-nea/media-center/press-releases/ferguson-stands-public-education-serves-every-wa-child",
+      "date": "2026-12-18",
+      "type": "Press Release",
+      "summary_en": "NEA thanks Washington’s governor for rejecting federal vouchers and supporting the state’s public school students.",
+      "source": "NEA News",
+      "category": "general"
+    },
+    {
+      "title": "NEA on the passage of the Farm, Food, and National Security Act of 2026",
+      "url": "https://www.nea.org/about-nea/media-center/press-releases/nea-passage-farm-food-and-national-security-act-2026",
+      "date": "2026-12-18",
+      "type": "Press Release",
+      "summary_en": "President Moss: Every student should have access to the nutrition they need to succeed in school and in life",
+      "source": "NEA News",
+      "category": "general"
+    },
+    {
+      "title": "NEA President: Gov. Moore prioritizes Maryland's public schools over private school subsidies",
+      "url": "https://www.nea.org/about-nea/media-center/press-releases/nea-president-gov-moore-prioritizes-marylands-public-schools-over-private-school-subsidies",
+      "date": "2026-12-18",
+      "type": "Press Release",
+      "summary_en": "NEA thanks the governor for rejection of federal vouchers and his support for the public schools Maryland communities depend on",
+      "source": "NEA News",
+      "category": "political"
+    }
+  ]
+}

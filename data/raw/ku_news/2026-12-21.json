@@ -1,0 +1,35 @@
+{
+  "source": "University of Kansas News",
+  "source_url": "https://news.ku.edu/news",
+  "crawled_at": "2026-12-21T19:00:13.393910",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "KU Public Management Center celebrates 2026 Certified Public Manager graduates",
+      "url": "https://news.ku.edu/news/article/ku-public-management-center-celebrates-2026-certified-public-manager-graduates",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "The University of Kansas Public Management Center celebrated the accomplishments of its 2026 Heartland Certified Public Manager (CPM) program graduates during a ceremony at the Kansas Union.",
+      "source": "KU News",
+      "category": "students"
+    },
+    {
+      "title": "Greater R&D spending by companies more likely to prompt auditors to issue bankruptcy warnings, study finds",
+      "url": "https://news.ku.edu/news/article/greater-rd-spending-by-companies-more-likely-to-prompt-auditors-to-issue-bankruptcy-warnings-study-finds",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "Scott Bronson, associate professor of accounting at the University of Kansas, examines how auditors evaluate companies that invest heavily in research and development, finding companies with greater R&D spending are more likely to receive “going concern modification” warnings, and this signal is more accurate as R&D spending increases for those that eventually declare bankruptcy.",
+      "source": "KU News",
+      "category": "research"
+    },
+    {
+      "title": "KU Osher Lifelong Learning Institute hosting 2 free sneak-peek class preview events",
+      "url": "https://news.ku.edu/news/article/ku-osher-lifelong-learning-institute-hosting-2-free-sneak-peek-class-preview-events",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "Osher Lifelong Learning Institute at the University of Kansas will host two free sneak-peek course preview events in Overland Park and Lawrence. Attendees will receive a copy of the catalog before it is officially released, have a chance to listen to presentations from instructors and enjoy light refreshments.",
+      "source": "KU News",
+      "category": "event"
+    }
+  ]
+}

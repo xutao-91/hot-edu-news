@@ -1,0 +1,26 @@
+{
+  "source": "eCampus News",
+  "source_url": "https://www.ecampusnews.com/top-stories/",
+  "crawled_at": "2026-12-21T19:00:08.960498",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Employers want durable skills–they may come from surprising places",
+      "url": "https://www.ecampusnews.com/teaching-learning/2026/12/21/employers-want-durable-skills-they-may-come-from-surprising-places/",
+      "date": "2026-12-21",
+      "type": "Career Readiness",
+      "summary_en": "Every few years, a new set of skills migrates to the top of employers’ hiring wish lists, and higher education scrambles to respond with retooled curricula, rebranded programs, and freshly minted credentials designed to close whatever gap the labor market has most recently identified.",
+      "source": "eCampus News",
+      "category": "general"
+    },
+    {
+      "title": "Most students must use AI for coursework, but universities are slow to offer AI courses",
+      "url": "https://www.ecampusnews.com/ai-in-education/2026/12/18/most-students-must-use-ai-for-coursework-but-universities-are-slow-to-offer-ai-courses/",
+      "date": "2026-12-18",
+      "type": "AI in Education",
+      "summary_en": "A major gap in how colleges and universities are preparing students to leverage advanced AI in the workplace could leave students at a professional disadvantage, according to new research from Honorlock.",
+      "source": "eCampus News",
+      "category": "ai"
+    }
+  ]
+}

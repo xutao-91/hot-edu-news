@@ -1,0 +1,26 @@
+{
+  "source": "Chicago Quantum Exchange",
+  "source_url": "https://chicagoquantum.org/news",
+  "crawled_at": "2026-12-21T19:00:08.850857",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Q2B x Chicago Quantum Summit sets attendance records as sector pushes toward commercial deployment",
+      "url": "https://chicagoquantum.org/news/q2b-x-chicago-quantum-summit-sets-attendance-records-sector-pushes-toward-commercial",
+      "date": "2026-12-18",
+      "summary_en": "The joint event drew nearly 1,100 participants from 22 countries and featured a $3 million Google.org workforce commitment, new CQE partnerships, and three wins for a UChicago quantum biosensing spinout.",
+      "source": "Chicago Quantum Exchange",
+      "source_url": "https://chicagoquantum.org/news",
+      "category": "quantum"
+    },
+    {
+      "title": "Fox 32: Pritzker announces $3 million Google.org initiative to expand AI and quantum careers in Illinois",
+      "url": "https://www.fox32chicago.com/video/fmc-5j37sxvkt7d16rh3",
+      "date": "2026-12-17",
+      "summary_en": "",
+      "source": "Chicago Quantum Exchange",
+      "source_url": "https://chicagoquantum.org/news",
+      "category": "quantum"
+    }
+  ]
+}

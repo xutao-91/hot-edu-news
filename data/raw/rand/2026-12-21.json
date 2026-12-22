@@ -1,0 +1,17 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-21T19:00:15.318684",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "American Instructional Resources Survey: 2026 Technical Documentation and Survey Results",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4594-6.html",
+      "date": "Dec 21, 2026",
+      "type": "Research",
+      "summary_en": "This technical report provides information about the sample, survey instruments, and resultant data for the American Instructional Resources Survey that was administered to principals and teachers in spring 2026 via the RAND American Educator Panels.",
+      "source": "Rand Corporation",
+      "category": "teachers"
+    }
+  ]
+}

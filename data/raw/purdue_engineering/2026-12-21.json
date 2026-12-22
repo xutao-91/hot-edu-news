@@ -1,0 +1,35 @@
+{
+  "source": "Purdue University College of Engineering",
+  "source_url": "https://engineering.purdue.edu/Engr/AboutUs/News/all-news",
+  "crawled_at": "2026-12-21T19:00:15.453126",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "College of Engineering honors staff at 25th annual Awards of Excellence celebration",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1216-purdue-engineering-staff-awards-of-excellence-2026",
+      "date": "December 18, 2026",
+      "type": "News",
+      "summary_en": "Twelve staff members and one five-person team received top honors Dec. 11, 2026, as the College of Engineering marked a quarter-century of recognizing the people behind its students, research and operations.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "9 Boilermaker engineers named fall Academic All-Big Ten honorees",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Features/2026/2026-1218-2026-purdue-academic-all-big-ten-honorees",
+      "date": "December 18, 2026",
+      "type": "News",
+      "summary_en": "Nine College of Engineering students are among 86 Purdue University student-athletes who earned Academic All-Big Ten accolades in the fall 2025 sports season.",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    },
+    {
+      "title": "AAE's Howell elected AIAA Honorary Fellow",
+      "url": "https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1218-purdue-kathleen-howell-aiaa-honorary-fellow-trajectory-design",
+      "date": "December 18, 2026",
+      "type": "News",
+      "summary_en": "The title acknowledges Howell's career-long contributions to astrodynamics, especially in solving the restricted three-body problem",
+      "source": "Purdue College of Engineering",
+      "category": "general"
+    }
+  ]
+}

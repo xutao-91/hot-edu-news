@@ -1,0 +1,26 @@
+{
+  "source": "University of Northern Iowa News",
+  "source_url": "https://insideuni.uni.edu/all-news",
+  "crawled_at": "2026-12-21T19:00:15.177546",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "UNI President Mark Nook honored with Grow Cedar Valley’s Legacy Award",
+      "url": "https://insideuni.uni.edu/campus-community/uni-president-mark-nook-honored-grow-cedar-valleys-legacy-award",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "UNI President Mark Nook will be recognized for a decade of contributions at a March 2027 Grow Cedar Valley event.",
+      "source": "UNI News",
+      "category": "general"
+    },
+    {
+      "title": "UNI faculty and staff earn half of statewide open education awards",
+      "url": "https://insideuni.uni.edu/uni-faculty-and-staff-earn-half-statewide-open-education-awards",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "UNI faculty earned three of the six 2026 Iowa Open Educational Resources (OER) Awards, recognizing their efforts to make higher education more affordable and accessible for students.",
+      "source": "UNI News",
+      "category": "general"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-21T19:00:16.070674",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "2026 WARF Innovation Award winners advance cancer care, solar energy",
+      "url": "https://www.warf.org/news/2026-warf-innovation-award-winners-advance-cancer-care-solar-energy/",
+      "date": "December 18, 2026",
+      "type": "News",
+      "summary_en": "Two UW–Madison research teams selected from more than 400 innovation disclosures.",
+      "source": "UW-Madison News",
+      "category": "awards"
+    },
+    {
+      "title": "Where discovery gets its data",
+      "url": "https://pharmacy.wisc.edu/2026/09/16/where-discovery-gets-its-data/",
+      "date": "December 18, 2026",
+      "type": "News",
+      "summary_en": "UW–Madison School of Pharmacy’s Analytical Instrumentation Center supports critical research across UW–Madison and beyond.",
+      "source": "UW-Madison News",
+      "category": "general"
+    }
+  ]
+}

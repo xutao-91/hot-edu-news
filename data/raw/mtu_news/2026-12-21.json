@@ -1,0 +1,26 @@
+{
+  "source": "Michigan Technological University News",
+  "source_url": "https://www.mtu.edu/news/archives/",
+  "crawled_at": "2026-12-21T19:00:12.499999",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Engineering Opportunity: Husky Curler Builds a Team for 2027 World University Games",
+      "url": "https://www.mtu.edu/news/2026/12/engineering-opportunity-husky-curler-builds-a-team-for-2027-world-university-games.html",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "Michigan Technological University senior Gracie Kohn is taking a group of Team USA curlers to the 2027 FISU World University Games, along with her knack for building teams, solving problems and thinking beyond the rink.  Kohn is a planner, an  . . .",
+      "source": "MTU News",
+      "category": "student_life"
+    },
+    {
+      "title": "Tree Ring Analysis Shows Trees Are More Adaptive to Rising Carbon Dioxide than Climate Models Suggest",
+      "url": "https://www.mtu.edu/news/2026/12/tree-ring-analysis-shows-trees-are-more-adaptive-to-rising-carbon-dioxide-than-climate-models-suggest.html",
+      "date": "2026-12-18",
+      "type": "News",
+      "summary_en": "Forests have been more responsive to rising concentrations of atmospheric carbon dioxide than commonly used models suggest, according to tree ring analyses by a group of scientists including Michigan Tech's Steve Voelker.  Forests play a vital role in regulating global  . . .",
+      "source": "MTU News",
+      "category": "general"
+    }
+  ]
+}
