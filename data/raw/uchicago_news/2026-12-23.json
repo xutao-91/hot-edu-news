@@ -1,0 +1,44 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-12-23T22:06:09.430404",
+  "total_news": 4,
+  "news": [
+    {
+      "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+      "url": "https://news.uchicago.edu/story/looking-stars-researchers-use-ai-decipher-ancient-babylonian-astronomical-diaries",
+      "date": "2026-12-23",
+      "type": "News",
+      "summary_en": "UChicago-led project uses Bayesian statistics to verify information from clay tablets with modern calculations of where celestial bodies actually were",
+      "source": "UChicago News",
+      "category": "ai"
+    },
+    {
+      "title": "A new window into the mind of online shoppers",
+      "url": "https://news.uchicago.edu/story/new-window-mind-online-shoppers",
+      "date": "2026-12-22",
+      "type": "News",
+      "summary_en": "Research from Chicago Booth finds what browsing habits reveal about how consumers make decisions",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "A look back at 2026 at UChicago",
+      "url": "https://news.uchicago.edu/story/look-back-2026-uchicago",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "University of Chicago minds specialize in hard questions, and 2026 brought those in abundance—but also a wealth of new research discoveries, insights and contributions to the world.",
+      "source": "UChicago News",
+      "category": "general"
+    },
+    {
+      "title": "Q2B x Chicago Quantum Summit sets attendance records amid sector’s commercial push",
+      "url": "https://news.uchicago.edu/story/q2b-x-chicago-quantum-summit-sets-attendance-records-amid-sectors-commercial-push",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "Joint event drew record attendance, featured a $3 million Google workforce commitment, new CQE partnerships and three wins for a UChicago spinout",
+      "source": "UChicago News",
+      "category": "general"
+    }
+  ]
+}

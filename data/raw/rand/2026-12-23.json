@@ -1,0 +1,26 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-23T22:06:07.459485",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Assessment of the Impact of Brain-Computer Interfaces for Military Applications",
+      "url": "https://www.rand.org/pubs/research_reports/RRA3874-1.html",
+      "date": "Dec 22, 2026",
+      "type": "Research",
+      "summary_en": "The authors consider the state of the art and near-term and far-term potential of brain-computer interface (BCI) technology for the U.S. Department of War and make recommendations on investment priorities regarding BCI technology.",
+      "source": "Rand Corporation",
+      "category": "ai_technology"
+    },
+    {
+      "title": "American Instructional Resources Survey: 2026 Technical Documentation and Survey Results",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4594-6.html",
+      "date": "Dec 21, 2026",
+      "type": "Research",
+      "summary_en": "This technical report provides information about the sample, survey instruments, and resultant data for the American Instructional Resources Survey that was administered to principals and teachers in spring 2026 via the RAND American Educator Panels.",
+      "source": "Rand Corporation",
+      "category": "teachers"
+    }
+  ]
+}

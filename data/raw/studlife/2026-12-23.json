@@ -1,0 +1,18 @@
+{
+  "source": "Student Life (WashU)",
+  "source_url": "https://www.studlife.com/news",
+  "crawled_at": "2026-12-23T22:06:07.292339",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "WashU responds to Education Secretary’s letter, addresses AI, diversity, and public trust",
+      "url": "https://www.studlife.com/news/2026/12/21/washu-responds-to-education-secretarys-letter-addresses-ai-diversity-and-public-trust",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "",
+      "author": "Zoe Rhodes",
+      "source": "Student Life",
+      "category": "ai"
+    }
+  ]
+}

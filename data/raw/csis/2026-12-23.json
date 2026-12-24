@@ -1,0 +1,48 @@
+{
+  "source": "CSIS Analysis",
+  "source_url": "https://www.csis.org/analysis",
+  "crawled_at": "2026-12-23T22:05:55.119315",
+  "total_news": 5,
+  "news": [
+    {
+      "title": "After the Prva Iskra Explosion, the West Should Confront Russia",
+      "url": "https://www.csis.org/analysis/after-prva-iskra-explosion-west-should-confront-russia",
+      "date": "2026-12-22",
+      "summary_en": "U.S. intelligence believes Russia's GRU was behind the deadly Prva Iskra explosion in Serbia, the most destructive act yet in Moscow's sabotage campaign against Europe. Whether or not the Kremlin intended the devastation, the West must now see the blast as a turning point.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "On Desperate Ground: Keeping States Standing Under Cyber Siege",
+      "url": "https://www.csis.org/analysis/desperate-ground-keeping-states-standing-under-cyber-siege",
+      "date": "2026-12-22",
+      "summary_en": "State governments are facing unprecedented cyberattacks that are disrupting government services and show no sign of slowing. States, Congress, and the White House should take three steps to hold the line.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Industrial Base Trends: 2026",
+      "url": "https://www.csis.org/analysis/industrial-base-trends-2026",
+      "date": "2026-12-21",
+      "summary_en": "The U.S. industrial base is undergoing a transformation shaped by shifting procurement priorities, acquisition reforms, and efforts to strengthen domestic manufacturing. Understanding the trends driving this change is essential to assessing the future of the federal industrial base.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Maximizing the Impact of U.S. Chip Controls in Southeast Asia",
+      "url": "https://www.csis.org/analysis/maximizing-impact-us-chip-controls-southeast-asia",
+      "date": "2026-12-21",
+      "summary_en": "Recently announced U.S. rules targeting China’s remote access of advanced chips create economic and diplomatic challenges in Southeast Asia.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    },
+    {
+      "title": "Japan’s New Strategic Documents in Context",
+      "url": "https://www.csis.org/analysis/japans-new-strategic-documents-context",
+      "date": "2026-12-21",
+      "summary_en": "On December 18, the Japanese government released the highly anticipated updates to its National Security Strategy, National Defense Strategy, and Defense Buildup Program, defining the country’s future strategic trajectory.",
+      "source": "CSIS Analysis",
+      "category": "diplomacy"
+    }
+  ]
+}
