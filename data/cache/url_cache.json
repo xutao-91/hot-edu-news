@@ -40858,5 +40858,41 @@
     "fetch_time": "2026-12-23T22:06:12.394446",
     "title": "Fact Sheet: President Donald J. Trump Adjusts Imports of Anthracite Coal into the United States",
     "category": "general"
+  },
+  "https://www.brookings.edu/articles/visualizing-the-breadth-of-skills-movement-across-education-systems-2026-update/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-24T19:00:06.620049",
+    "title": "Visualizing breadth of skills across education systems: 2026 update",
+    "category": "education"
+  },
+  "https://www.ecampusnews.com/ai-in-education/2026/12/24/when-and-how-to-acknowledge-ai-use-in-academic-work/": {
+    "source": "ecampus_news",
+    "fetch_time": "2026-12-24T19:00:06.668266",
+    "title": "When and how to acknowledge AI use in academic work",
+    "category": "education"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-24T19:00:14.069209",
+    "title": "Presidential Message on Christmas",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-24T19:00:14.069209",
+    "title": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-24T19:00:14.069209",
+    "title": "Fact Sheet: President Donald J. Trump Protects American Workers from the Corporate Offshoring of White-Collar Jobs",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/what-they-are-saying-president-trump-signs-historic-farm-bill-into-law/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-24T19:00:14.069209",
+    "title": "WHAT THEY ARE SAYING: President Trump Signs Historic Farm Bill into Law",
+    "category": "semiconductor"
   }
 }

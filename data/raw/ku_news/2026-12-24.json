@@ -1,0 +1,35 @@
+{
+  "source": "University of Kansas News",
+  "source_url": "https://news.ku.edu/news",
+  "crawled_at": "2026-12-24T19:00:11.155753",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Pilot project uncovers associations between preschool participation, reduced chronic absenteeism",
+      "url": "https://news.ku.edu/news/article/pilot-project-uncovers-associations-between-preschool-participation-reduced-chronic-absenteeism",
+      "date": "2026-12-22",
+      "type": "News",
+      "summary_en": "A Kansas Early Childhood Data Trust pilot project successfully linked early childhood and K-12 data, uncovering promising associations between preschool participation and reduced chronic absenteeism. The findings demonstrate how connecting data across systems can help Kansas better understand the long-term value of its early childhood investments.",
+      "source": "KU News",
+      "category": "academic"
+    },
+    {
+      "title": "Kansas Geological Survey to measure groundwater levels in western Kansas",
+      "url": "https://news.ku.edu/news/article/kansas-geological-survey-to-measure-groundwater-levels-in-western-kansas",
+      "date": "2026-12-22",
+      "type": "News",
+      "summary_en": "A crew from the Kansas Geological Survey, based at the University of Kansas, along with staff from three field offices of the Kansas Department of Agriculture’s Division of Water Resources (DWR) will be in western Kansas to measure groundwater levels the first week of January 2027.",
+      "source": "KU News",
+      "category": "general"
+    },
+    {
+      "title": "KU Public Management Center celebrates 2026 Certified Public Manager graduates",
+      "url": "https://news.ku.edu/news/article/ku-public-management-center-celebrates-2026-certified-public-manager-graduates",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "The University of Kansas Public Management Center celebrated the accomplishments of its 2026 Heartland Certified Public Manager (CPM) program graduates during a ceremony at the Kansas Union.",
+      "source": "KU News",
+      "category": "students"
+    }
+  ]
+}

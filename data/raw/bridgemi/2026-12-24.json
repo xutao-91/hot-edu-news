@@ -1,0 +1,38 @@
+{
+  "source": "Bridge Michigan - Talent & Education",
+  "source_url": "https://bridgemi.com/category/talent-education/",
+  "crawled_at": "2026-12-24T19:00:06.508598",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Lawrence Tech to open high school to train next generation of engineers",
+      "url": "https://bridgemi.com/michigan-education-watch/lawrence-tech-to-open-high-school-to-train-next-generation-of-engineers/",
+      "date": "2026-12-23",
+      "type": "News",
+      "summary_en": "The college’s president says the state needs more well-trained science, technology, engineering and math professionals. Instead of waiting for these people to come to college, he wants high schoolers to think about these jobs earlier on.",
+      "author": "Isabel Lohman",
+      "source": "Bridge Michigan",
+      "category": "education"
+    },
+    {
+      "title": "Michigan lawmakers pass bill inspired by child abandonment case",
+      "url": "https://bridgemi.com/michigan-education-watch/michigan-lawmakers-pass-bill-inspired-by-child-abandonment-case/",
+      "date": "2026-12-22",
+      "type": "News",
+      "summary_en": "After a Pontiac woman abandoned her children for years, Michigan lawmakers passed a measure aimed at ensuring students do not fall through the cracks.",
+      "author": "Isabel Lohman",
+      "source": "Bridge Michigan",
+      "category": "michigan"
+    },
+    {
+      "title": "Michigan classrooms go analog, get increased proficiency, better attendance",
+      "url": "https://bridgemi.com/michigan-education-watch/michigan-classrooms-go-analog-get-increased-proficiency-better-attendance/",
+      "date": "2026-12-21",
+      "type": "News",
+      "summary_en": "An all-girls Catholic high school in Warren is piloting two ‘offline’ classes. Preliminary metrics are showing promise.",
+      "author": "Kim Kozlowski",
+      "source": "Bridge Michigan",
+      "category": "michigan"
+    }
+  ]
+}
