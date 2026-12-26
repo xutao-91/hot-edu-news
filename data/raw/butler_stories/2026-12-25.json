@@ -1,0 +1,28 @@
+{
+  "source": "Butler University Stories",
+  "source_url": "https://stories.butler.edu/all-stories/",
+  "crawled_at": "2026-12-25T19:00:11.629404",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Circle City Classic Brings a New Tradition to Hinkle Fieldhouse",
+      "url": "https://stories.butler.edu/circle-city-classic-brings-a-new-tradition-to-hinkle-fieldhouse/",
+      "date": "2026-12-23",
+      "type": "News",
+      "summary_en": "For more than 40 years, the Circle City Classic has brought people together in Indianapolis to celebrate the excellence, culture, and traditions of historically Black colleges and universities. In 2027, that tradition will take the court at Hinkle Fieldhouse. Indiana Black Expo (IBE) and Butler University have announced a three-year partnership that will bring the…",
+      "author": "Katie Palmer Wharton '14",
+      "source": "Butler Stories",
+      "category": "general"
+    },
+    {
+      "title": "The NBA Gets a Taste of Hinkle Magic",
+      "url": "https://stories.butler.edu/the-nba-gets-a-taste-of-hinkle-magic/",
+      "date": "2026-12-23",
+      "type": "News",
+      "summary_en": "Hinkle Fieldhouse has hosted generations of basketball greats. But on December 11, the roar of the Dawg Pound, the sound of the Butler band, and the glow of the arched windows set the scene for something new: an NBA championship game. The Boston Celtics and San Antonio Spurs came to Butler’s campus to play for…",
+      "author": "Katie Palmer Wharton '14",
+      "source": "Butler Stories",
+      "category": "general"
+    }
+  ]
+}
