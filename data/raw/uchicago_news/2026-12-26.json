@@ -1,0 +1,17 @@
+{
+  "source": "University of Chicago News",
+  "source_url": "https://news.uchicago.edu/lateststories",
+  "crawled_at": "2026-12-26T19:00:12.884328",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+      "url": "https://news.uchicago.edu/story/looking-stars-researchers-use-ai-decipher-ancient-babylonian-astronomical-diaries",
+      "date": "2026-12-23",
+      "type": "News",
+      "summary_en": "UChicago-led project uses Bayesian statistics to verify information from clay tablets with modern calculations of where celestial bodies actually were",
+      "source": "UChicago News",
+      "category": "ai"
+    }
+  ]
+}

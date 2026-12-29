@@ -1,0 +1,38 @@
+{
+  "source": "The PIE News",
+  "source_url": "https://thepienews.com/category/news/",
+  "crawled_at": "2026-12-27T19:00:11.434867",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Kazakhstan’s TNE strategy with a regional impact",
+      "url": "https://thepienews.com/category/voices/",
+      "date": "2026-12-24",
+      "type": "Voices",
+      "summary_en": "Kazakhstan's regional university partnerships are widening access for students in areas with fewer opportunities for international study, write Darkhan Bilyalov and Renata Apergenova.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Darkhan Bilyalov and Renata Apergenova"
+    },
+    {
+      "title": "University of Delaware vice provost wins lifetime achievement award",
+      "url": "https://thepienews.com/category/news/events/",
+      "date": "2026-12-24",
+      "type": "Events",
+      "summary_en": "Ravi Ammigan, vice provost for global engagement at the University of Delaware, won the A. Noam Chomsky North Star Medal of Lifetime Achievement Award for his contributions to international education research and practice.",
+      "source": "The PIE News",
+      "category": "general",
+      "author": "Jenna O'Flynn"
+    },
+    {
+      "title": "Brunel and Exeter pick Gurugram for their first campuses in India",
+      "url": "https://thepienews.com/category/news/tne/",
+      "date": "2026-12-24",
+      "type": "Transnational education",
+      "summary_en": "Both UK universities have received in-principle approval for separate campuses near New Delhi, with Exeter aiming to start teaching in August 2027.",
+      "source": "The PIE News",
+      "category": "us",
+      "author": "Abhishek Nair"
+    }
+  ]
+}

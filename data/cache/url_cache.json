@@ -40900,5 +40900,89 @@
     "fetch_time": "2026-12-25T19:00:19.817498",
     "title": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
     "category": "general"
+  },
+  "https://www.brookings.edu/articles/education-in-emergencies-post-2030/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-28T19:00:06.645410",
+    "title": "Education in emergencies post-2030: From exceptions to systems",
+    "category": "education"
+  },
+  "https://bridgemi.com/michigan-education-watch/michigan-education-7-themes-to-watch-for-in-2027/": {
+    "source": "bridgemi",
+    "fetch_time": "2026-12-28T19:00:06.646523",
+    "title": "Michigan education: 7 themes to watch for in 2027",
+    "category": "education"
+  },
+  "https://www.ecampusnews.com/campus-leadership/2026/12/28/higher-eds-blockbuster-moment-why-relevance-now-outranks-reputation/": {
+    "source": "ecampus_news",
+    "fetch_time": "2026-12-28T19:00:06.684818",
+    "title": "Higher ed’s blockbuster moment: Why relevance now outranks reputation",
+    "category": "semiconductor"
+  },
+  "https://www.csis.org/analysis/how-global-ai-race-reshaping-middle-corridor": {
+    "source": "csis",
+    "fetch_time": "2026-12-28T19:00:07.042079",
+    "title": "How the Global AI Race Is Reshaping the Middle Corridor",
+    "category": "ai"
+  },
+  "https://www.csis.org/analysis/united-states-attacks-cuba-whats-next": {
+    "source": "csis",
+    "fetch_time": "2026-12-28T19:00:07.042079",
+    "title": "The United States Attacks Cuba—What’s Next?",
+    "category": "semiconductor"
+  },
+  "https://globalaffairs.org/research/public-opinion-survey/americans-support-sending-arms-taiwan-not-troops": {
+    "source": "global_affairs",
+    "fetch_time": "2026-12-28T19:00:08.227720",
+    "title": "Americans Support Sending Arms to Taiwan, but Not Troops",
+    "category": "ai"
+  },
+  "https://www.rand.org/pubs/podcasts/policy-minded/2026/a-look-inside-the-rand-school-of-public-policy.html": {
+    "source": "rand",
+    "fetch_time": "2026-12-28T19:00:14.113603",
+    "title": "A Look Inside the RAND School of Public Policy",
+    "category": "education"
+  },
+  "https://engineering.washu.edu/news/2026/Rethinking-design-of-sodium-ion-batteries.html": {
+    "source": "washu_engineering",
+    "fetch_time": "2026-12-28T19:00:14.919498",
+    "title": "Rethinking design of sodium-ion batteries",
+    "category": "ai"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-pledge-of-allegiance-day-9c9c/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-28T19:00:14.968545",
+    "title": "Presidential Message on National Pledge of Allegiance Day",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-28T19:00:14.968545",
+    "title": "Fact Sheet: President Trump Takes Decisive Action to Eliminate Cuba’s Drone and Missile Threat to the American Homeland",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-for-our-nations-heroes-by-signing-the-historic-take-care-of-americas-veterans-act/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-28T19:00:14.968545",
+    "title": "President Trump Delivers for Our Nation’s Heroes By Signing The Historic Take Care of America’s Veteran’s Act",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-8481-and-h-r-9237-signed-into-law/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-28T19:00:14.968545",
+    "title": "Congressional Bills H.R. 8481 and H.R. 9237 Signed into Law",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-kayleighs-law/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-28T19:00:14.968545",
+    "title": "Fact Sheet: President Donald J. Trump Signs Kayleigh’s Law",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-major-richard-star-take-care-of-americas-veterans-act-into-law/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-28T19:00:14.968545",
+    "title": "Fact Sheet: President Donald J. Trump Signs the Major Richard Star Take Care of America’s Veterans Act into Law",
+    "category": "semiconductor"
   }
 }
