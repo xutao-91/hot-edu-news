@@ -1,0 +1,17 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-29T19:00:09.777267",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "A Look Inside the RAND School of Public Policy",
+      "url": "https://www.rand.org/pubs/podcasts/policy-minded/2026/a-look-inside-the-rand-school-of-public-policy.html",
+      "date": "Dec 28, 2026",
+      "type": "Podcast",
+      "summary_en": "What's it like to study at the RAND School of Public Policy, the only graduate school embedded in a leading policy research organization?",
+      "source": "Rand Corporation",
+      "category": "students"
+    }
+  ]
+}
