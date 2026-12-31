@@ -41050,5 +41050,47 @@
     "fetch_time": "2026-12-29T19:00:10.971366",
     "title": "What They Are Saying: President Trump Orders Precision Strikes Neutralizing Direct Threat to the American Homeland",
     "category": "semiconductor"
+  },
+  "https://www.ecampusnews.com/ai-in-education/2026/12/30/designing-assessments-that-assume-ai-is-present/": {
+    "source": "ecampus_news",
+    "fetch_time": "2026-12-30T19:00:05.480672",
+    "title": "Designing assessments that assume AI is present",
+    "category": "education"
+  },
+  "https://www.brookings.edu/articles/skills-are-not-enough-girls-agency-marginalized-contexts/": {
+    "source": "brookings",
+    "fetch_time": "2026-12-30T19:00:09.033056",
+    "title": "Skills are not enough: Learning with girls to advance agency in marginalized contexts",
+    "category": "education"
+  },
+  "/news/2026/12/photo-gallery-new-graduates-celebrated-fall-2026-commencement": {
+    "source": "uiowa_now",
+    "fetch_time": "2026-12-30T19:00:10.597238",
+    "title": "Photo gallery: New graduates celebrated at fall 2026 commencement",
+    "category": "education"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-30T19:00:11.857723",
+    "title": "President Trump Signed 65 Congressional Bills Into Law",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-30T19:00:11.857723",
+    "title": "President Trump Signed 103 Congressional Bills Into Law and Issued 3 Vetoes",
+    "category": "general"
+  },
+  "https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-30T19:00:11.857723",
+    "title": "Joint Declaration by the Shield of the Americas on Cuba",
+    "category": "semiconductor"
+  },
+  "https://www.whitehouse.gov/releases/2026/12/latin-american-leaders-rally-behind-president-trumps-decisive-strike-on-cuba/": {
+    "source": "whitehouse",
+    "fetch_time": "2026-12-30T19:00:11.857723",
+    "title": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
+    "category": "semiconductor"
   }
 }
