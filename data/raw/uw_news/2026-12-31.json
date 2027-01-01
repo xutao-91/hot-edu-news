@@ -1,0 +1,35 @@
+{
+  "source": "UW-Madison News",
+  "source_url": "https://news.wisc.edu/latest-news/",
+  "crawled_at": "2026-12-31T19:00:15.241636",
+  "total_news": 3,
+  "news": [
+    {
+      "title": "Helping families find strength",
+      "url": "https://onwisconsin.uwalumni.com/helping-families-find-strength/",
+      "date": "December 29, 2026",
+      "type": "News",
+      "summary_en": "The Children’s Hospital Child Life program relieves anxiety for kids and parents in their darkest moments.",
+      "source": "UW-Madison News",
+      "category": "general"
+    },
+    {
+      "title": "Studying kids in the wild",
+      "url": "https://onwisconsin.uwalumni.com/studying-kids-in-the-wild/",
+      "date": "December 29, 2026",
+      "type": "News",
+      "summary_en": "Housed within the School of Human Ecology, UW–Madison's Child Development Lab offers a rare chance to observe young students in a real-life setting.",
+      "source": "UW-Madison News",
+      "category": "research"
+    },
+    {
+      "title": "The Madison Review: Where students call the literary shots",
+      "url": "https://arts.wisc.edu/2026/12/01/reading-between-the-lines/",
+      "date": "December 29, 2026",
+      "type": "News",
+      "summary_en": "The Madison Review, UW’s undergraduate-run campus literary magazine since 1970, gives UW–Madison students craft and community.",
+      "source": "UW-Madison News",
+      "category": "campus"
+    }
+  ]
+}

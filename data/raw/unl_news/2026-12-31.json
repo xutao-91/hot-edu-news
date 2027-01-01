@@ -1,0 +1,26 @@
+{
+  "source": "University of Nebraska-Lincoln News",
+  "source_url": "https://news.unl.edu/headlines",
+  "crawled_at": "2026-12-31T19:00:14.829610",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "2026 was a year of change, discovery, achievement",
+      "url": "https://news.unl.edu/article/2026-was-a-year-of-change-discovery-achievement",
+      "date": "2026-12-31",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "general"
+    },
+    {
+      "title": "Husker research, projects, expertise made headlines in 2026",
+      "url": "https://news.unl.edu/article/husker-research-projects-expertise-made-headlines-in-2026",
+      "date": "2026-12-31",
+      "type": "News",
+      "summary_en": "",
+      "source": "UNL News",
+      "category": "alumni"
+    }
+  ]
+}

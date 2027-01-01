@@ -1,0 +1,26 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2026-12-31T19:00:16.172669",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "Challenges When Collaborating with China on Super Intelligence Research: Common Practices and Risks",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4104-1.html",
+      "date": "Dec 31, 2026",
+      "type": "Research",
+      "summary_en": "In this report, the authors present the risks that may emerge when participating in super intelligence research with research institutions based in China.",
+      "source": "Rand Corporation",
+      "category": "general"
+    },
+    {
+      "title": "A Look Inside the RAND School of Public Policy",
+      "url": "https://www.rand.org/pubs/podcasts/policy-minded/2026/a-look-inside-the-rand-school-of-public-policy.html",
+      "date": "Dec 28, 2026",
+      "type": "Podcast",
+      "summary_en": "What's it like to study at the RAND School of Public Policy, the only graduate school embedded in a leading policy research organization?",
+      "source": "Rand Corporation",
+      "category": "students"
+    }
+  ]
+}
