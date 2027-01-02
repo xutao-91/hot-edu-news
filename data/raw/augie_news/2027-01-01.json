@@ -1,0 +1,26 @@
+{
+  "source": "Augustana University News",
+  "source_url": "https://www.augie.edu/about/news",
+  "crawled_at": "2027-01-01T19:00:07.065262",
+  "total_news": 2,
+  "news": [
+    {
+      "title": "The Top 10: Augustana University’s Biggest Headlines in 2026",
+      "url": "https://www.augie.edu/news/2026/top-10-augustana-universitys-biggest-headlines-2026",
+      "date": "2026-12-29",
+      "type": "News",
+      "summary_en": "As 2026 comes to a close, we take a look at the top 10 stories from Augustana University over the last year.",
+      "source": "Augustana News",
+      "category": "general"
+    },
+    {
+      "title": "Augustana Fall 2026 Dean’s List Celebrates 1,000+ Students",
+      "url": "https://www.augie.edu/news/2026/augustana-fall-2026-deans-list-celebrates-1000-students",
+      "date": "2026-12-29",
+      "type": "News",
+      "summary_en": "Augustana University announced today students who have been named to the Dean's List for the fall semester of the 2026-27 academic year.This fall, the Dean's List recognizes more than 1,042 full-time students hailing from 27 states and 24 countries.",
+      "source": "Augustana News",
+      "category": "students"
+    }
+  ]
+}

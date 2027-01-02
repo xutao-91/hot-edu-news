@@ -1,0 +1,17 @@
+{
+  "source": "Rand Corporation",
+  "source_url": "https://www.rand.org/pubs.html?realized_taxonomy_ss=Teachers+and+Teaching&realized_taxonomy_ss=Students&realized_taxonomy_ss=Emerging+Technologies&realized_taxonomy_ss=Artificial+Intelligence&rows=12",
+  "crawled_at": "2027-01-01T19:00:19.593756",
+  "total_news": 1,
+  "news": [
+    {
+      "title": "Challenges When Collaborating with China on Super Intelligence Research: Common Practices and Risks",
+      "url": "https://www.rand.org/pubs/research_reports/RRA4104-1.html",
+      "date": "Dec 31, 2026",
+      "type": "Research",
+      "summary_en": "In this report, the authors present the risks that may emerge when participating in super intelligence research with research institutions based in China.",
+      "source": "Rand Corporation",
+      "category": "general"
+    }
+  ]
+}
